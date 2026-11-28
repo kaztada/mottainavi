@@ -5979,7 +5979,7 @@
       "www.vill.kariwa.niigata.jp"
     ],
     "checked_at": "2026-11-25",
-    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「刈羽村 笑顔の村 かりわ」。住所は本文に無い(題名と村のドメインが根拠。トップは /www/index.jsp へ転送)"
+    "basis": "人が確かめた: 2026-11-25 にトップに接続(トップは /www/index.jsp へ転送し、転送先で確かめた)。題名「刈羽村 笑顔の村 かりわ」。住所は本文に無い(題名と村のドメインが根拠)"
   },
   "sekikawa-village": {
     "top_url": "https://www.vill.sekikawa.niigata.jp/",
@@ -13439,7 +13439,7 @@
       "www.town.minamitane.kagoshima.jp"
     ],
     "checked_at": "2026-11-25",
-    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「トップページ」、本文に「〒891-3792 鹿児島県熊毛郡南種子町中之上2793-1(https はつながらず http で確かめた)」"
+    "basis": "人が確かめた: 2026-11-25 にトップに接続(https はつながらず、http でもう1回)。題名「トップページ」、本文に「〒891-3792 鹿児島県熊毛郡南種子町中之上2793-1」"
   },
   "yakushima-town": {
     "top_url": "https://www.town.yakushima.kagoshima.jp/",
