@@ -12994,15 +12994,6 @@
   },
   "minowa-town": {
     "checked_at": "2026-11-29",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.town.minowa.lg.jp/soshiki/kurashi_anzen/gyomu/1/2/index.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
     "phone": {
       "dept_ja": "くらしの安全安心課 生活環境・交通係",
       "tel": "0265-79-3154",
