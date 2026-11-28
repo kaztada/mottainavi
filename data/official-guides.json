@@ -12456,12 +12456,6 @@
         "searchable": false
       }
     ],
-    "phone": {
-      "dept_ja": "町民生活課 生活環境担当",
-      "tel": "0556-22-7209",
-      "source_url": "https://www.town.fujikawa.yamanashi.jp/docs/2023082400115/",
-      "checked_at": "2026-11-29"
-    },
     "source": "公式への導線 10段目 2026-11-25"
   },
   "showa-town": {
@@ -12950,13 +12944,6 @@
   "shimosuwa-town": {
     "checked_at": "2026-11-29",
     "links": [
-      {
-        "kind": "top",
-        "url": "https://www.town.shimosuwa.lg.jp/www/genre/1000100000035/index.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      },
       {
         "kind": "app",
         "url": "https://www.town.shimosuwa.lg.jp/www/contents/1565320606799/index.html",
