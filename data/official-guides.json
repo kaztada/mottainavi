@@ -25231,15 +25231,6 @@
   },
   "setochi-town": {
     "checked_at": "2026-11-29",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.town.setouchi.lg.jp/cho/kurashi/gomi/index.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
     "phone": {
       "dept_ja": "環境衛生課 生活環境係",
       "tel": "0997-72-1057",
@@ -25672,15 +25663,6 @@
   },
   "kitadaito-village": {
     "checked_at": "2026-11-29",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://vill.kitadaito.okinawa.jp/mokuteki/gomi_recycle/",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
     "phone": {
       "dept_ja": "福祉衛生課",
       "tel": "09802-3-4055",
