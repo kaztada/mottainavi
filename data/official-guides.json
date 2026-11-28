@@ -13378,15 +13378,6 @@
   },
   "nozawaonsen-village": {
     "checked_at": "2026-11-29",
-    "links": [
-      {
-        "kind": "app",
-        "url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000017/index.html",
-        "target": "html-page",
-        "document": "app",
-        "searchable": false
-      }
-    ],
     "phone": {
       "dept_ja": "民生課 住民係",
       "tel": "0269-85-3112",
