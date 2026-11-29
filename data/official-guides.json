@@ -12525,15 +12525,6 @@
   },
   "narusawa-village": {
     "checked_at": "2026-11-25",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.vill.narusawa.yamanashi.jp/gyosei/gomi/index.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
     "phone": {
       "dept_ja": "住民課",
       "tel": "0555-85-3082",
@@ -12843,19 +12834,6 @@
       "checked_at": "2026-11-15"
     },
     "source": "公式への導線 2段目 2026-11-15"
-  },
-  "sakuho-town": {
-    "checked_at": "2026-11-25",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.town.sakuho.nagano.jp/kurashi_tetsuzuki/sumai_seikatsu/gomi_recycle",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
-    "source": "公式への導線 10段目 2026-11-25"
   },
   "karuizawa-town": {
     "checked_at": "2026-11-25",
