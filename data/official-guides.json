@@ -10567,6 +10567,15 @@
   },
   "hachijo-town": {
     "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
     "phone": {
       "dept_ja": "住民課 環境係",
       "tel": "04996-2-1123",
@@ -11049,6 +11058,15 @@
   },
   "kaisei-town": {
     "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kaisei.kanagawa.jp/menu/107",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
     "phone": {
       "dept_ja": "環境課",
       "tel": "0465-84-0314",
