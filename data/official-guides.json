@@ -8429,6 +8429,369 @@
     ],
     "source": "公式への導線 4段目 2026-11-15"
   },
+  "ina-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.town.saitama-ina.lg.jp/0000007739.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "miyoshi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.town.saitama-miyoshi.lg.jp/life/gomi/2021-0729-1548-31.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "moroyama-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.moroyama.saitama.jp/soshikikarasagasu/seikatsukankyoka/kankyoukakari/gominowakekatadasikata/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "namegawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.namegawa.saitama.jp/soshikikarasagasu/kankyoka/gomi_kankyo_pet/2/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "レー缶の混入を発見【受付終了】滑川町家庭用生ごみ処理",
+          "工事に伴う自己搬入の一時停止について（予告）小型充電"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "ranzan-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.ranzan.saitama.jp/category/1-5-1-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課 環境担当",
+      "tel": "0493-62-0719",
+      "source_url": "https://www.town.ranzan.saitama.jp/0000007952.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "ogawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/10/2/5/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.ogawa.saitama.jp/gyosei/sosiki/10/2/149.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kawajima-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kawajima.saitama.jp/1023.htm",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.kawajima.saitama.jp/2576.htm",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "農政環境課 環境センター",
+      "tel": "049-297-5666",
+      "source_url": "https://www.town.kawajima.saitama.jp/2576.htm",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yoshimi-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "環境課 廃棄物対策係",
+      "tel": "0493-54-7811",
+      "source_url": "https://www.town.yoshimi.saitama.jp/soshiki/kankyo/4/4/3606.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "hatoyama-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.hatoyama.saitama.jp/kurashi/gomi_seikatsukankyo/gomi_recycle/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "メダルプロジェクト」回収終了について新型コロナウイル"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "地域創生環境課 環境保全・生活安全担当",
+      "tel": "049-296-5894",
+      "source_url": "https://www.town.hatoyama.saitama.jp/kurashi/gomi_seikatsukankyo/gomi_recycle/gomi_recycling.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tokigawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tokigawa.lg.jp/menu/41",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yokoze-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yokoze.saitama.jp/kurashi_detail/gomi-recycle",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課",
+      "tel": "0494-25-0118",
+      "source_url": "https://www.town.yokoze.saitama.jp/kurashi/gomi-recycle/1042",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "minano-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "町民生活課",
+      "tel": "0494-62-1232",
+      "source_url": "https://www.town.minano.saitama.jp/section/seikatu/264/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "higashichichibu-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.higashichichibu.saitama.jp/life/2/15/49/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "保健衛生課 環境衛生担当",
+      "tel": "0493-82-1777",
+      "source_url": "https://www.vill.higashichichibu.saitama.jp/soshiki/05/gominodashikata.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "saitama-misato-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0240/?lang=ja",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0240/?lang=ja",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.saitama-misato.lg.jp/0000001751.html"
+        }
+      }
+    ],
+    "phone": {
+      "dept_ja": "総務課 生活環境係",
+      "tel": "0495-76-1115",
+      "source_url": "https://www.town.saitama-misato.lg.jp/0000001751.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "saitama-kamikawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.town.kamikawa.saitama.jp/kurashi_tetsuduki/gomi_kankyou/3986.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "防災環境課",
+      "tel": "0495-77-2124",
+      "source_url": "https://www.town.kamikawa.saitama.jp/kurashi_tetsuduki/gomi_kankyou/3986.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kamisato-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.town.kamisato.saitama.jp/5459.htm",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "くらし安全課",
+      "tel": "0495-35-1226",
+      "source_url": "https://www.town.kamisato.saitama.jp/3188.htm",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yorii-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yorii.saitama.jp/life/2/14/45/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "バスマット等）のごみ収集停止について2018年3月2"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "miyashiro-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.miyashiro.lg.jp/category/1-7-0-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.miyashiro.lg.jp/0000018093.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0325/?lang=ja",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0325/?lang=ja",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.miyashiro.lg.jp/0000018093.html"
+        }
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "sugito-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.sugito.lg.jp/life/1/5/28/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.sugito.lg.jp/page/1180.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課 廃棄物担当",
+      "tel": "0480-38-0401",
+      "source_url": "https://www.town.sugito.lg.jp/page/1180.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "matsubushi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.matsubushi.lg.jp/category/1-4-1-2-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "choshi-city": {
     "checked_at": "2026-11-15",
     "links": [
@@ -9178,6 +9541,433 @@
     ],
     "source": "公式への導線 4段目 2026-11-15"
   },
+  "shisui-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shisui.chiba.jp/category/bunya/kurashi/recycle/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境商工課 環境対策室",
+      "tel": "043-382-2337",
+      "source_url": "https://www.town.shisui.chiba.jp/docs/2018062200021/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "sakae-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.sakae.chiba.jp/life-event/garbage/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "経済環境課 環境対策班",
+      "tel": "0476-33-7713",
+      "source_url": "https://www.town.sakae.chiba.jp/life-event/garbage/page007996.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kozaki-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.town.kozaki.chiba.jp/kurashi/living_bosai/seikatsu/threeR.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民課 生活環境係",
+      "tel": "0478-72-2113",
+      "source_url": "https://www.town.kozaki.chiba.jp/kurashi/living_bosai/seikatsu/gomi.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tako-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tako.chiba.jp/category/bunya/kankyo/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "テーションの設置・移動・廃止について多古町のごみ出し"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "0479-76-5406",
+      "source_url": "https://www.town.tako.chiba.jp/docs/2021021000037/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "chiba-tonosho-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tohnosho.chiba.jp/life_scene/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0092/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0092/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.tohnosho.chiba.jp/life_scene/gomi/3324.html"
+        }
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民課 生活環境係",
+      "tel": "0478-86-6072",
+      "source_url": "https://www.town.tohnosho.chiba.jp/life_scene/gomi/3324.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kujiyukuri-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kujukuri.chiba.jp/category/18-7-2-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "クのリサイクル倉庫の利用停止について[2024年7月"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "まちづくり課 環境係",
+      "tel": "0475-70-3166",
+      "source_url": "https://www.town.kujukuri.chiba.jp/0000008915.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shibayama-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shibayama.lg.jp/category/22-4-1-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yokoshibahikari-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yokoshibahikari.chiba.jp/life/1/9/45/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境防災課 環境班",
+      "tel": "0479-84-1216",
+      "source_url": "https://www.town.yokoshibahikari.chiba.jp/soshiki/5/13005.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "ichinomiya-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.ichinomiya.chiba.jp/kurashi/kankyo/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "地震災害義援金の受付期間終了のお知らせ南海トラフ巨大",
+          "輸出入は2027年までに廃止されます蛍光ランプ（蛍光"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "mutsuzawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0408/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0408/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.mutsuzawa.chiba.jp/kurashi/%E5%B9%B3%E6%88%9029%E5%B9%B4%E5%BA%A6%E7%89%88%E3%82%B4%E3%83%9F%E3%81%A8%E8%B3%87%E6%BA%90%E3%81%AE%E5%88%86%E3%81%91%E6%96%B9%E3%83%BB%E5%87%BA%E3%81%97%E6%96%B9.html"
+        }
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shirako-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shirako.lg.jp/category/3-5-14-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課 環境係",
+      "tel": "0475-33-2118",
+      "source_url": "https://www.town.shirako.lg.jp/0000002270.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nagara-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "建設環境課 生活環境係",
+      "tel": "0475-35-2114",
+      "source_url": "https://www.town.nagara.chiba.jp/soshiki/5/9897.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "chonan-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.chonan.chiba.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0408/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0408/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.chonan.chiba.jp/osirase/51810/"
+        }
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "otaki-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.otaki.chiba.jp/life_event/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "について(11月13日で終了）ライフイベントから探す"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課 環境センター係",
+      "tel": "0470-83-0331",
+      "source_url": "https://www.town.otaki.chiba.jp/life_event/gomi/1595.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "onjiyuku-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.onjuku.chiba.jp/sub1/6/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kiyonan-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kyonan.chiba.jp/life/1/13/69/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "chiyoda-ku": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.city.chiyoda.lg.jp/koho/kurashi/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.city.chiyoda.lg.jp/koho/kurashi/gomi/apuri.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境まちづくり部 千代田清掃事務所",
+      "tel": "03-3251-0566",
+      "source_url": "https://www.city.chiyoda.lg.jp/koho/kurashi/gomi/apuri.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "chuo-ku": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "環境土木部 中央清掃事務所",
+      "tel": "03-3562-1521",
+      "source_url": "https://www.city.chuo.lg.jp/a0039/kurashi/gomi/bunbetsu/gomidasidekomattara.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "minato-ku": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.city.minato.tokyo.jp/unei/201805gomibunbetuapuri.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shinjuku-ku": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.city.shinjuku.lg.jp/seikatsu/index09.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "bunkyo-ku": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "資源環境部 リサイクル清掃課",
+      "tel": "03-5803-1135",
+      "source_url": "https://www.city.bunkyo.lg.jp/b038/p000930.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "taito-ku": {
+    "checked_at": "2026-10-20",
+    "phone": {
+      "dept_ja": "清掃リサイクル課 廃棄物担当",
+      "tel": "03-5246-1018",
+      "source_url": "https://www.city.taito.lg.jp/kurashi/gomi/wakekata/gomiinfo/mobylebattery.html",
+      "checked_at": "2026-10-20"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "sumida-ku": {
+    "checked_at": "2026-10-17",
+    "phone": {
+      "dept_ja": "すみだ清掃事務所",
+      "tel": "03-3613-2228",
+      "source_url": "https://www.city.sumida.lg.jp/kurashi/gomi_recycle/kateikei/dekinai/kikenbutu.html",
+      "checked_at": "2026-10-17"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "koto-ku": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.city.koto.lg.jp/kurashi/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "ついて区の資源回収【受付終了】園芸土の回収【次回実施",
+          "の維持管理浄化槽の設置・廃止よくあるご質問同じ分類か",
+          "燃やすごみの出し方【受付終了】不要になった自転車の持"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境清掃部 清掃リサイクル課 清掃リサイクル係",
+      "tel": "03-3647-9181",
+      "source_url": "https://www.city.koto.lg.jp/381104/kurashi/gomi/kotogominavi.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shinagawa-ku": {
+    "checked_at": "2026-10-17",
+    "phone": {
+      "dept_ja": "品川区清掃事務所 事業係",
+      "tel": "03-3490-7051",
+      "source_url": "https://www.city.shinagawa.tokyo.jp/PC/kankyo/kankyo-gomi/gomi-kateigomi/gomi-kateigomi-dashikata/hpg000005605.html",
+      "checked_at": "2026-10-17"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "meguro-ku": {
     "checked_at": "2026-11-04",
     "links": [
@@ -9250,6 +10040,23 @@
     ],
     "source": "公式への導線 2段目 2026-11-15"
   },
+  "suginami-ku": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.city.suginami.tokyo.jp/s105/714.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false,
+        "known_stop_contexts": [
+          "31日をもちまして配信を終了します。併せて令和8年1",
+          "出し達人（マスター）配信終了のお知らせ現在ご利用いた"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "toshima-ku": {
     "checked_at": "2026-11-04",
     "links": [
@@ -9289,6 +10096,32 @@
       }
     ],
     "source": "公式への導線 2段目 2026-11-15"
+  },
+  "arakawa-ku": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.city.arakawa.tokyo.jp/portal/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "itabashi-ku": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.city.itabashi.tokyo.jp/tetsuduki/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
   },
   "nerima-ku": {
     "checked_at": "2026-11-15",
@@ -9336,6 +10169,16 @@
       "checked_at": "2026-11-04"
     },
     "source": "第2群の調査 2026-11-01"
+  },
+  "katsushika-ku": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "清掃事務所 作業係",
+      "tel": "03-3693-6113",
+      "source_url": "https://www.city.katsushika.lg.jp/kurashi/1000048/1001535/1001655.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
   },
   "edogawa-ku": {
     "checked_at": "2026-11-04",
@@ -9680,6 +10523,67 @@
     },
     "source": "公式への導線 5段目 2026-11-18"
   },
+  "okutama-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.okutama.tokyo.jp/gyosei/2/seikatsu_kankyo/gomi_recycle/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "oshima-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.oshima.tokyo.jp/life/1/11/36/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "水道環境課 生活環境係",
+      "tel": "04992-2-1478",
+      "source_url": "https://www.town.oshima.tokyo.jp/soshiki/suidou/gomi2025.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "miyake-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "地域整備課 環境整備係",
+      "tel": "04994-5-0938",
+      "source_url": "https://www.vill.miyake.tokyo.jp/kurashi/seikatsu_kankyou/kankyou_gomi_recycle/gomi.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "hachijo-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課 環境係",
+      "tel": "04996-2-1123",
+      "source_url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/gomikan/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "kawasaki-city": {
     "checked_at": "2026-11-04",
     "links": [
@@ -9985,6 +10889,19 @@
     ],
     "source": "公式への導線 2段目 2026-11-15"
   },
+  "hayama-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.hayama.lg.jp/Life_Sean/9/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "samukawa-town": {
     "checked_at": "2026-11-15",
     "links": [
@@ -10003,6 +10920,216 @@
       "checked_at": "2026-11-15"
     },
     "source": "公式への導線 4段目 2026-11-15"
+  },
+  "oiso-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "産業環境部 環境課 廃棄物係",
+      "tel": "0463-72-4438",
+      "source_url": "https://www.town.oiso.kanagawa.jp/kurashi/gomi/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "ninomiya-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "町民部 生活環境課 生活環境班",
+      "tel": "0463-71-5879",
+      "source_url": "https://www.town.ninomiya.kanagawa.jp/mirai_dukuri/0000001437.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nakai-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.nakai.kanagawa.jp/mokutekibetsudesagasu/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "http://www.gomisaku.jp/0066/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0066/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.nakai.kanagawa.jp/mokutekibetsudesagasu/gomi/1551.html"
+        }
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kanagawa-oi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.oi.kanagawa.jp/life/1/10/57/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "026年10月1日更新【廃止しました】リサイクル伝言",
+          "う！飲料工場バス見学会【廃止しました】リサイクル伝言",
+          "イブの実施について【受付終了】親子でリサイクルを学ぼ",
+          "年10月21日更新【受付終了】親子でリサイクルを学ぼ"
+        ]
+      },
+      {
+        "kind": "search",
+        "url": "http://www.gomisaku.jp/0037/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0037/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.oi.kanagawa.jp/soshiki/9/gomi-dashikata.html"
+        }
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課 環境担当",
+      "tel": "0465-85-5010",
+      "source_url": "https://www.town.oi.kanagawa.jp/soshiki/9/gomi-dashikata.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "matsuda-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://town.matsuda.kanagawa.jp/life/2/15/51/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "http://www.gomisaku.jp/0041/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0041/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://town.matsuda.kanagawa.jp/life/2/15/51/"
+        }
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境上下水道課 環境公園係",
+      "tel": "0465-83-1227",
+      "source_url": "https://town.matsuda.kanagawa.jp/soshiki/11/gomi.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yamakita-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yamakita.kanagawa.jp/category/1-5-1-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "剪定枝及び草の資源回収を終了いたします[2026年1"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課 生活環境班",
+      "tel": "0465-75-3656",
+      "source_url": "https://www.town.yamakita.kanagawa.jp/0000000479.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kaisei-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kaisei.kanagawa.jp/menu/107",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課",
+      "tel": "0465-84-0314",
+      "source_url": "https://www.town.kaisei.kanagawa.jp/info/84",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "hakone-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0420/?lang=ja",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0420/?lang=ja",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.hakone.kanagawa.jp/www/contents/1100000002184/index.html"
+        }
+      }
+    ],
+    "phone": {
+      "dept_ja": "箱根町環境センター",
+      "tel": "0460-83-6596",
+      "source_url": "https://www.town.hakone.kanagawa.jp/www/contents/1100000002184/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "aikawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.aikawa.kanagawa.jp/soshiki/kankyou_keizai/kankyo/haikibutsu/info/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kiyokawa-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kiyokawa.kanagawa.jp/scene/garbage/01/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境上下水道課",
+      "tel": "046-288-3862",
+      "source_url": "https://www.town.kiyokawa.kanagawa.jp/scene/garbage/4159.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
   },
   "nagaoka-city": {
     "checked_at": "2026-11-15",
@@ -10329,6 +11456,78 @@
     ],
     "source": "公式への導線 6段目 2026-11-20"
   },
+  "tagami-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "町民課 住民係",
+      "tel": "0256-57-6115",
+      "source_url": "https://www.town.tagami.niigata.jp/docs/85150.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "aga-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.aga.niigata.jp/kurashi_tetsuzuki/gomi_seikatsukankyo/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民生活課",
+      "tel": "0254-92-5761",
+      "source_url": "https://www.town.aga.niigata.jp/kurashi_tetsuzuki/gomi_seikatsukankyo/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "izumozaki-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "町民課 町民係",
+      "tel": "0258-78-2294",
+      "source_url": "https://www.town.izumozaki.niigata.jp/kurashi/seikatsu/gomi-dashikata.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yuzawa-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "企画産業観光部 環境農林課 環境施設係",
+      "tel": "025-788-0291",
+      "source_url": "https://www.town.yuzawa.lg.jp/kurashinojoho/kurashi_tetsuzuki/1/1/1/2766.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "sekikawa-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.sekikawa.niigata.jp/life/12/679/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "が変わります（相対契約の廃止について）農地に関する手",
+          "印鑑登録証亡失届印鑑登録廃止申請「住民票の写し等の第"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民税務課 住民環境班",
+      "tel": "0254-64-1471",
+      "source_url": "https://www.vill.sekikawa.niigata.jp/life/12/679/de704bfd4d48/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "toyama-city": {
     "checked_at": "2026-11-04",
     "links": [
@@ -10477,6 +11676,69 @@
       }
     ],
     "source": "公式への導線 2段目 2026-11-15"
+  },
+  "kamiichi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kamiichi.toyama.jp/life/1/12/64/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "1日更新一般廃棄物処分業廃止・変更届出書2026年4",
+          "出書一般廃棄物収集運搬業廃止・変更届出書一般廃棄物収",
+          "助します一般廃棄物処分業廃止・変更届出書一般廃棄物収",
+          "更新一般廃棄物収集運搬業廃止・変更届出書2026年4"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民課 生活環境班",
+      "tel": "076-472-2315",
+      "source_url": "https://www.town.kamiichi.toyama.jp/page/7056.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tateyama-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tateyama.toyama.jp/benrinaservice/gomi_recycle/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課 環境安全係",
+      "tel": "076-462-9963",
+      "source_url": "https://www.town.tateyama.toyama.jp/benrinaservice/gomi_recycle/11956.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nyuzen-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.nyuzen.toyama.jp/gyosei/kurashi_tetsuzuki/gomi_kankyo_petto/kateigomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民環境課 生活環境係",
+      "tel": "0765-72-1824",
+      "source_url": "https://www.town.nyuzen.toyama.jp/gyosei/kurashi_tetsuzuki/gomi_kankyo_petto/kateigomi/6667.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
   },
   "nanao-city": {
     "checked_at": "2026-11-19",
@@ -10628,6 +11890,82 @@
     },
     "source": "公式への導線 4段目 2026-11-15"
   },
+  "uchinada-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.uchinada.lg.jp/life/1/7/36/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "の上限に達したため受付を終了しました】令和8年度生ご"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課 環境管理室",
+      "tel": "076-286-6701",
+      "source_url": "https://www.town.uchinada.lg.jp/soshiki/jumin/2898.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shika-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shika.lg.jp/life/1/4/16/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "0767-32-1180",
+      "source_url": "https://www.town.shika.lg.jp/page/2058.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "hodatsushimizu-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.hodatsushimizu.jp/gyosei/kurashi_tetsuzuki/2/4/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境安全課",
+      "tel": "0767-29-8140",
+      "source_url": "https://www.hodatsushimizu.jp/soshiki/kankyo/2_1/4/4860.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "noto-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.noto.lg.jp/kurashi-tetsuzuki/gomi/3/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "制限中）柳田埋立処分場（休止中）奥能登クリーンセンタ"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "tsuruga-city": {
     "checked_at": "2026-11-19",
     "links": [
@@ -10743,6 +12081,97 @@
       "checked_at": "2026-11-19"
     },
     "source": "公式への導線 5段目 2026-11-18"
+  },
+  "eiheiji-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.eiheiji.lg.jp/200/206/216/217/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.eiheiji.lg.jp/200/206/216/217/p003027.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民税務課 住民窓口係",
+      "tel": "0776-61-3945",
+      "source_url": "https://www.town.eiheiji.lg.jp/200/206/216/217/p003027.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "minamiechizen-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "みらい創造課",
+      "tel": "0778-47-8013",
+      "source_url": "https://www.town.minamiechizen.lg.jp/kurasi/101/116/p001929.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "echizen-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.echizen.fukui.jp/kurashi/05/01/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民環境課",
+      "tel": "0778-34-8708",
+      "source_url": "https://www.town.echizen.fukui.jp/kurashi/05/01/p006314.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "fukui-oi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.ohi.fukui.jp/1001/1204/27/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.ohi.fukui.jp/object/object04/p19945.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民窓口課",
+      "tel": "0770-77-4053",
+      "source_url": "https://www.town.ohi.fukui.jp/object/object04/p19945.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "fukui-wakasa-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "環境安全課",
+      "tel": "0770-45-9126",
+      "source_url": "https://www.town.fukui-wakasa.lg.jp/kurashi_tetsuzuki/gomi_recycle/1163.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
   },
   "kofu-city": {
     "checked_at": "2026-11-04",
@@ -11001,6 +12430,164 @@
       "checked_at": "2026-11-20"
     },
     "source": "公式への導線 6段目 2026-11-20"
+  },
+  "ichikawamisato-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "055-272-6092",
+      "source_url": "https://www.town.ichikawamisato.yamanashi.jp/20life/20discretion/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "hayakawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.hayakawa.yamanashi.jp/people/garbage/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "持管理>浄化槽の廃止届、休止届、再開届について>一般",
+          "浄化槽維持管理>浄化槽の廃止届、休止届、再開届につい"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "fujikawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.fujikawa.yamanashi.jp/category/bunya/kurashi/kankyo_pet/garbage_recycling/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民生活課 生活環境担当",
+      "tel": "0556-22-7209",
+      "source_url": "https://www.town.fujikawa.yamanashi.jp/docs/2023082400115/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "showa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.showa.yamanashi.jp/life/1/9/50/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境経済課",
+      "tel": "055-275-8355",
+      "source_url": "https://www.town.showa.yamanashi.jp/site/gomi/4657.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nishikatsura-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.town.nishikatsura.yamanashi.jp/info/1227",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "税務住民課 環境係",
+      "tel": "0555-25-2171",
+      "source_url": "https://www.town.nishikatsura.yamanashi.jp/info/1227",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "oshino-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.oshino.lg.jp/life/1/9/52/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境水道課 環境衛生係",
+      "tel": "0555-84-7781",
+      "source_url": "https://www.vill.oshino.lg.jp/page/1543.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yamanakako-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.yamanakako.lg.jp/menu/4",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "クリーンセンター",
+      "tel": "0555-62-5374",
+      "source_url": "https://www.vill.yamanakako.lg.jp/info/1465",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "narusawa-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "住民課",
+      "tel": "0555-85-3082",
+      "source_url": "https://www.vill.narusawa.yamanashi.jp/gyosei/machizukuri_kankyo/gomi_recycle/958.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "fujikawaguchiko-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.fujikawaguchiko.lg.jp/life/?no=10",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.fujikawaguchiko.lg.jp/life/info.php?if_id=6799&no=10",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課",
+      "tel": "0555-72-3169",
+      "source_url": "https://www.town.fujikawaguchiko.lg.jp/life/info.php?if_id=6799&no=10",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
   },
   "nagano-city": {
     "checked_at": "2026-11-15",
@@ -11277,6 +12864,572 @@
       "checked_at": "2026-11-15"
     },
     "source": "公式への導線 2段目 2026-11-15"
+  },
+  "karuizawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.karuizawa.lg.jp/site/garbage-recycle/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "夏期のじん芥処理場の開場終了について2026年7月6"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境課 衛生係",
+      "tel": "0267-45-8556",
+      "source_url": "https://www.town.karuizawa.lg.jp/site/garbage-recycle/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "miyota-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.miyota.nagano.jp/category/gomirecycling/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民課 環境衛生係",
+      "tel": "0267-32-3114",
+      "source_url": "https://www.town.miyota.nagano.jp/category/gomirecycling/5306.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tateshina-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tateshina.nagano.jp/kurashi/gomi_pet_kankyo/gomi/kateigomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設環境課 生活環境係",
+      "tel": "0267-88-8411",
+      "source_url": "https://www.town.tateshina.nagano.jp/kurashi/gomi_pet_kankyo/gomi/kateigomi/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nagawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.nagawa.nagano.jp/soshiki/juminseikatsuka/kankyoondankataisaku/1/2/1/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shimosuwa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "app",
+        "url": "https://www.town.shimosuwa.lg.jp/www/contents/1565320606799/index.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "fujimi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.fujimi.lg.jp/life/4/22/145/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設課 環境係",
+      "tel": "0266-62-9114",
+      "source_url": "https://www.town.fujimi.lg.jp/page/fujimi-garbage.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "hara-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.hara.lg.jp/kurashi/gomi/sutekata/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設水道課 環境係",
+      "tel": "0266-79-7933",
+      "source_url": "https://www.vill.hara.lg.jp/docs/1147.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "minowa-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "くらしの安全安心課 生活環境・交通係",
+      "tel": "0265-79-3154",
+      "source_url": "https://www.town.minowa.lg.jp/soshiki/kurashi_anzen/gyomu/1/2/367.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "iijima-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.iijima.lg.jp/life/?category=11",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "来飛行（令和8年11月）停止くらし・手続き届出・証明"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "minamiminowa-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "住民環境課 生活環境係",
+      "tel": "0265-72-2106",
+      "source_url": "https://www.vill.minamiminowa.lg.jp/soshiki/jyumin/gominosyurui.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nakagawa-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.nakagawa.nagano.jp/life/1/10/59/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設環境課 環境係",
+      "tel": "0265-88-3051",
+      "source_url": "https://www.vill.nakagawa.nagano.jp/soshiki/kensetsu/1082.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "matsukawa-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.matsukawa.lg.jp/kurashi_tetsuzuki/gomi_kankyo_pet/gomitorecycle/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民税務課 環境係",
+      "tel": "0265-36-7046",
+      "source_url": "https://www.town.matsukawa.lg.jp/service/garbage_search/1719.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nagano-takamori-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.nagano-takamori.lg.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境水道課 環境係",
+      "tel": "0265-35-9409",
+      "source_url": "https://www.town.nagano-takamori.lg.jp/docs/22540.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "anan-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "http://www.town.anan.nagano.jp/category/tyomin/recycling/bunbetsu/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設環境課 環境水道係",
+      "tel": "0260-22-4053",
+      "source_url": "http://www.town.anan.nagano.jp/anan_town/gomi-calendar/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "achi-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.achi.lg.jp/life/1/10/20/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shimojo-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill-shimojo.jp/gyousei/kurashi/sumai/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tenryu-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill-tenryu.jp/category/administrative/living-procedures/waste-resources/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課 住民係",
+      "tel": "0260-32-1024",
+      "source_url": "https://www.vill-tenryu.jp/information/shushubi/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "takagi-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.takagi.lg.jp/category/bunya/kankyo/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "置に関する規定が県条例に移行します喬木村地球温暖化防"
+        ]
+      },
+      {
+        "kind": "app",
+        "url": "https://www.vill.takagi.lg.jp/doc/2025030300010/",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設環境課 環境林務係",
+      "tel": "0265-33-5127",
+      "source_url": "https://www.vill.takagi.lg.jp/doc/2026020500014/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "toyoka-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.nagano-toyooka.lg.jp/09sumai/03gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.vill.nagano-toyooka.lg.jp/09sumai/03gomi/02how_to/index.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設環境課 環境係",
+      "tel": "0265-35-9057",
+      "source_url": "https://www.vill.nagano-toyooka.lg.jp/09sumai/03gomi/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "omi-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.omi.nagano.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課",
+      "tel": "0263-67-4854",
+      "source_url": "https://www.vill.omi.nagano.jp/kurashi/gomi/jumin144.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yamagata-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.yamagata.nagano.jp/life/environment/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課 環境係",
+      "tel": "0263-98-3112",
+      "source_url": "https://www.vill.yamagata.nagano.jp/docs/1840.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "asahi-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.asahi.nagano.jp/official/kurashi_tetsuzuki/gomi_kankyo_pet/gomi_recycle/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "バスマット等）のごみ収集停止についてごみ・環境・ペッ"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "chikuhoku-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.chikuhoku.lg.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "matsukawa-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.matsukawa.nagano.jp/life/?category=10",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課 生活環境係",
+      "tel": "0261-62-3112",
+      "source_url": "https://www.vill.matsukawa.nagano.jp/life/?content=155",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "otari-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "住民福祉課 住民係",
+      "tel": "0261-82-2581",
+      "source_url": "https://www.vill.otari.nagano.jp/soshiki/juminfukushi-jumin/gyomu/2/295.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "sakaki-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.sakaki.nagano.jp/life/1/7/38/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民環境課 環境保全係",
+      "tel": "0268-75-6204",
+      "source_url": "https://www.town.sakaki.nagano.jp/page/1243.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "obuse-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.obuse.nagano.jp/life/recycling/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "いてご意見を募集します※終了しました2026年8月2"
+        ],
+        "known_head_stop_contexts": [
+          "いてご意見を募集します※終了しました住宅地における農"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民税務課 住民係",
+      "tel": "026-214-9109",
+      "source_url": "https://www.town.obuse.nagano.jp/docs/240837.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yamanochi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yamanouchi.nagano.jp/life_scene/1476.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民税務課 住民生活係",
+      "tel": "0269-33-3118",
+      "source_url": "https://www.town.yamanouchi.nagano.jp/kurashi/gomi/1234.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kijimadaira-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.kijimadaira.lg.jp/categories/kubun/kurashi/kankyo/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nozawaonsen-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "民生課 住民係",
+      "tel": "0269-85-3112",
+      "source_url": "https://www.vill.nozawaonsen.nagano.jp/www/contents/1050000000017/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "shinano-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shinano.lg.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民福祉課 環境係",
+      "tel": "026-255-5924",
+      "source_url": "https://www.town.shinano.lg.jp/docs/1907793.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "iizuna-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.iizuna.nagano.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民環境課 生活環境係",
+      "tel": "026-253-4762",
+      "source_url": "https://www.town.iizuna.nagano.jp/docs/583.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "sakae-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "民生課 住民福祉係",
+      "tel": "0269-87-3114",
+      "source_url": "http://www.vill.sakae.nagano.jp/docs/684.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
   },
   "gifu-city": {
     "checked_at": "2026-11-04",
@@ -23004,6 +25157,138 @@
     },
     "source": "公式への導線 3段目 2026-11-15"
   },
+  "satsuma-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.satsuma-net.jp/kurashi_tetsuzuki/gomi_kankyo/2/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "osaki-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kagoshima-osaki.lg.jp/so_densan/kurashi/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.kagoshima-osaki.lg.jp/kn_eisei/kurashi/eisei/bunbetsu-apri.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nakatane-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://town.nakatane.kagoshima.jp/kankyou/kurashi/gomi/gomi-risaikuru.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yakushima-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/gomi_kankyo_pet/1/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "スライドを再生スライドを停止ごみ・環境・ペットアクセ"
+        ]
+      },
+      {
+        "kind": "search",
+        "url": "https://www.town.yakushima.kagoshima.jp/kurashi_tetsuzuki/gomi_kankyo_pet/1/1/search.html",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "setochi-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "環境衛生課 生活環境係",
+      "tel": "0997-72-1057",
+      "source_url": "https://www.town.setouchi.lg.jp/kankyo/cho/kurashi/gomi/jiten.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tatsugo-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "0997-69-4525",
+      "source_url": "https://www.town.tatsugo.lg.jp/seikatsu/kurashi/kankyo/gomidashi.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "amagi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.amagi.lg.jp/kurashi/gomi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "器検査実施に伴うごみ搬入停止のお知らせ2026年9月",
+          "録入札契約関係規程等指名停止業者入札情報事業者向け情"
+        ],
+        "known_head_stop_contexts": [
+          "器検査実施に伴うごみ搬入停止のお知らせ台風18号罹災"
+        ]
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "wadomari-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "町民支援課",
+      "tel": "0997-84-3516",
+      "source_url": "https://www.town.wadomari.lg.jp/soumu/kurashi/gomi/gomi/index.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "china-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.china.lg.jp/kurashi/seikatsu-kankyo/1/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
   "naha-city": {
     "checked_at": "2026-11-15",
     "links": [
@@ -23174,5 +25459,255 @@
       "checked_at": "2026-11-15"
     },
     "source": "公式への導線 4段目 2026-11-15"
+  },
+  "ogimi-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "建設環境課 環境水道係",
+      "tel": "0980-44-3280",
+      "source_url": "https://www.vill.ogimi.okinawa.jp/kurashi/gomi/428.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "higashi-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.higashi.okinawa.jp/lifescene/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設環境課",
+      "tel": "0980-43-2205",
+      "source_url": "https://www.vill.higashi.okinawa.jp/lifescene/gomi/3567.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nakijin-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.nakijin.jp/pagtop/life_scene/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "motobu-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.motobu.okinawa.jp/doc/2025061100030/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "onna-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "村民課",
+      "tel": "098-966-1205",
+      "source_url": "https://www.vill.onna.okinawa.jp/living/eco/1484716763/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "ginoza-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "search",
+        "url": "https://www.vill.ginoza.okinawa.jp/mokuteki/gomidashi/bunbetsu/search.html",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "yomitan-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.yomitan.okinawa.jp/kurashi/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "大ごみの収集・直接搬入の停止についてくらし・手続き広"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "098-982-9214",
+      "source_url": "https://www.vill.yomitan.okinawa.jp/kurashi/gomi/7327.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kadena-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kadena.okinawa.jp/life/cat87/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kitanakagusuku-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.kitanakagusuku.lg.jp/bamen/711.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民生活課 環境対策係",
+      "tel": "098-935-2242",
+      "note_ja": "内線138",
+      "source_url": "https://www.vill.kitanakagusuku.lg.jp/bamen/711.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nishihara-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "search",
+        "url": "https://www.town.nishihara.okinawa.jp/garbage-item/search/search.php",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tokashiki-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.tokashiki.okinawa.jp/muranoshokai_kurashi_tetsuzuki/gomi_eco/1/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "zamami-village": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.zamami.okinawa.jp/kurashi/life/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課",
+      "tel": "098-896-4045",
+      "source_url": "https://www.vill.zamami.okinawa.jp/kurashi/life/gomi/1771917060/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "aguni-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "民生課",
+      "tel": "098-988-2017",
+      "source_url": "https://www.vill.aguni.okinawa.jp/kurashi/kateigomi/339.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tonaki-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "民生課",
+      "tel": "098-989-2317",
+      "source_url": "http://www.vill.tonaki.okinawa.jp/detail.jsp?id=57531&menuid=12295&funcid=1",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kitadaito-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "福祉衛生課",
+      "tel": "09802-3-4055",
+      "source_url": "https://vill.kitadaito.okinawa.jp/mokuteki/gomi_recycle/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "iheya-village": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "住民課",
+      "tel": "0980-46-2834",
+      "source_url": "https://www.vill.iheya.okinawa.jp/soshiki/5/3642.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "kumejima-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kumejima.okinawa.jp/categories/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境保全課",
+      "tel": "098-985-7126",
+      "source_url": "https://www.town.kumejima.okinawa.jp/docs/2026091800013/",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 10段目 2026-11-25"
+  },
+  "taketomi-town": {
+    "checked_at": "2026-11-25",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.taketomi.lg.jp/guide/gomi_recycle/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 10段目 2026-11-25"
   }
 }

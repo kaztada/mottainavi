@@ -5434,14 +5434,20 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "tokyo-toshima-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.toshimamura.org/",
+    "hosts": [
+      "www.toshimamura.org"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「利島村」、本文に「〒100-0301 東京都利島村248番地」"
   },
   "niijima-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.niijima.com/",
+    "hosts": [
+      "www.niijima.com"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「東京都新島村ホームページ」、本文に「〒100-0402 東京都新島村本村1丁目1番1号」"
   },
   "kozushima-village": {
     "top_url": "https://www.vill.kouzushima.tokyo.jp/",
@@ -5730,9 +5736,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "yugawara-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.town.yugawara.kanagawa.jp/",
+    "hosts": [
+      "www.town.yugawara.kanagawa.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「四季彩のまち湯河原公式ホームページ トップページ」、本文に「〒259-0392 神奈川県足柄下郡湯河原町中央2-2-1」"
   },
   "aikawa-town": {
     "top_url": "https://www.town.aikawa.kanagawa.jp/",
@@ -5965,9 +5974,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "kariwa-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.vill.kariwa.niigata.jp/",
+    "hosts": [
+      "www.vill.kariwa.niigata.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに接続(トップは /www/index.jsp へ転送し、転送先で確かめた)。題名「刈羽村 笑顔の村 かりわ」。住所は本文に無い(題名と村のドメインが根拠)"
   },
   "sekikawa-village": {
     "top_url": "https://www.vill.sekikawa.niigata.jp/",
@@ -6100,9 +6112,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "toyama-asahi-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.town.asahi.toyama.jp/",
+    "hosts": [
+      "www.town.asahi.toyama.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「ホーム／朝日町ホームページ - 下新川郡」、本文に「〒939-0793 富山県下新川郡朝日町道下1133」"
   },
   "kanazawa-city": {
     "top_url": null,
@@ -6755,14 +6770,20 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "komi-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.koumi-town.jp/",
+    "hosts": [
+      "www.koumi-town.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「小海町公式ホームページ」、本文に「〒384-1192 長野県南佐久郡小海町大字豊里57番地1」"
   },
   "nagano-kawakami-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.vill.kawakami.nagano.jp/www/index.html",
+    "hosts": [
+      "www.vill.kawakami.nagano.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「川上村ホームページ」、本文に「〒384-1405 長野県南佐久郡川上村大字大深山525」"
   },
   "minamimaki-village": {
     "top_url": "https://www.minamimakimura.jp/",
@@ -7054,9 +7075,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "kiso-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.town-kiso.com/",
+    "hosts": [
+      "www.town-kiso.com"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「木曽町公式サイト」、本文に「〒397-8588 長野県木曽郡木曽町福島2326番地6」"
   },
   "omi-village": {
     "top_url": "https://www.vill.omi.nagano.jp/",
@@ -7099,9 +7123,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "nagano-ikeda-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.ikedamachi.net/",
+    "hosts": [
+      "www.ikedamachi.net"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「長野県・あづみ野・池田町」、本文に「〒399-8696 長野県北安曇郡池田町大字池田3203-6」"
   },
   "matsukawa-village": {
     "top_url": "https://www.vill.matsukawa.nagano.jp/",
@@ -7144,9 +7171,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "nagano-takayama-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.vill.takayama.nagano.jp/",
+    "hosts": [
+      "www.vill.takayama.nagano.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「高山村」、本文に「〒382-8510 長野県上高井郡高山村大字高井4972」"
   },
   "yamanochi-town": {
     "top_url": "https://www.town.yamanouchi.nagano.jp/",
@@ -13319,14 +13349,20 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "mishima-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://mishimamura.com/",
+    "hosts": [
+      "mishimamura.com"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「鹿児島県三島村」、本文に「〒892-0821 鹿児島県鹿児島市名山町12番18号(役場は鹿児島市にある)」"
   },
   "kagoshima-toshima-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.tokara.jp/",
+    "hosts": [
+      "www.tokara.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「十島村役場公式サイト」、本文に「〒892-0822 鹿児島市泉町14番15号(役場は鹿児島市にある)」"
   },
   "satsuma-town": {
     "top_url": "https://www.satsuma-net.jp/",
@@ -13361,9 +13397,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "higashikushira-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.higashikushira.com/",
+    "hosts": [
+      "www.higashikushira.com"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「東串良町」、本文に「〒893-1693 鹿児島県肝属郡東串良町川西1543」"
   },
   "kinko-town": {
     "top_url": "https://www.town.kinko.lg.jp/",
@@ -13395,9 +13434,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "minamitane-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "http://www.town.minamitane.kagoshima.jp/",
+    "hosts": [
+      "www.town.minamitane.kagoshima.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに接続(https はつながらず、http でもう1回)。題名「トップページ」、本文に「〒891-3792 鹿児島県熊毛郡南種子町中之上2793-1」"
   },
   "yakushima-town": {
     "top_url": "https://www.town.yakushima.kagoshima.jp/",
@@ -13416,9 +13458,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "uken-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.uken.net/",
+    "hosts": [
+      "www.uken.net"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「鹿児島県宇検村公式ホームページ」。住所は本文が JavaScript で出るため確かめていない(題名が根拠)"
   },
   "setochi-town": {
     "top_url": "https://www.town.setouchi.lg.jp/",
@@ -13445,9 +13490,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "tokunoshima-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.tokunoshima-town.org/",
+    "hosts": [
+      "www.tokunoshima-town.org"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「徳之島町／ホーム」、本文に「〒891-7192 鹿児島県大島郡徳之島町亀津7203番地」"
   },
   "amagi-town": {
     "top_url": "https://www.town.amagi.lg.jp/",
@@ -13641,9 +13689,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "ie-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.iejima.org/",
+    "hosts": [
+      "www.iejima.org"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「伊江村トップページ | 伊江村公式ホームページ」、本文に「〒905-0592 沖縄県国頭郡伊江村字東江前38番地」"
   },
   "yomitan-village": {
     "top_url": "https://www.vill.yomitan.okinawa.jp/",
@@ -13662,9 +13713,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "chiyatan-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.chatan.jp/",
+    "hosts": [
+      "www.chatan.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「北谷町公式ホームページ」、本文に「〒904-0192 沖縄県中頭郡北谷町桑江一丁目1番1号」"
   },
   "kitanakagusuku-village": {
     "top_url": "https://www.vill.kitanakagusuku.lg.jp/",
@@ -13675,9 +13729,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "nakagusuku-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.vill.nakagusuku.okinawa.jp/",
+    "hosts": [
+      "www.vill.nakagusuku.okinawa.jp"
+    ],
+    "checked_at": "2026-11-25",
+    "basis": "人が確かめた: 2026-11-25 にトップに1回接続。題名「中城が好き　～誇りと愛着が生み出す　とよむ中城～」、本文に「〒901-2493 沖縄県中頭郡中城村字当間585番地1」"
   },
   "nishihara-town": {
     "top_url": "https://www.town.nishihara.okinawa.jp/",
