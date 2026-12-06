@@ -90,7 +90,7 @@ description: もったいナビの未対応の市町村に「公式への導線�
 
 ## 4b. この Mac での注意(11段目)
 
-- 町のサイトを開く `fetch` は、サンドボックスの外で動かす。中では中継の証明書で curl 60 の失敗が記録に残り、取り直されず、予算の URL も1つ使う。残ってしまったら、予算を通して取り直す(URL の数は増えない)。`guides -- fetch` は取り直しの指定を読まず、単独の `npm run fetch -- --refresh` は市ごとの接続を数えないので、11段目は短いスクリプトで `scripts/core/polite-fetch.ts` の `createFetcher`(curl は `scripts/core/guide-budget.ts` の `countingCurl(realCurl)` で包む)と `budgetedFetch(readBudget(dir), slug, url, (u) => fetcher.fetch(u, { refresh: true }), (g) => writeCityUsage(dir, slug, g))` を呼んだ(dir は `work/official-guides-budget`。転送先まで取り直すときは `{ run: { fetched: new Set() } }`)
+- 町のサイトを開く `fetch` は、サンドボックスの外で動かす。中では中継の証明書で curl 60 の失敗が記録に残り、取り直されず、予算の URL も1つ使う。残ってしまったら、予算を通して取り直す(URL の数は増えない)。`guides -- fetch` は取り直しの指定を読まず、単独の `npm run fetch -- --refresh` は市ごとの接続を数えないので、11段目は短いスクリプトで `scripts/core/polite-fetch.ts` の `createFetcher`(curl は `scripts/core/guide-budget.ts` の `countingCurl(realCurl)` で包む)と `budgetedFetch(readBudget(dir), slug, url, (u) => fetcher.fetch(u, { refresh: true }), (g) => writeCityUsage(dir, slug, g))` を呼んだ。`budgetedFetch` は予算に数え済みの URL なら接続が8回に達していても通すので、呼ぶ前に `readBudget(dir)[slug].connections` が 8 未満かを確かめ、8 なら取り直さない(dir は `work/official-guides-budget`。転送先まで取り直すときは `{ run: { fetched: new Set() } }`)
 - 使い捨ての worktree は、サンドボックスが `.claude/agents` の書き出しを止めるので、`git worktree add --no-checkout` のあと `sparse-checkout set --no-cone '/*' '!/.claude/agents/'` にしてから `checkout` する。apply の前に、統括の worktree の `data/cache/catalog/fetch-log.jsonl` を写す(調べ係の取得の記録はそちらにだけ追記される)
 
 ## 5. 塊ごとの Codex(統括)
