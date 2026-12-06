@@ -8196,22 +8196,6 @@
     ],
     "source": "公式への導線 3段目 2026-11-15"
   },
-  "kuki-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.city.kuki.lg.jp/machizukuri/gomi/bunbetsu/1007473.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false,
-        "label_ja": "地区ごとの分別の案内(地区を選ぶページ)",
-        "label_en": "Sorting guides by district (choose your district)",
-        "scope": "area-selector"
-      }
-    ],
-    "source": "第2群の調査 2026-11-01"
-  },
   "kitamoto-city": {
     "checked_at": "2026-11-15",
     "links": [
