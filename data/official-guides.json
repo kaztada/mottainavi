@@ -14038,6 +14038,18 @@
         "target": "html-page",
         "document": "html",
         "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0046/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0046/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.sakahogi.gifu.jp/life/category06/cate06_01.html"
+        }
       }
     ],
     "phone": {
@@ -14134,6 +14146,19 @@
       "source_url": "https://www.town.shirakawa.lg.jp/kurashi/gomi/1001829/1001831.html",
       "checked_at": "2026-12-06"
     },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "mitake-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.mitake.lg.jp/portal/life-process/trash-environment-hygiene/trash-recycle/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
     "source": "公式への導線 11段目 2026-12-06"
   },
   "shizuoka-city": {
@@ -15540,6 +15565,13 @@
         "url": "https://www.town.agui.lg.jp/category/1-5-6-1-0-0-0-0-0-0.html",
         "target": "html-page",
         "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.agui.lg.jp/0000008317.html",
+        "target": "html-page",
+        "document": "app",
         "searchable": false
       }
     ],
