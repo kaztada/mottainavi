@@ -7563,9 +7563,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "shirakawa-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.vill.shirakawa.lg.jp/",
+    "hosts": [
+      "www.vill.shirakawa.lg.jp"
+    ],
+    "checked_at": "2026-12-06",
+    "basis": "人が確かめた: 2026-12-06 にトップに1回接続。題名「ホーム/白川郷 | 白川村役場」、本文に「〒501-5692 岐阜県大野郡白川村鳩谷517」"
   },
   "shizuoka-city": {
     "top_url": "https://www.city.shizuoka.lg.jp/",
@@ -8269,9 +8272,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "toyone-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.vill.toyone.aichi.jp/",
+    "hosts": [
+      "www.vill.toyone.aichi.jp"
+    ],
+    "checked_at": "2026-12-06",
+    "basis": "人が確かめた: 2026-12-06 にトップをブラウザーで1回開いた(手元の curl は証明書の連鎖の不足で止まった)。題名「ホーム／とよね村 Toyone Village Official Site」、本文に「〒449-0403 愛知県北設楽郡豊根村下黒川字蕨平2番地」"
   },
   "tsu-city": {
     "top_url": "https://www.info.city.tsu.mie.jp/",

@@ -8196,22 +8196,6 @@
     ],
     "source": "公式への導線 3段目 2026-11-15"
   },
-  "kuki-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.city.kuki.lg.jp/machizukuri/gomi/bunbetsu/1007473.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false,
-        "label_ja": "地区ごとの分別の案内(地区を選ぶページ)",
-        "label_en": "Sorting guides by district (choose your district)",
-        "scope": "area-selector"
-      }
-    ],
-    "source": "第2群の調査 2026-11-01"
-  },
   "kitamoto-city": {
     "checked_at": "2026-11-15",
     "links": [
@@ -8722,7 +8706,7 @@
     "source": "公式への導線 10段目 2026-11-25"
   },
   "miyashiro-town": {
-    "checked_at": "2026-11-25",
+    "checked_at": "2026-12-07",
     "links": [
       {
         "kind": "top",
@@ -10522,6 +10506,16 @@
       "checked_at": "2026-11-19"
     },
     "source": "公式への導線 5段目 2026-11-18"
+  },
+  "hinode-town": {
+    "checked_at": "2026-11-25",
+    "phone": {
+      "dept_ja": "協働推進課 環境政策係",
+      "tel": "042-588-5068",
+      "source_url": "https://www.town.hinode.tokyo.jp/0000000162.html",
+      "checked_at": "2026-11-25"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
   },
   "okutama-town": {
     "checked_at": "2026-11-25",
@@ -13833,6 +13827,324 @@
     },
     "source": "公式への導線 6段目 2026-11-20"
   },
+  "ginan-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.ginan.lg.jp/1991.htm",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "くらし安全課",
+      "tel": "058-247-1360",
+      "source_url": "https://www.town.ginan.lg.jp/1991.htm",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "kasamatsu-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kasamatsu.gifu.jp/category/bunya/kurashi/gomi_risaikuru_ikimono/gomi_sigen/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "の無償配布について（事業終了のお知らせ）(2026年"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境経済課",
+      "tel": "058-388-1114",
+      "source_url": "https://www.town.kasamatsu.gifu.jp/docs/2013012000058/",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "yoro-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yoro.gifu.jp/life/environment/1001711/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.yoro.gifu.jp/life/environment/1001711/1001713.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民福祉部 住民環境課",
+      "tel": "0584-32-1104",
+      "source_url": "https://www.town.yoro.gifu.jp/life/environment/1001711/1001713.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "tarui-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tarui.lg.jp/life/1/8/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民課 環境衛生係",
+      "tel": "0584-22-7510",
+      "source_url": "https://www.town.tarui.lg.jp/site/gomi-risaikuru/",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "sekigahara-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.sekigahara.gifu.jp/2979.htm",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "水道環境課",
+      "tel": "0584-43-3053",
+      "source_url": "https://www.town.sekigahara.gifu.jp/2979.htm",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "godo-town": {
+    "checked_at": "2026-12-06",
+    "phone": {
+      "dept_ja": "産業環境課 生活環境係",
+      "tel": "0584-27-0178",
+      "source_url": "https://www.town.godo.gifu.jp/life/gimi_ri/gimi_ri01.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "wanochi-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://town.wanouchi.gifu.jp/portal/life-process/trash-environment/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "anpachi-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.anpachi.lg.jp/category/1-3-1-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "0584-64-7105",
+      "source_url": "https://www.town.anpachi.lg.jp/0000001398.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "ibigawa-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.ibigawa.lg.jp/life/1/8/38/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "gifu-ono-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town-ono.jp/category/6-7-12-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town-ono.jp/0000001657.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "民生部 環境生活課",
+      "tel": "0585-35-5372",
+      "source_url": "https://www.town-ono.jp/0000001657.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "sakahogi-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.sakahogi.gifu.jp/life/category06/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0046/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0046/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.town.sakahogi.gifu.jp/life/category06/cate06_01.html"
+        }
+      }
+    ],
+    "phone": {
+      "dept_ja": "産業環境課",
+      "tel": "0574-66-2408",
+      "source_url": "https://www.town.sakahogi.gifu.jp/life/category06/cate06_01.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "tomika-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tomika.gifu.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "産業環境課 産業環境係",
+      "tel": "0574-54-2113",
+      "source_url": "https://www.town.tomika.gifu.jp/docs/2886732.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "kawabe-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.kawabe-gifu.jp/?page_id=8001",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0025/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0025/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "https://www.kawabe-gifu.jp/?page_id=8001"
+        }
+      }
+    ],
+    "phone": {
+      "dept_ja": "産業環境課",
+      "tel": "0574-53-7212",
+      "source_url": "https://www.kawabe-gifu.jp/?page_id=827&sosiki=sangyo",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "hichiso-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.hichiso.jp/top/life/kurasi/rubbish/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "産業建設課 産業係",
+      "tel": "0574-48-1101",
+      "source_url": "https://www.hichiso.jp/top/life/kurasi/rubbish/",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "shirakawa-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shirakawa.lg.jp/kurashi/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "建設環境課 水道環境係",
+      "tel": "0574-70-1322",
+      "source_url": "https://www.town.shirakawa.lg.jp/kurashi/gomi/1001829/1001831.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "mitake-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.mitake.lg.jp/portal/life-process/trash-environment-hygiene/trash-recycle/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
   "shizuoka-city": {
     "checked_at": "2026-11-04",
     "links": [
@@ -14245,6 +14557,153 @@
       "checked_at": "2026-11-19"
     },
     "source": "公式への導線 5段目 2026-11-18"
+  },
+  "higashiizu-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.higashiizu.lg.jp/soshiki/jyumin_fukushika/1/1/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民福祉課 窓口係",
+      "tel": "0557-95-6203",
+      "source_url": "https://www.town.higashiizu.lg.jp/soshiki/jyumin_fukushika/1/1/531.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "kawazu-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kawazu.shizuoka.jp/choumin/life12/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民生活課 窓口係",
+      "tel": "0558-34-1932",
+      "source_url": "https://www.town.kawazu.shizuoka.jp/choumin/life12/shigengomirecyclestation/",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "minamiizu-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.minamiizu.shizuoka.jp/category/bunya/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "0558-62-6270",
+      "source_url": "https://www.town.minamiizu.shizuoka.jp/docs/2014082700015/",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "matsuzaki-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.matsuzaki.shizuoka.jp/categories/quicksearch/gomirisaikuru/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "0558-42-3969",
+      "source_url": "https://www.town.matsuzaki.shizuoka.jp/docs/2016011900022/",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "nagaizumi-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.nagaizumi.lg.jp/garbage_recycle/1/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "建設候補地を公募します（終了しました）12月は不法投"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "くらし環境課 くらし環境チーム",
+      "tel": "055-989-5514",
+      "source_url": "https://www.town.nagaizumi.lg.jp/garbage_recycle/1/11579.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "oyama-town": {
+    "checked_at": "2026-12-06",
+    "phone": {
+      "dept_ja": "くらし環境課 くらし環境班",
+      "tel": "0550-76-6130",
+      "source_url": "https://www.fuji-oyama.jp/page/1211.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "yoshida-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yoshida.shizuoka.jp/1137.htm",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "都市環境課 環境部門",
+      "tel": "0548-33-2102",
+      "source_url": "https://www.town.yoshida.shizuoka.jp/6940.htm",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "kawanehon-town": {
+    "checked_at": "2026-12-06",
+    "phone": {
+      "dept_ja": "くらし環境課 生活環境室",
+      "tel": "0547-56-2236",
+      "source_url": "https://www.town.kawanehon.shizuoka.jp/kurashi_tetsuduki/3/16479.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "shizuoka-mori-town": {
+    "checked_at": "2026-12-06",
+    "phone": {
+      "dept_ja": "住民生活課 生活環境係",
+      "tel": "0538-85-6314",
+      "source_url": "https://www.town.morimachi.shizuoka.jp/gyosei/machinososhiki/juminseikatsuka/seikatsukankyokakari/1/1/1063.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
   },
   "nagoya-city": {
     "checked_at": "2026-11-19",
@@ -15007,6 +15466,101 @@
     },
     "source": "公式への導線 3段目 2026-11-15"
   },
+  "toyoyama-town": {
+    "checked_at": "2026-12-06",
+    "phone": {
+      "dept_ja": "生活福祉部 住民課 環境保全グループ",
+      "tel": "0568-28-0916",
+      "source_url": "https://www.town.toyoyama.lg.jp/kurashi/sigen/1007929/index.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "fuso-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.fuso.lg.jp/kurashi/1001651/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.fuso.lg.jp/kurashi/1001651/1003417.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活安全部 環境課 環境グループ",
+      "tel": "0587-92-4112",
+      "source_url": "https://www.town.fuso.lg.jp/kurashi/1001651/1003417.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "oharu-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.oharu.aichi.jp/4459.htm",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "tobishima-village": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.tobishima.aichi.jp/kurashi/gomi/1001665/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.vill.tobishima.aichi.jp/kurashi/gomi/1001665/1001669.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "民生部 保健環境課",
+      "tel": "0567-52-1001",
+      "source_url": "https://www.vill.tobishima.aichi.jp/kurashi/gomi/1001665/1001669.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "agui-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.agui.lg.jp/category/1-5-6-1-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.agui.lg.jp/0000008317.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
   "higashiura-town": {
     "checked_at": "2026-11-15",
     "links": [
@@ -15019,6 +15573,103 @@
       }
     ],
     "source": "公式への導線 2段目 2026-11-15"
+  },
+  "minamichita-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.minamichita.lg.jp/kurashi/gomi/1000993/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "aichi-mihama-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.aichi-mihama.lg.jp/kurashi-tetsuzuki/gomi-recycle/3745.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "taketoyo-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.taketoyo.lg.jp/kurashi/1001503/1001562/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "kota-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kota.lg.jp/site/kota-gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "shitara-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shitara.lg.jp/life/1/12/86/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.shitara.lg.jp/soshiki/4/6522.html",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活課",
+      "tel": "0536-62-0522",
+      "source_url": "https://www.town.shitara.lg.jp/soshiki/4/6522.html",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
+  },
+  "toei-town": {
+    "checked_at": "2026-12-06",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.toei.aichi.jp/1371.htm",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "生活環境課",
+      "tel": "0536-76-0504",
+      "source_url": "https://www.town.toei.aichi.jp/1371.htm",
+      "checked_at": "2026-12-06"
+    },
+    "source": "公式への導線 11段目 2026-12-06"
   },
   "tsu-city": {
     "checked_at": "2026-11-15",
