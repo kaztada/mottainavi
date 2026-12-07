@@ -2460,9 +2460,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "ogata-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.vill.ogata.akita.jp/",
+    "hosts": [
+      "www.vill.ogata.akita.jp"
+    ],
+    "checked_at": "2026-12-08",
+    "basis": "人が確かめた: 2026-12-08 にトップをブラウザーで1回開いた(本文は JavaScript で出る。/genre/living へ転送)。題名「総合トップ | 大潟村役場」、本文に「〒010-0494 秋田県 南秋田郡 大潟村字中央1-1」"
   },
   "akita-misato-town": {
     "top_url": "https://www.town.misato.akita.jp/",
@@ -9982,9 +9985,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "wakayama-mihama-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "http://www.town.mihama.wakayama.jp/",
+    "hosts": [
+      "www.town.mihama.wakayama.jp"
+    ],
+    "checked_at": "2026-12-08",
+    "basis": "人が確かめた: 2026-12-08 にトップに接続(https は応答せず、http で1回)。題名「美浜町」、本文に「〒644-0044 和歌山県日高郡美浜町和田1138」"
   },
   "wakayama-hidaka-town": {
     "top_url": "http://www.town.wakayama-hidaka.lg.jp/",
@@ -12690,9 +12696,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "kumamoto-takamori-town": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.town.kumamoto-takamori.lg.jp/",
+    "hosts": [
+      "www.town.kumamoto-takamori.lg.jp"
+    ],
+    "checked_at": "2026-12-08",
+    "basis": "人が確かめた: 2026-12-08 にトップに1回接続。題名「高森町ホームページ トップページ」。住所は本文に無い(題名と、自治体だけが使える lg.jp の熊本の高森町のドメインが根拠。4段目の常総と同じ)"
   },
   "nishihara-village": {
     "top_url": "https://www.vill.nishihara.kumamoto.jp/",
@@ -12831,9 +12840,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "kuma-village": {
-    "top_url": null,
-    "hosts": [],
-    "basis": "自動: 確かめた市のトップが無い(人が確かめて入れる)"
+    "top_url": "https://www.kumamura.com/",
+    "hosts": [
+      "www.kumamura.com"
+    ],
+    "checked_at": "2026-12-08",
+    "basis": "人が確かめた: 2026-12-08 にトップをブラウザーで1回開いた(/default.html へ転送)。題名「球磨村公式サイト」、本文に「〒869-6401 熊本県球磨郡球磨村大字渡丙1730番地」と法人番号 4000020435139"
   },
   "asagiri-town": {
     "top_url": "https://www.town.asagiri.lg.jp/",
