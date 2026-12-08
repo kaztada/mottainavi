@@ -2460,12 +2460,12 @@
     "basis": "自動: official-url の確かめ(Wikidata の候補に1回接続、data-model §30)"
   },
   "ogata-village": {
-    "top_url": "https://www.vill.ogata.akita.jp/",
+    "top_url": "https://www.vill.ogata.akita.jp/genre/living",
     "hosts": [
       "www.vill.ogata.akita.jp"
     ],
     "checked_at": "2026-12-08",
-    "basis": "人が確かめた: 2026-12-08 にトップをブラウザーで1回開いた(本文は JavaScript で出る。/genre/living へ転送)。題名「総合トップ | 大潟村役場」、本文に「〒010-0494 秋田県 南秋田郡 大潟村字中央1-1」"
+    "basis": "人が確かめた: 2026-12-08 にトップをブラウザーで1回開いた(本文は JavaScript で出る。/genre/living へ転送)。題名「総合トップ | 大潟村役場」、本文に「〒010-0494 秋田県 南秋田郡 大潟村字中央1-1」。トップ / は本文が空(JavaScript で移る)なので、見張りが題名で確かめられるよう top_url は移った先の /genre/living にした"
   },
   "akita-misato-town": {
     "top_url": "https://www.town.misato.akita.jp/",
