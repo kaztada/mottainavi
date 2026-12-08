@@ -906,6 +906,37 @@
     ],
     "source": "公式への導線 7段目 2026-11-21"
   },
+  "kuromatsunai-town": {
+    "checked_at": "2026-11-21",
+    "links": [
+      {
+        "kind": "search",
+        "url": "https://www.gomisaku.jp/0337/",
+        "target": "html-page",
+        "document": "search",
+        "searchable": false,
+        "final_url": "https://www.gomisaku.jp/0337/",
+        "via": {
+          "id": "gomisaku",
+          "linked_from": "http://www.kuromatsunai.com/"
+        }
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
+  "rankoshi-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://town.rankoshi.hokkaido.jp/administration/life/category/?category=20",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "niseko-town": {
     "checked_at": "2026-11-21",
     "links": [
@@ -1016,6 +1047,32 @@
     },
     "source": "公式への導線 7段目 2026-11-21"
   },
+  "kyowa-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kyowa.hokkaido.jp/life/?category=5",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      },
+      {
+        "kind": "app",
+        "url": "https://www.town.kyowa.hokkaido.jp/life/?content=958",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民生活課 生活安全係",
+      "tel": "0135-67-8783",
+      "source_url": "https://www.town.kyowa.hokkaido.jp/life/?content=958",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "iwanai-town": {
     "checked_at": "2026-11-21",
     "links": [
@@ -1054,6 +1111,17 @@
       }
     ],
     "source": "公式への導線 8段目 2026-11-21"
+  },
+  "shakotan-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民福祉課",
+      "tel": "0135-44-2113",
+      "note_ja": "内線288",
+      "source_url": "https://www.town.shakotan.lg.jp/contents/content0059.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "furubira-town": {
     "checked_at": "2026-11-21",
@@ -1102,6 +1170,16 @@
       "checked_at": "2026-11-21"
     },
     "source": "公式への導線 7段目 2026-11-21"
+  },
+  "akaigawa-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民課 衛生係",
+      "tel": "0135-48-6278",
+      "source_url": "https://www.akaigawa.com/kurashi/hoken/index64.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "nanporo-town": {
     "checked_at": "2026-11-21",
@@ -1506,6 +1584,17 @@
     },
     "source": "公式への導線 7段目 塊E2 2026-11-21"
   },
+  "otoineppu-village": {
+    "checked_at": "2026-11-21",
+    "phone": {
+      "dept_ja": "住民課 住民生活室 生活環境係",
+      "tel": "01656-5-3312",
+      "note_ja": "内線35",
+      "source_url": "http://www.vill.otoineppu.hokkaido.jp/kurashi/gomi_kankyou/gomi_kankyou.html",
+      "checked_at": "2026-11-21"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "hokkaido-nakagawa-town": {
     "checked_at": "2026-11-22",
     "links": [
@@ -1599,6 +1688,16 @@
       "checked_at": "2026-11-21"
     },
     "source": "公式への導線 7段目 塊E2 2026-11-21"
+  },
+  "teshio-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民課 住民振興係",
+      "tel": "01632-9-7750",
+      "source_url": "https://www.teshiotown.hokkaido.jp/?page_id=362",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "sarufutsu-village": {
     "checked_at": "2026-11-21",
@@ -1788,6 +1887,25 @@
     },
     "source": "公式への導線 7段目 塊E2 2026-11-21"
   },
+  "koshimizu-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.koshimizu.hokkaido.jp/hotnews/category/153.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民生活課 住民活動係",
+      "tel": "0152-62-4472",
+      "source_url": "https://www.town.koshimizu.hokkaido.jp/hotnews/detail/00010593.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "kunneppu-town": {
     "checked_at": "2026-11-21",
     "phone": {
@@ -1905,6 +2023,17 @@
       "checked_at": "2026-11-21"
     },
     "source": "公式への導線 7段目 塊E2 2026-11-21"
+  },
+  "okoppe-town": {
+    "checked_at": "2026-11-21",
+    "phone": {
+      "dept_ja": "住民課 住民活動・環境係",
+      "tel": "0158-82-2164",
+      "note_ja": "内線226",
+      "source_url": "https://www.town.okoppe.lg.jp/cms/section/juumin/nbm3tm0000000avn.html?cp=nbm3tm0000001uog&cs=life03s2",
+      "checked_at": "2026-11-21"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "nishiokoppe-village": {
     "checked_at": "2026-11-15",
@@ -2278,6 +2407,25 @@
     },
     "source": "公式への導線 7段目 2026-11-21"
   },
+  "memuro-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.memuro.net/administration/soshiki/kankyoudoboku/dust-recycle/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "環境土木課",
+      "tel": "0155-62-9726",
+      "source_url": "https://www.memuro.net/administration/soshiki/kankyoudoboku/dust-recycle/gomi-cal.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "nakasatsunai-village": {
     "checked_at": "2026-11-21",
     "links": [
@@ -2473,6 +2621,25 @@
       }
     ],
     "source": "公式への導線 8段目 2026-11-21"
+  },
+  "urahoro-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.urahoro.jp/life/?category=9",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民課 町民生活係",
+      "tel": "015-576-2114",
+      "source_url": "https://www.urahoro.jp/life/?content=1086",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "kushiro-town": {
     "checked_at": "2026-11-21",
@@ -2855,6 +3022,16 @@
       }
     ],
     "source": "公式への導線 8段目 2026-11-21"
+  },
+  "imabetsu-town": {
+    "checked_at": "2026-11-21",
+    "phone": {
+      "dept_ja": "町民福祉課 福祉担当",
+      "tel": "0174-35-3004",
+      "source_url": "https://www.town.imabetsu.lg.jp/kurashi/sumai/bunbetsu.html",
+      "checked_at": "2026-11-21"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "yomogita-village": {
     "checked_at": "2026-11-22",
@@ -4179,6 +4356,19 @@
     ],
     "source": "公式への導線 8段目 2026-11-21"
   },
+  "shichigahama-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.shichigahama.com/benricho/keyword/kankyo_key01.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "rifu-town": {
     "checked_at": "2026-11-22",
     "links": [
@@ -5140,6 +5330,19 @@
     },
     "source": "公式への導線 9段目 2026-11-22"
   },
+  "yamagata-oguni-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.oguni.yamagata.jp/life/1/4/18/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "shirataka-town": {
     "checked_at": "2026-11-25",
     "links": [
@@ -5995,6 +6198,16 @@
       "checked_at": "2026-11-25"
     },
     "source": "公式への導線 9段目 2026-11-22"
+  },
+  "katsurao-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民生活課 住民生活係",
+      "tel": "0240-29-2112",
+      "source_url": "https://www.katsurao.org/soshiki/2/gomi.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "shinchi-town": {
     "checked_at": "2026-11-25",
@@ -7672,6 +7885,16 @@
     ],
     "source": "公式への導線 9段目 2026-11-22"
   },
+  "chiyoda-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民生活課 エコ推進係",
+      "tel": "0276-49-5200",
+      "source_url": "https://www.town.chiyoda.gunma.jp/jyumin/kankyo/kankyo011.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "oizumi-town": {
     "checked_at": "2026-11-24",
     "links": [
@@ -8195,6 +8418,19 @@
       }
     ],
     "source": "公式への導線 3段目 2026-11-15"
+  },
+  "kuki-city": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.city.kuki.lg.jp/machizukuri/gomi/bunbetsu/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "kitamoto-city": {
     "checked_at": "2026-11-15",
@@ -10549,6 +10785,27 @@
     },
     "source": "公式への導線 10段目 2026-11-25"
   },
+  "tokyo-toshima-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "環境建設課",
+      "tel": "04992-9-0014",
+      "source_url": "https://www.toshimamura.org/life/living/recycle.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
+  "niijima-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "民生課 民生係",
+      "tel": "04992-5-0243",
+      "note_ja": "内線108",
+      "source_url": "https://www.niijima.com/kurashi/seikatsu/gomi/index.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "miyake-village": {
     "checked_at": "2026-11-25",
     "phone": {
@@ -11093,6 +11350,19 @@
     },
     "source": "公式への導線 10段目 2026-11-25"
   },
+  "yugawara-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.yugawara.kanagawa.jp/life/1/13/75/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "aikawa-town": {
     "checked_at": "2026-11-25",
     "links": [
@@ -11498,6 +11768,19 @@
       "checked_at": "2026-11-25"
     },
     "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tsunan-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.tsunan.niigata.jp/life/1/3/15/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "sekikawa-village": {
     "checked_at": "2026-11-25",
@@ -12452,6 +12735,29 @@
     ],
     "source": "公式への導線 10段目 2026-11-25"
   },
+  "minobu-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.minobu.lg.jp/life/1/8/21/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
+  "yamanashi-nanbu-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "環境センター",
+      "tel": "0556-67-3619",
+      "source_url": "https://www.town.nanbu.yamanashi.jp/kakuka/kankyoucenter/kateigomi.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "fujikawa-town": {
     "checked_at": "2026-11-25",
     "links": [
@@ -12859,6 +13165,29 @@
     },
     "source": "公式への導線 2段目 2026-11-15"
   },
+  "komi-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.koumi-town.jp/office2/archives/life/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
+  "minamiaiki-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民課",
+      "tel": "0267-78-1050",
+      "source_url": "https://www.minamiaiki.jp/life-gomi.htm",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "karuizawa-town": {
     "checked_at": "2026-11-25",
     "links": [
@@ -13195,6 +13524,39 @@
     },
     "source": "公式への導線 10段目 2026-11-25"
   },
+  "oshika-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民税務課 住民係",
+      "tel": "0265-48-9044",
+      "source_url": "https://www.vill.ooshika.nagano.jp/%e3%81%94%e3%81%bf%e3%81%ae%e5%87%ba%e3%81%97%e6%96%b9-2/",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
+  "agematsu-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民福祉課 生活環境係",
+      "tel": "0264-52-4802",
+      "source_url": "https://www.town.agematsu.nagano.jp/kurashi/sumai_seikatsu/gomi/gomikaishu.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
+  "kiso-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town-kiso.com/kurashi/kankyo/100267/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "omi-village": {
     "checked_at": "2026-11-25",
     "links": [
@@ -13213,6 +13575,16 @@
       "checked_at": "2026-11-25"
     },
     "source": "公式への導線 10段目 2026-11-25"
+  },
+  "ikusaka-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民課",
+      "tel": "0263-69-3113",
+      "source_url": "https://www.village.ikusaka.nagano.jp/kurasi/gomi.htm",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "yamagata-village": {
     "checked_at": "2026-11-25",
@@ -13261,6 +13633,19 @@
       }
     ],
     "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nagano-ikeda-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.ikedamachi.net/category/1-6-1-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "matsukawa-village": {
     "checked_at": "2026-11-25",
@@ -13334,6 +13719,25 @@
       "checked_at": "2026-11-25"
     },
     "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nagano-takayama-village": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.takayama.nagano.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民税務課 生活環境係",
+      "tel": "026-214-9267",
+      "source_url": "https://www.vill.takayama.nagano.jp/docs/5732463.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "yamanochi-town": {
     "checked_at": "2026-11-25",
@@ -15466,6 +15870,19 @@
     },
     "source": "公式への導線 3段目 2026-11-15"
   },
+  "togo-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.aichi-togo.lg.jp/mokuteki/gomi/8813.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "toyoyama-town": {
     "checked_at": "2026-12-06",
     "phone": {
@@ -16008,6 +16425,19 @@
     },
     "source": "公式への導線 7段目 2026-11-21"
   },
+  "mie-asahi-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www2.town.asahi.mie.jp/www/genre/1670552739133/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "kawagoe-town": {
     "checked_at": "2026-11-21",
     "links": [
@@ -16045,6 +16475,16 @@
       "checked_at": "2026-11-21"
     },
     "source": "公式への導線 7段目 2026-11-21"
+  },
+  "mie-meiwa-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "生活環境課 環境係",
+      "tel": "0596-52-7117",
+      "source_url": "https://www.town.meiwa.mie.jp/kurashi/gomi/katei_gomi/1417.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "odai-town": {
     "checked_at": "2026-11-21",
@@ -16441,6 +16881,25 @@
     ],
     "source": "公式への導線 5段目 2026-11-18"
   },
+  "shiga-hino-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.shiga-hino.lg.jp/category/27-6-0-0-0-0-0-0-0-0.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "交通環境政策課 環境政策担当",
+      "tel": "0748-52-6578",
+      "source_url": "https://www.town.shiga-hino.lg.jp/0000006199.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "riyuo-town": {
     "checked_at": "2026-11-21",
     "links": [
@@ -16500,6 +16959,16 @@
       "checked_at": "2026-11-21"
     },
     "source": "公式への導線 7段目 2026-11-21"
+  },
+  "kora-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民人権課 生活環境係",
+      "tel": "0749-38-5063",
+      "source_url": "https://www.kouratown.jp/kurashi/bamenkarasagasu/gomirecycle/1398135610971.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "taga-town": {
     "checked_at": "2026-11-21",
@@ -19463,6 +19932,19 @@
     ],
     "source": "公式への導線 7段目 2026-11-21"
   },
+  "wakayama-mihama-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "http://www.town.mihama.wakayama.jp/bunya/recycle/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "wakayama-hidaka-town": {
     "checked_at": "2026-11-21",
     "links": [
@@ -19891,6 +20373,25 @@
       "checked_at": "2026-11-21"
     },
     "source": "公式への導線 8段目 2026-11-21"
+  },
+  "hoki-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.houki-town.jp/new1/10/12/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "地域整備課 環境整備室",
+      "tel": "0859-68-5539",
+      "source_url": "https://www.houki-town.jp/new1/10/12/gomi/",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "nichinan-town": {
     "checked_at": "2026-11-21",
@@ -22314,6 +22815,25 @@
     ],
     "source": "公式への導線 8段目 2026-11-21"
   },
+  "masaki-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.masaki.ehime.jp/life/1/3/15/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "町民課 生活環境係",
+      "tel": "089-985-4117",
+      "source_url": "https://www.town.masaki.ehime.jp/site/hikkoshisumai/gomi-calendar-h30.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "tobe-town": {
     "checked_at": "2026-11-22",
     "links": [
@@ -23562,6 +24082,22 @@
     },
     "source": "公式への導線 9段目 2026-11-22"
   },
+  "hirokawa-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.hirokawa.fukuoka.jp/life/gomi.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "んあ～る」からLINEに移行します。ライフシーンから"
+        ]
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "kawara-town": {
     "checked_at": "2026-11-24",
     "links": [
@@ -24277,6 +24813,25 @@
     ],
     "source": "公式への導線 9段目 2026-11-22"
   },
+  "shinkamigoto-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://official.shinkamigoto.net/goto_kurashi.php?wcid=i00005x5",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民生活課 環境班",
+      "tel": "0959-53-1161",
+      "source_url": "https://official.shinkamigoto.net/goto_kurashi_full.php?eid=07019&wcid=i00005x5",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "kumamoto-city": {
     "checked_at": "2026-11-15",
     "links": [
@@ -24658,6 +25213,19 @@
     },
     "source": "公式への導線 9段目 2026-11-22"
   },
+  "kumamoto-oguni-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.town.kumamoto-oguni.lg.jp/kantankensaku/kantan_kakyo",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "ubuyama-village": {
     "checked_at": "2026-11-24",
     "phone": {
@@ -24881,6 +25449,19 @@
       }
     ],
     "source": "公式への導線 9段目 2026-11-22"
+  },
+  "kuma-village": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.kumamura.com/list00154.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "asagiri-town": {
     "checked_at": "2026-11-24",
@@ -25841,6 +26422,16 @@
     ],
     "source": "公式への導線 10段目 2026-11-25"
   },
+  "higashikushira-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民課",
+      "tel": "0994-63-3102",
+      "source_url": "https://www.higashikushira.com/docs/2018031200014/",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "nakatane-town": {
     "checked_at": "2026-11-25",
     "links": [
@@ -25896,6 +26487,25 @@
       "checked_at": "2026-11-25"
     },
     "source": "公式への導線 10段目 2026-11-25"
+  },
+  "tokunoshima-town": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.tokunoshima-town.org/kurashi/gomi/index.html",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民生活課 生活環境係",
+      "tel": "0997-82-1114",
+      "source_url": "https://www.tokunoshima-town.org/jyuminseikatsuka/kurashi/gomi/gominowakekata-dasikata.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "amagi-town": {
     "checked_at": "2026-11-25",
@@ -26189,6 +26799,16 @@
     ],
     "source": "公式への導線 10段目 2026-11-25"
   },
+  "ie-village": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "建設課 伊江村Ｅ＆Ｃセンター",
+      "tel": "0980-50-6550",
+      "source_url": "https://www.iejima.org/document/2015022000233/",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "yomitan-village": {
     "checked_at": "2026-11-25",
     "links": [
@@ -26224,6 +26844,16 @@
     ],
     "source": "公式への導線 10段目 2026-11-25"
   },
+  "chiyatan-town": {
+    "checked_at": "2026-12-08",
+    "phone": {
+      "dept_ja": "住民福祉部 保健衛生課",
+      "tel": "098-982-7033",
+      "source_url": "https://www.chatan.jp/seikatsuguide/gomi_recycle/oshirase/R8_nenmatugomi.html",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
+  },
   "kitanakagusuku-village": {
     "checked_at": "2026-11-25",
     "links": [
@@ -26243,6 +26873,41 @@
       "checked_at": "2026-11-25"
     },
     "source": "公式への導線 10段目 2026-11-25"
+  },
+  "nakagusuku-village": {
+    "checked_at": "2026-12-08",
+    "links": [
+      {
+        "kind": "top",
+        "url": "https://www.vill.nakagusuku.okinawa.jp/kurashi/gomi/",
+        "target": "html-page",
+        "document": "html",
+        "searchable": false,
+        "known_stop_contexts": [
+          "みの自己搬入受付一時利用停止のご案内ごみの分別・出し"
+        ],
+        "known_head_stop_contexts": [
+          "みの自己搬入受付一時利用停止のご案内ごみの分別・出し"
+        ]
+      },
+      {
+        "kind": "app",
+        "url": "https://www.vill.nakagusuku.okinawa.jp/kurashi/gomi/apri/",
+        "target": "html-page",
+        "document": "app",
+        "searchable": false,
+        "known_stop_contexts": [
+          "みの自己搬入受付一時利用停止のご案内ごみの分別・出し"
+        ]
+      }
+    ],
+    "phone": {
+      "dept_ja": "住民生活課 生活環境係",
+      "tel": "098-895-2132",
+      "source_url": "https://www.vill.nakagusuku.okinawa.jp/kurashi/gomi/apri/",
+      "checked_at": "2026-12-08"
+    },
+    "source": "公式への導線 再挑戦の段 2026-12-08"
   },
   "nishihara-town": {
     "checked_at": "2026-11-25",
