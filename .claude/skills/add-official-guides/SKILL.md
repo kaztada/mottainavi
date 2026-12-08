@@ -116,6 +116,7 @@ Codex は5〜10分かかる。塊ごとに worktree は別だが、**Codex(ま�
 ## 7. まとめて PR(統括)
 
 1. 統括の枝に戻り、全部の塊の `draft.json` を順に `MOTTAINAVI_OFFLINE=1 npm run guides -- apply`
+1b. `apply` は導線と電話の `checked_at` に実行した日を入れる。保存した本文を使ったときは、そのあとで、載せたページ(導線の URL・中の資料・紹介元。電話は出典)の本文を取得した日(fetch-log の fetched_at を日本時間に。いくつかあれば古いほう)にそろえる(10段目から)
 2. 人口10万人未満の市の台帳の文を直す(§40「公式への導線と台帳の文」。`npm run coverage -- apply`)
 3. §40 にこの段の結果の段落、roadmap の公式への導線の表に1行(手順書の変更もこの PR に含める)
 4. `npm run build-data -- --all` → `npm run check-data`・テスト・lint・build → 全体の Codex(0件まで)
