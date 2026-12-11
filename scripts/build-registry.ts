@@ -47,6 +47,20 @@ const SLUG_OVERRIDES: Record<string, string> = {
   "015148": "hokkaido-soya-esashi-town", // 枝幸町(宗谷総合振興局)
 }
 
+/**
+ * slug から作る英名が崩れる自治体の手動の英名(2026-12-08)。
+ * 総務省の読みは小さい「ょ」「ゅ」を大きく書くので、slug が「jiyo」「jiyu」になる。
+ * slug は URL なので変えず、英名だけを直す(一般の「jiyo」を機械的に直すと富士吉田などの正しい綴りまで変わるので名指しする)
+ */
+const NAME_EN_OVERRIDES: Record<string, string> = {
+  "104213": "Nakanojo Town", // 中之条町
+  "112119": "Honjo City", // 本庄市
+  "124036": "Kujukuri Town", // 九十九里町
+  "124435": "Onjuku Town", // 御宿町
+  "272299": "Shijonawate City", // 四條畷市
+  "335860": "Shinjo Village", // 新庄村
+}
+
 interface SourceRow {
   lg_code: string
   pref: string
@@ -132,7 +146,7 @@ async function main() {
       lg_code: row.lg_code,
       pref: row.pref,
       name_ja: row.name_ja,
-      name_en: municipalityNameEn(slug),
+      name_en: NAME_EN_OVERRIDES[row.lg_code] ?? municipalityNameEn(slug),
       status: prev?.status ?? "unsupported",
       official_url: prev?.official_url ?? null,
     }
