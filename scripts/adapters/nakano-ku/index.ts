@@ -75,6 +75,8 @@ export const nakanoKuConfig: StandardCsvConfig = {
       "https://www2.wagmap.jp/nakanodatamap/nakanodatamap/opendatafile/map_1/CSV/opendata_5000769.csv",
     select: (text) => text,
   },
+  watchLocalOnly:
+    "なかのデータマップ(www2.wagmap.jp)に GitHub のサーバーから届かない(fetch failed、2026-11-16〜12-14 の5週連続。2026-12-19 に Kaz の Mac から取得でき、目印は同じ)",
   encoding: "utf-8",
   headerPrefix: "",
   expectedMinItems: 850,
