@@ -318,6 +318,7 @@ scripts/
 - **取得元は設定ファイル**: データファイルの URL は `data/municipalities/<slug>/source.json`(`file_url` と、最後に確認したときの目印 `fingerprint`)。市の多くは更新のたびに新しい URL でファイルを出すので、コードに直書きせず、見張りが書き換えられるようにした
 - **検出**(`scripts/core/watch.ts`、アダプタの `watch`): 週1回、対象を1回だけ取得して目印を前回と比べる
   - `ckan`(東大阪市・鹿児島市): BODIK の API で、いちばん新しい CSV の URL と更新日時
+    - URL の言語の接頭辞(`/ja/dataset/…` の `/ja/`)は外して比べる(2026-12-19)。BODIK が同じリソースの URL を `/ja/` の有り無しで週ごとに入れ替えて返し、須賀川・山鹿・舞鶴で「目印だけ更新」の PR が続いたため(`normalizeCkanUrl`)
   - `page-link`(平塚市・横浜市・枚方市・河内長野市): 掲載ページの中の、データファイルへのリンク(リンクの文言で特定)。目印はリンク先・リンクの文言(ファイルサイズや更新月を含む)・直後の最終更新日
   - `page-content`(大阪市): 掲載ページ自体がデータ。品目表をパースした結果のハッシュ(ページのほかの部分の変更は無視)
 - **作り直し**(`npm run update-data -- --all --apply`、`scripts/update-data.ts`): 目印が違う市だけ、`source.json` を更新 → 取り直し → パイプライン。品目データが変われば `data_version`・`data_fetched_at` を今日の日付に。失敗した市は git で元に戻し、ほかの市は続ける

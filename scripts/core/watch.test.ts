@@ -4,6 +4,7 @@ import {
   detectFromCkan,
   detectFromContent,
   detectFromPage,
+  normalizeCkanUrl,
 } from "./watch"
 
 const PAGE = "https://www.example.lg.jp/keikaku/opendata.html"
@@ -55,6 +56,15 @@ describe("detectFromPage", () => {
 
 describe("detectFromCkan", () => {
   const pkg = (resources: object[]) => ({ success: true, result: { resources } })
+  it("BODIK の URL の /ja/ の有り無しは同じ目印にする(週ごとの入れ替わりを無視する)", () => {
+    const base =
+      "https://data.bodik.jp/dataset/89477a05/resource/fe4cfce8/download/262021_garbage_separation_20260330.csv"
+    const withJa = base.replace("bodik.jp/dataset/", "bodik.jp/ja/dataset/")
+    const a = detectFromCkan(pkg([{ url: base, format: "CSV", last_modified: "2026-08-04T01:25:06" }]))
+    const b = detectFromCkan(pkg([{ url: withJa, format: "CSV", last_modified: "2026-08-04T01:25:06" }]))
+    expect(b).toEqual(a)
+    expect(a.fileUrl).toBe(base)
+  })
   it("いちばん新しい CSV のリソースを拾う(HTML など他の形式は無視)", () => {
     const d = detectFromCkan(
       pkg([
@@ -124,5 +134,21 @@ describe("detectFromContent / checkWatch", () => {
       }
     )
     expect(urls).toEqual([PAGE])
+  })
+})
+
+describe("normalizeCkanUrl", () => {
+  it("ホストの直後の言語の接頭辞だけを外す", () => {
+    expect(normalizeCkanUrl("https://data.bodik.jp/ja/dataset/x/resource/y/download/a.csv")).toBe(
+      "https://data.bodik.jp/dataset/x/resource/y/download/a.csv"
+    )
+    expect(normalizeCkanUrl("https://data.bodik.jp/en/dataset/x/a.csv")).toBe(
+      "https://data.bodik.jp/dataset/x/a.csv"
+    )
+  })
+  it("接頭辞の無い URL や、パスの途中の ja はそのまま", () => {
+    const u = "https://data.bodik.jp/dataset/x/resource/y/download/ja/a.csv"
+    expect(normalizeCkanUrl(u)).toBe(u)
+    expect(normalizeCkanUrl("https://example.jp/ja/page.html")).toBe("https://example.jp/ja/page.html")
   })
 })
