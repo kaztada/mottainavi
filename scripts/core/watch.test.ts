@@ -146,6 +146,14 @@ describe("normalizeCkanUrl", () => {
       "https://data.bodik.jp/dataset/x/a.csv"
     )
   })
+  it("BODIK 以外のホストや、クエリの中の /ja/dataset/ は変えない", () => {
+    const other = "https://other-ckan.example.jp/ja/dataset/x/resource/y/download/a.csv"
+    expect(normalizeCkanUrl(other)).toBe(other)
+    const query = "https://files.example.jp?next=/ja/dataset/x"
+    expect(normalizeCkanUrl(query)).toBe(query)
+    const lookalike = "https://data.bodik.jp.example.com/ja/dataset/x/a.csv"
+    expect(normalizeCkanUrl(lookalike)).toBe(lookalike)
+  })
   it("接頭辞の無い URL や、パスの途中の ja はそのまま", () => {
     const u = "https://data.bodik.jp/dataset/x/resource/y/download/ja/a.csv"
     expect(normalizeCkanUrl(u)).toBe(u)

@@ -74,9 +74,10 @@ interface CkanResource {
  * CKAN のリソース URL から、言語の接頭辞(`/ja/dataset/…` の `/ja/` など)を外す。
  * BODIK は同じリソースの URL を `/ja/` の有り無しで週ごとに入れ替えて返すことがあり(須賀川・山鹿・舞鶴)、
  * そのたびに「目印だけ更新」の PR ができていた。どちらの形でも同じファイルが落ちるので、接頭辞の無い形にそろえる。
+ * BODIK(data.bodik.jp)の URL だけが対象。ほかの CKAN や配信先の URL は変えない(更新の見逃しや取得先の取り違えを防ぐ)。
  */
 export function normalizeCkanUrl(url: string): string {
-  return url.replace(/^(https?:\/\/[^/]+)\/(?:ja|en)\/dataset\//, "$1/dataset/")
+  return url.replace(/^https:\/\/data\.bodik\.jp\/(?:ja|en)\/dataset\//, "https://data.bodik.jp/dataset/")
 }
 
 /**

@@ -83,7 +83,7 @@ https://mottainavi.kaztada.eco
 
 - 本番: https://mottainavi.kaztada.eco(Vercel / プロジェクト名 tebanashi-navi)
 - DNS: kaztada.eco のネームサーバーは Cloudflare。サブドメイン mottainavi は CNAME で Vercel を指す(Cloudflare のプロキシは使わない「DNS only」)。kaztada.eco 本体(個人サイト)は別のサーバーで、もったいナビとは独立している
-- アプリはサーバー処理なし(SSG + 静的 JSON)。ただし next.config.ts の redirects / rewrites / headers と Vercel Analytics は Vercel を前提にしている
+- アプリはサーバー処理なし(SSG + 静的 JSON)。ただし next.config.ts の redirects / rewrites / headers は Next.js のサーバー(Vercel や `next start`)で動くもので、静的ファイルだけを別のホストで配信するなら同じ設定をそのホストで用意する必要がある。Vercel Analytics は Vercel を前提にしている
 - デプロイ: PR を main にマージすると Vercel が本番を自動更新する。PR のブランチへの push ごとにプレビューができる
 - データの更新確認: GitHub Actions(週1回)
 
