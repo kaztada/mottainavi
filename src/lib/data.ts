@@ -122,9 +122,7 @@ export function getGuideFiles(): GuideFiles {
     const files: GuideFiles = {
       guides: OfficialGuidesFileSchema.parse(readJson("official-guides.json")),
       hosts: MunicipalHostsFileSchema.parse(readJson("municipal-hosts.json")),
-      services: GuideServicesFileSchema.parse(
-        readJson("official-guide-hosts.json")
-      ),
+      services: GuideServicesFileSchema.parse(readJson("official-guide-hosts.json")),
       reviews: GuideReviewsFileSchema.parse(readJson("guide-reviews.json")),
     }
     assertOfficialGuides(files, getRegistry())
@@ -195,18 +193,22 @@ export function getRegistryVersion(): string {
  * 地図は境界データだけでなく、変換の処理・表示範囲・レジストリの slug でも変わるので、
  * 元データではなく、できあがった地図から作る(/data/ は長くキャッシュされる)。
  */
-/** 郵便番号の配信ファイルのキャッシュバスター(原本 data/postal-codes.json のハッシュ) */
-export function getPostalVersion(): string {
-  const path = join(process.cwd(), "data/postal-codes.json")
-  return createHash("sha1")
-    .update(readFileSync(path))
-    .digest("hex")
-    .slice(0, 10)
-}
-
 export function getMapVersion(): string {
   const dir = join(process.cwd(), "public/data/map")
   // 本番のビルドは prebuild が必ず先に作る。作られていないのは開発中だけ
+  if (!existsSync(dir)) return "dev"
+  const hash = createHash("sha1")
+  for (const name of readdirSync(dir).sort())
+    hash.update(name).update(readFileSync(join(dir, name)))
+  return hash.digest("hex").slice(0, 10)
+}
+
+/**
+ * 郵便番号の配信ファイルのキャッシュバスター。配信ファイルには自治体の名前と対応済みかどうかも入るので、
+ * 原本(data/postal-codes.json)ではなく、できあがったファイルから作る(地図と同じ)。
+ */
+export function getPostalVersion(): string {
+  const dir = join(process.cwd(), "public/data/postal")
   if (!existsSync(dir)) return "dev"
   const hash = createHash("sha1")
   for (const name of readdirSync(dir).sort())

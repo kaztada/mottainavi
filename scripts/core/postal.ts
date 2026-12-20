@@ -68,7 +68,8 @@ export function makeResolver(registry: RegistryLike[]) {
   const cities = registry.filter((e) => e.name_ja.endsWith("市"))
   return (row: KenAllRow): RegistryLike | null => {
     const direct = byCode5.get(row.code5)
-    if (direct) return direct
+    // 団体コードが合っても都道府県が違えば、つながない(合併で番号が使い回されたときに、別の町へ静かにつながないため)
+    if (direct) return direct.pref === row.pref ? direct : null
     // 政令指定都市の区: 「大阪市北区」→ 同じ県の「大阪市」(名前の長いほうを優先)
     const parents = cities
       .filter((c) => c.pref === row.pref && row.city.startsWith(c.name_ja))

@@ -108,6 +108,16 @@ describe("makeResolver", () => {
       })?.slug
     ).toBe("osaka-city")
   })
+  it("団体コードが合っても都道府県が違えばつながない", () => {
+    expect(
+      resolve({
+        code5: "13101",
+        zip: "1000001",
+        pref: "大阪府",
+        city: "千代田区",
+      })
+    ).toBeNull()
+  })
   it("つなげなければ null", () => {
     expect(
       resolve({

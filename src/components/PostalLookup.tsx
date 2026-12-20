@@ -38,29 +38,31 @@ export function PostalLookup({ version }: { version: string }) {
   async function lookup(code: string) {
     lastCodeRef.current = code
     const prefix = code.slice(0, 3)
-    let shard = cacheRef.current.get(prefix)
-    if (!shard) {
-      setState({ kind: "loading" })
-      try {
+    let matches: PostalMatch[]
+    try {
+      let shard = cacheRef.current.get(prefix)
+      if (!shard) {
+        setState({ kind: "loading" })
         const res = await fetch(postalShardUrl(prefix, version))
         if (res.status === 404) {
-          // 上3桁に当たる自治体が無い(存在しない番号)
+          // 上3桁に当たる自治体が無い(存在しない番号)。一時的な 404 もありうるので覚えない
           shard = { m: [], z: {} }
         } else if (!res.ok) {
           throw new Error(`郵便番号のデータの取得に失敗: ${res.status}`)
         } else {
           shard = (await res.json()) as PostalShard
+          cacheRef.current.set(prefix, shard)
         }
-        cacheRef.current.set(prefix, shard)
-      } catch (err) {
-        console.error(err)
-        if (lastCodeRef.current === code) setState({ kind: "error" })
-        return
       }
+      matches = lookupPostal(shard, code)
+    } catch (err) {
+      console.error(err)
+      if (lastCodeRef.current === code) setState({ kind: "error" })
+      return
     }
     // 読み込みのあいだに別の番号へ打ち直されていたら、古い結果は出さない
     if (lastCodeRef.current !== code) return
-    setState({ kind: "found", code, matches: lookupPostal(shard, code) })
+    setState({ kind: "found", code, matches })
   }
 
   function onChange(next: string) {
@@ -100,7 +102,7 @@ export function PostalLookup({ version }: { version: string }) {
           inputMode="numeric"
           autoComplete="postal-code"
           enterKeyHint="search"
-          maxLength={10}
+          maxLength={20}
           placeholder={t("postal.placeholder")}
           value={value}
           onChange={(e) => onChange(e.target.value)}
@@ -123,9 +125,7 @@ export function PostalLookup({ version }: { version: string }) {
           <p className="text-muted">{t("postal.invalid")}</p>
         )}
         {state.kind === "error" && (
-          <p role="alert" className="text-muted">
-            {t("postal.error")}
-          </p>
+          <p className="text-muted">{t("postal.error")}</p>
         )}
         {state.kind === "found" && state.matches.length === 0 && (
           <p className="text-muted">{t("postal.notFound")}</p>
@@ -135,20 +135,23 @@ export function PostalLookup({ version }: { version: string }) {
             {state.matches.length > 1 && (
               <p className="text-muted">{t("postal.multiple")}</p>
             )}
-            {state.matches.map((m) => (
-              <Link
-                key={m.slug}
-                href={`/${m.slug}`}
-                className="flex min-h-12 items-center justify-between gap-3 rounded-2xl border border-accent bg-accent-soft px-4 py-2.5 font-bold active:opacity-80"
-              >
-                <span>
-                  {t("select.muniMapOpen", {
-                    name: `${name(m)}${m.supported ? "" : t("select.unsupportedMark")}`,
-                  })}
-                </span>
-                <span aria-hidden>→</span>
-              </Link>
-            ))}
+            <ul role="list" className="flex flex-col gap-2">
+              {state.matches.map((m) => (
+                <li key={m.slug}>
+                  <Link
+                    href={`/${m.slug}`}
+                    className="flex min-h-12 items-center justify-between gap-3 rounded-2xl border border-accent bg-accent-soft px-4 py-2.5 font-bold active:opacity-80"
+                  >
+                    <span>
+                      {t("select.muniMapOpen", {
+                        name: `${name(m)}${m.supported ? "" : t("select.unsupportedMark")}`,
+                      })}
+                    </span>
+                    <span aria-hidden>→</span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
         )}
       </div>
