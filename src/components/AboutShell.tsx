@@ -10,6 +10,7 @@ import {
 import { useLang, useT } from "@/lib/i18n"
 import { LangToggle } from "./LangToggle"
 import { MapCredit } from "./MapCredit"
+import { PostalCredit } from "./PostalCredit"
 import { MunicipalitySwitch } from "./MunicipalitySwitch"
 import { SourceNote } from "./SourceNote"
 
@@ -116,6 +117,7 @@ export function AboutShell({
               {t("about.sourceLink")}
             </a>
             <MapCredit className="mt-3 text-muted" />
+            <PostalCredit className="mt-2 text-muted" />
           </Section>
 
           <Section heading={t("about.coverageHeading")}>

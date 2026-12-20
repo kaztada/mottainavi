@@ -23,7 +23,8 @@
     "guides": "tsx scripts/tools/official-guides.ts",
     "check-guides": "tsx scripts/check-guides.ts",
     "sweep": "tsx scripts/tools/catalog-sweep.ts",
-    "fetch": "tsx scripts/tools/fetch.ts"
+    "fetch": "tsx scripts/tools/fetch.ts",
+    "postal": "tsx scripts/tools/postal.ts"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

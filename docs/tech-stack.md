@@ -175,6 +175,7 @@ URL が自治体を自己記述するため、共有リンクが受け手の loc
 - 詳細: `/data/<muni>/items/NN.json?v=<data_version>`(gzip 約4KB)を該当シャード1本だけ fetch
 - 自治体選択: `/data/municipalities.json?v=<内容ハッシュ>`(gzip 約29KB)を都道府県を選ぶときに fetch
 - 市区町村の地図: `/data/map/pref-<都道府県コード>.json?v=<できあがった地図のハッシュ>`(gzip 3〜24KB)を、県を選んだときに fetch。元は `data/cache/map/municipalities.topo.json`(国土数値情報の行政区域データを軽くした TopoJSON。smartnews-smri/japan-topography の「政令指定都市の区を結合した全国版」簡素化1%、基準日 2021-01-01)。`scripts/core/map.ts` が prebuild で県ごとの SVG のパスに変換する(地図のライブラリは使わない)。レジストリにあって境界データに無い自治体があればビルドが止まる。市町村の合併・改称があったら、境界データを新しい版に差し替える
+- 郵便番号で選ぶ: `/data/postal/<上3桁>.json?v=<原本のハッシュ>`(948ファイル、gzip で最大約3KB)を、7桁そろったときにその1本だけ fetch。原本は `data/postal-codes.json`(自治体ごとの郵便番号。約1MB)で、`npm run postal` が `data/cache/postal/utf_ken_all.zip`(日本郵便「住所の郵便番号(1レコード1行、UTF-8形式)」。著作権を主張しない・自由に配布してよい、と日本郵便の説明にある)から作る。団体コードの頭5桁でレジストリにつなぎ、政令指定都市の区は市にまとめる(北方領土の6村は除く)。つなげない団体コードや郵便番号の無い自治体があれば止まる。更新は年に数回の手動で足りる(自治体の対応が変わるのは合併・改称のときだけ): zip を1回だけ取り直して置き換え、`data/cache/postal/source.json` の last_modified・fetched_at を直して `npm run postal`。形式とURLは `src/lib/postal.ts`
 - 配信データの形式とURLは `src/lib/public-data.ts` に集約(ビルドスクリプトとアプリで共用)
 - ブラウザ側では zod を使わない(配信データはビルド時に検証済み。バンドル削減のため)
 - `next.config.ts` の `headers()` で `/data/*` に `Cache-Control: public, max-age=31536000, immutable`

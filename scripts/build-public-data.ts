@@ -4,6 +4,7 @@
  *   public/data/<slug>/search.json          検索インデックス
  *   public/data/<slug>/items/NN.json        詳細データのシャード
  *   public/data/map/pref-NN.json            県ごとの市区町村の地図(自治体選択UI用)
+ *   public/data/postal/NNN.json             郵便番号の上3桁ごとの自治体(自治体選択UI用)
  */
 import { mkdir, readFile, rm, writeFile } from "node:fs/promises"
 import { join } from "node:path"
@@ -28,7 +29,13 @@ import { assertOfficialGuides } from "../src/lib/official-guides"
 import { readGuideFiles } from "./core/official-guides-file"
 import { buildAllPrefMaps, type Topology } from "./core/map"
 import {
+  buildPostalShards,
+  slugsWithoutPostal,
+  type PostalSourceFile,
+} from "./core/postal"
+import {
   MAP_SOURCE_PATH,
+  POSTAL_SOURCE_PATH,
   PUBLIC_DATA_DIR,
   COVERAGE_PATH,
   REGISTRY_PATH,
@@ -115,6 +122,26 @@ async function main() {
   }
   console.log(
     `✓ public/data/map: ${maps.size} 都道府県(合計 ${Math.round(mapBytes / 1024)} KB)`
+  )
+
+  // 郵便番号で選ぶ(入力した番号の上3桁のファイルだけ読む)。レジストリと食い違えばここで止まる
+  const postal = (await readJson(POSTAL_SOURCE_PATH)) as PostalSourceFile
+  const noPostal = slugsWithoutPostal(postal.by_slug, registry)
+  if (noPostal.length > 0) {
+    throw new Error(
+      `郵便番号の対応表に無い自治体があります(npm run postal で作り直す): ${noPostal.join(", ")}`
+    )
+  }
+  const postalShards = buildPostalShards(postal.by_slug, registry)
+  await mkdir(join(PUBLIC_DATA_DIR, "postal"), { recursive: true })
+  let postalBytes = 0
+  for (const [prefix, shard] of postalShards) {
+    const json = JSON.stringify(shard)
+    postalBytes += json.length
+    await writeFile(join(PUBLIC_DATA_DIR, "postal", `${prefix}.json`), json)
+  }
+  console.log(
+    `✓ public/data/postal: ${postalShards.size} ファイル(合計 ${Math.round(postalBytes / 1024)} KB)`
   )
 }
 
