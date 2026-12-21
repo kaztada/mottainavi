@@ -68,8 +68,15 @@ https://mottainavi.kaztada.eco
 | 国立市(東京都)     | [ごみの分類一覧](https://catalog.data.metro.tokyo.lg.jp/dataset/t132152d0000000011)                                    | CC BY 4.0    |
 | 恵庭市(北海道)     | [ごみ分別辞典【恵庭市】](https://www.harp.lg.jp/opendata/dataset/1974.html)                                            | CC BY 4.0    |
 | 下松市(山口県)     | [【下松市】ゴミの分別方法一覧](https://yamaguchi-opendata.jp/ckan/dataset/352071_garbage_separation)                  | PDL1.0       |
+| 富山市(富山県)     | [ごみ分別辞典](https://www.city.toyama.lg.jp/kurashi/gomi/1010228/1010229/index.html) | 表記なし(参照。品目名と区分のみ) |
+| 秋田市(秋田県)     | [品目ごとのごみ分別一覧50音順](https://www.city.akita.lg.jp/kurashi/recycle/1006071/1006255.html) | 表記なし(参照。品目名と区分のみ) |
+| 宝塚市(兵庫県)     | [ごみの分別検索](https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html) | 表記なし(参照。品目名と区分のみ) |
+| ひたちなか市(茨城県) | [家庭ごみ分別辞典](https://www.city.hitachinaka.lg.jp/kurashi/gomi/search/bunbetsu.html) | 表記なし(参照。品目名と区分のみ) |
+| 太子町(大阪府)     | [品目別ごみ分別表](https://www.town.taishi.osaka.jp/kurashi/gomi_kankyo/gomi_shinyosyusyu/3375.html) | 表記なし(参照。品目名と区分のみ) |
+| ふじみ野市(埼玉県) | [ごみ分別辞典(オープンデータ)](https://www.city.fujimino.saitama.jp/soshikiichiran/joho_tokeika/digital/opendata/10554.html) | ふじみ野市オープンデータ利用規約(CC BY 4.0 互換) |
+| 周防大島町(山口県) | [【周防大島町】ゴミの分別方法一覧](https://yamaguchi-opendata.jp/ckan/dataset/gomibunbetsu) | やまぐちオープンデータカタログ利用規約 |
 
-品目データを二次利用できるライセンスで公開している自治体から、順に追加しています。まだ対応していない自治体を選ぶと、その自治体の公式サイトへの案内を表示します。
+品目データを二次利用できるライセンスで公開している自治体から、順に追加しています。利用条件の表記が無い自治体(サイトポリシーに転載の禁止の記載が無いもの)は、市の案内を参照して品目名と区分だけを載せ、注意書きはもったいナビが自分の言葉で書いています(削除・訂正の依頼があればすぐに対応します)。まだ対応していない自治体を選ぶと、その自治体の公式サイトへの案内を表示します。
 
 ## 技術スタック
 

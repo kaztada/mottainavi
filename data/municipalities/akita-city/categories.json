@@ -1,0 +1,13 @@
+[
+  { "id": "katei", "kind": "burnable", "name_ja": "家庭ごみ", "name_en": "Household Waste" },
+  { "id": "sodai", "kind": "bulky", "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
+  { "id": "kinzoku", "kind": "recyclable", "name_ja": "金属類", "name_en": "Metals" },
+  { "id": "koshi", "kind": "paper", "name_ja": "古紙", "name_en": "Used Paper" },
+  { "id": "spray", "kind": "hazardous", "name_ja": "ガス・スプレー缶", "name_en": "Gas Canisters and Spray Cans" },
+  { "id": "kan", "kind": "recyclable", "name_ja": "空き缶", "name_en": "Cans" },
+  { "id": "bin", "kind": "recyclable", "name_ja": "空きびん", "name_en": "Glass Bottles" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "suigin", "kind": "hazardous", "name_ja": "水銀含有ごみ", "name_en": "Mercury-containing Waste" },
+  { "id": "denchi", "kind": "hazardous", "name_ja": "使用済み乾電池", "name_en": "Used Dry-cell Batteries" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "市で収集しないごみ", "name_en": "Items the City Does Not Collect" }
+]

@@ -47,6 +47,13 @@ import { tsubataTownAdapter } from "./tsubata-town"
 import { kunitachiCityAdapter } from "./kunitachi-city"
 import { eniwaCityAdapter } from "./eniwa-city"
 import { kudamatsuCityAdapter } from "./kudamatsu-city"
+import { toyamaCityAdapter } from "./toyama-city"
+import { akitaCityAdapter } from "./akita-city"
+import { takarazukaCityAdapter } from "./takarazuka-city"
+import { hitachinakaCityAdapter } from "./hitachinaka-city"
+import { osakaTaishiTownAdapter } from "./osaka-taishi-town"
+import { fujiminoCityAdapter } from "./fujimino-city"
+import { suooshimaTownAdapter } from "./suooshima-town"
 
 /** 登録済みアダプタ。自治体を追加するときはここに1行足す */
 export const ADAPTERS: Record<string, MunicipalityAdapter> = {
@@ -98,4 +105,11 @@ export const ADAPTERS: Record<string, MunicipalityAdapter> = {
   [kunitachiCityAdapter.slug]: kunitachiCityAdapter,
   [eniwaCityAdapter.slug]: eniwaCityAdapter,
   [kudamatsuCityAdapter.slug]: kudamatsuCityAdapter,
+  [toyamaCityAdapter.slug]: toyamaCityAdapter,
+  [akitaCityAdapter.slug]: akitaCityAdapter,
+  [takarazukaCityAdapter.slug]: takarazukaCityAdapter,
+  [hitachinakaCityAdapter.slug]: hitachinakaCityAdapter,
+  [osakaTaishiTownAdapter.slug]: osakaTaishiTownAdapter,
+  [fujiminoCityAdapter.slug]: fujiminoCityAdapter,
+  [suooshimaTownAdapter.slug]: suooshimaTownAdapter,
 }

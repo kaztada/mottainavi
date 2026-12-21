@@ -1,0 +1,16 @@
+[
+  { "id": "moyaseru", "kind": "burnable", "name_ja": "燃やせるごみ", "name_en": "Burnable Waste" },
+  { "id": "umetate", "kind": "non-burnable", "name_ja": "埋立ごみ", "name_en": "Landfill Waste" },
+  { "id": "kinzoku", "kind": "recyclable", "name_ja": "金属類", "name_en": "Metals" },
+  { "id": "youki-pla", "kind": "plastic", "name_ja": "容器包装プラスチック", "name_en": "Plastic Containers and Packaging" },
+  { "id": "sonota-pla", "kind": "plastic", "name_ja": "その他プラスチック", "name_en": "Other Plastics" },
+  { "id": "bin", "kind": "recyclable", "name_ja": "空ビン", "name_en": "Glass Bottles" },
+  { "id": "kan", "kind": "recyclable", "name_ja": "空カン", "name_en": "Cans" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "yugai", "kind": "hazardous", "name_ja": "有害ごみ", "name_en": "Hazardous Waste (Batteries, Spray Cans, Fluorescent Tubes)" },
+  { "id": "sodai", "kind": "non-burnable", "accepts_large_items": true, "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "特定家庭用機器(家電リサイクル)", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "pc", "kind": "not-collected", "name_ja": "家庭用パソコン", "name_en": "PCs for Maker Recycling" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "収集できないごみ", "name_en": "Items the Town Cannot Collect" },
+  { "id": "fuka-shori", "kind": "not-collected", "name_ja": "収集も処理もできないごみ", "name_en": "Items the Town Can Neither Collect nor Process" }
+]

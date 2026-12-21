@@ -1,0 +1,14 @@
+{
+  "slug": "suooshima-town",
+  "item_id_prefix": "suo",
+  "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/gomibunbetsu",
+  "source_type": "opendata-csv",
+  "source_license": "やまぐちオープンデータカタログ利用規約(出典の表示で利用可。https://yamaguchi-opendata.jp/www/terms.html 。データセット自体にはライセンスの表示なし・2026-12-20 確認)",
+  "source_attribution": "出典: 周防大島町「【周防大島町】ゴミの分別方法一覧」(やまぐちオープンデータカタログ https://yamaguchi-opendata.jp/ckan/dataset/gomibunbetsu)を加工して作成",
+  "source_attribution_en": "Source: Created by adapting \"Garbage Sorting Method List\" (【周防大島町】ゴミの分別方法一覧), Suo-Oshima Town (Yamaguchi Open Data Catalog https://yamaguchi-opendata.jp/ckan/dataset/gomibunbetsu)",
+  "sodai_apply_url": null,
+  "sodai_tel_landline": null,
+  "sodai_tel_mobile": null,
+  "data_fetched_at": "2026-12-21",
+  "data_version": "20261221"
+}

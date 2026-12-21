@@ -1,0 +1,17 @@
+[
+  { "id": "moyasu", "kind": "burnable", "name_ja": "燃やすごみ", "name_en": "Burnable Waste" },
+  { "id": "funen", "kind": "non-burnable", "name_ja": "小型不燃ごみ", "name_en": "Small Non-burnable Waste" },
+  { "id": "pla", "kind": "plastic", "name_ja": "プラスチック類", "name_en": "Plastics" },
+  { "id": "kanbin", "kind": "recyclable", "name_ja": "かん・びん", "name_en": "Cans and Glass Bottles" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "zatsugami", "kind": "paper", "name_ja": "雑紙", "name_en": "Mixed Paper" },
+  { "id": "danboru", "kind": "paper", "name_ja": "ダンボール", "name_en": "Cardboard" },
+  { "id": "shinbun", "kind": "paper", "name_ja": "新聞", "name_en": "Newspapers" },
+  { "id": "nuno", "kind": "paper", "name_ja": "布", "name_en": "Cloth" },
+  { "id": "sodai", "kind": "bulky", "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
+  { "id": "ueki", "kind": "other", "name_ja": "植木ごみ", "name_en": "Garden Waste" },
+  { "id": "doubutsu", "kind": "other", "name_ja": "動物の死体", "name_en": "Dead Animals" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル法対象品", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "haishutsu-fuka", "kind": "not-collected", "name_ja": "排出できないごみ", "name_en": "Items You Cannot Put Out" },
+  { "id": "shushu-fuka", "kind": "not-collected", "name_ja": "収集できないごみ", "name_en": "Items the City Cannot Collect" }
+]
