@@ -49,7 +49,7 @@ export const TAISHI_RULES: OwnWordsRule[] = [
   { test: /家電小売店/, note: "販売店に頼めないときは、町の案内を確かめます。" },
   {
     test: /穴を空けて/,
-    note: "火事や爆発を防ぐため、中身を使い切り、屋外の風通しのよい安全な場所で穴を開けてから出します。",
+    note: "火事や爆発を防ぐため、中身を使い切り、風通しのよい屋外で、まわりに火の気がないことを確かめてから穴を開けて出します。",
   },
   { test: /^(?!.*穴を空けて).*中身を使い切/, note: "中身を使い切ってから出します。" },
   { test: /中身の入っているもの/, note: "中身が入ったものは回収されません。" },
@@ -149,9 +149,12 @@ export const osakaTaishiTownConfig: StandardCsvConfig = {
     "バッテリー（小型充電式電池のリチウムイオン電池、ニッケル水素電池、ニカド電池）": RECHARGEABLE,
     リチウム電池: `${RECHARGEABLE}コイン型のリチウム電池(CR・BRの表示)は別で、テープで絶縁して粗大ごみに出します(町の電池の案内)。`,
     殺虫剤スプレー缶:
-      "※もったいナビ注: 町の分別表ではビンカンになっていますが、町の資源ごみのページでは、スプレー缶は空きビン・空きカンに入れないよう書かれています。ほかのスプレー缶と同じく、金属ごみの日に出します(迷ったら役場の環境農林課 0721-98-5522へ)。",
+      "※もったいナビ注: 町の品目別の分別表ではビンカンになっていますが、町のスプレー缶のページ(殺虫剤を例に挙げています)と資源ごみのページに合わせて、金属ごみにしています(第1・第3水曜日、金属ごみの集積所へ)。",
   },
 }
+
+/** 町の分別表の区分が、町のほかのページと食い違う品目(2026-12-22 確認) */
+const LABEL_FIX: Record<string, string> = { 殺虫剤スプレー缶: "金属ごみ" }
 
 /** 収集しない区分の品目の「市では収集しません。」を「町では収集しません。」にする(津幡町と同じ) */
 const toTown = (items: ReturnType<typeof parseStandardCsv>) =>
@@ -177,7 +180,8 @@ export const osakaTaishiTownAdapter: StandardCsvAdapter = {
     rules: TAISHI_RULES,
     async loadRows({ refresh, rawDir }) {
       const { data } = await fetchBinaryWithCache(XLSX_URL, join(rawDir, "gomi_bunbetsu.xlsx"), refresh)
-      return parseTaishiXlsx(data)
+      // 分別表の中で、町のほかのページ(スプレー缶・資源ごみ)と食い違う区分を直す(注記で知らせる: itemNotes)
+      return (await parseTaishiXlsx(data)).map((r) => (r.name in LABEL_FIX ? { ...r, label: LABEL_FIX[r.name] } : r))
     },
   }),
   parse: (source) => toTown(parseStandardCsv(osakaTaishiTownConfig, source)),

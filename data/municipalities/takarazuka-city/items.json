@@ -1,6 +1,6 @@
 {
   "municipality_id": "takarazuka-city",
-  "generated_at": "2026-12-21T15:00:19.669Z",
+  "generated_at": "2026-12-21T15:15:38.051Z",
   "source_url": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html",
   "item_count": 1821,
   "items": [
@@ -118,7 +118,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -361,7 +361,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -395,7 +395,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -482,7 +482,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -705,7 +705,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -1062,7 +1062,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -1113,7 +1113,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n使い捨てカメラ(レンズ付きフィルム)は燃やすごみへ。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n使い捨てカメラ(レンズ付きフィルム)は燃やすごみへ。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -1198,7 +1198,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -1818,7 +1818,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -2196,7 +2196,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -2283,7 +2283,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -2317,7 +2317,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -2334,7 +2334,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -2498,7 +2498,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -2736,7 +2736,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -3183,7 +3183,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n収集されません。クリーンセンターの窓口へ持ち込みます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n収集されません。クリーンセンターの窓口へ持ち込みます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -3509,7 +3509,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -3577,7 +3577,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -3718,7 +3718,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -3786,7 +3786,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -3973,7 +3973,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -4315,7 +4315,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -4366,7 +4366,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -4434,7 +4434,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -4604,7 +4604,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -4740,7 +4740,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -5135,7 +5135,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -5156,7 +5156,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -5584,7 +5584,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -5865,7 +5865,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -6023,7 +6023,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "instruments",
+      "reuse_category": null,
       "name_en": "Guitar case"
     },
     {
@@ -6035,7 +6035,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n事業で出たものは家庭ごみに出せません(事業者が持ち込むか、許可業者に頼みます)。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n事業で出たものは家庭ごみに出せません(事業者が持ち込むか、許可業者に頼みます)。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -6103,7 +6103,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -6191,7 +6191,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -6655,7 +6655,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7427,7 +7427,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7461,7 +7461,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7478,7 +7478,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7546,7 +7546,7 @@
       "dispositions": [
         {
           "category_id": "moyasu",
-          "note_ja": "市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7568,7 +7568,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7709,7 +7709,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7743,7 +7743,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7760,7 +7760,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7794,7 +7794,7 @@
       "dispositions": [
         {
           "category_id": "moyasu",
-          "note_ja": "電動は小型不燃ごみへ。電動のものは小型不燃ごみへ。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電動は小型不燃ごみへ。電動のものは小型不燃ごみへ。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -7811,7 +7811,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n収集されません。クリーンセンターの窓口へ持ち込みます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n収集されません。クリーンセンターの窓口へ持ち込みます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -7933,7 +7933,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。電池は抜いてから出します。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。電池は抜いてから出します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -8122,7 +8122,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -8683,7 +8683,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -8785,7 +8785,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -8819,7 +8819,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -8836,7 +8836,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -9096,7 +9096,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -9436,7 +9436,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -9504,7 +9504,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。長さ2mを超えるものは市では処理できません。販売店や専門の処理業者に相談します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。長さ2mを超えるものは市では処理できません。販売店や専門の処理業者に相談します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -10004,7 +10004,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -10164,7 +10164,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -10927,7 +10927,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n事業で出たものは家庭ごみに出せません(事業者が持ち込むか、許可業者に頼みます)。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n事業で出たものは家庭ごみに出せません(事業者が持ち込むか、許可業者に頼みます)。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -11187,7 +11187,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -11567,7 +11567,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -11672,7 +11672,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -12127,7 +12127,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -12620,7 +12620,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -13063,7 +13063,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -14498,7 +14498,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -14515,7 +14515,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -14566,7 +14566,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -15028,7 +15028,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -15373,7 +15373,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -15444,7 +15444,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -15580,7 +15580,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -16665,7 +16665,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ。膨らんだものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。鉛蓄電池は販売店に相談します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ(膨らんだものは除く)。鉛蓄電池は販売店に相談します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -16736,7 +16736,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -16974,7 +16974,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -17137,7 +17137,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17341,7 +17341,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17400,7 +17400,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17434,7 +17434,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17451,7 +17451,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17468,7 +17468,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17485,7 +17485,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17536,7 +17536,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17570,7 +17570,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17627,7 +17627,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17644,7 +17644,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17664,7 +17664,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17681,7 +17681,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17702,7 +17702,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17719,7 +17719,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17736,7 +17736,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17790,7 +17790,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17827,7 +17827,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17844,7 +17844,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17861,7 +17861,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17878,7 +17878,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -17937,7 +17937,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -17954,7 +17954,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18010,7 +18010,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18044,7 +18044,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18099,7 +18099,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18167,7 +18167,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18184,7 +18184,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18201,7 +18201,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nボタン電池は、電器店などのボタン電池回収ボックスか、クリーンセンターの窓口へ。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nボタン電池は、電器店などのボタン電池回収ボックスか、クリーンセンターの窓口へ。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -18592,7 +18592,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18782,7 +18782,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -18940,7 +18940,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -19059,7 +19059,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。刃や割れ物は新聞紙などで包み、「キケン」と書いて出します。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。刃や割れ物は新聞紙などで包み、「キケン」と書いて出します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -19744,7 +19744,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ。膨らんだものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ(膨らんだものは除く)。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -19761,7 +19761,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ。膨らんだものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ(膨らんだものは除く)。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -20364,7 +20364,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -20602,7 +20602,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n販売店や専門の処理業者に相談します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n販売店や専門の処理業者に相談します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -20738,7 +20738,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n充電池が外せるときは、本体は小型不燃ごみ、外した電池は充電式電池の回収ボックスへ。外せないときは市の小型家電回収ボックスへ。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n充電池が外せるときは、本体は小型不燃ごみ、外した電池は充電式電池の回収ボックスへ。外せないときは市の小型家電回収ボックス(投入口に入る大きさのもの)へ。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -20806,7 +20806,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -20874,7 +20874,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。個人情報は消してから出します。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。個人情報は消してから出します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -21049,7 +21049,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ。膨らんだものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ(膨らんだものは除く)。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -21168,7 +21168,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -21202,7 +21202,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -21306,7 +21306,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -21629,7 +21629,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -21646,7 +21646,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -22332,7 +22332,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -22417,7 +22417,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -22655,7 +22655,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -23186,7 +23186,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -23203,7 +23203,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -23220,7 +23220,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -23390,7 +23390,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -23611,7 +23611,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。木製なら燃やすごみへ。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。木製なら燃やすごみへ。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -24127,7 +24127,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -24144,7 +24144,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n予約すれば、クリーンセンターへ持ち込めます。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n予約すれば、クリーンセンターへ持ち込めます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -24758,7 +24758,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -24928,7 +24928,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -25084,7 +25084,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -25173,7 +25173,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -25326,7 +25326,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。ガスボンベ・カートリッジは外して(使い切って)出します。中身を使い切ってから出します。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。ガスボンベ・カートリッジは外して(使い切って)出します。中身を使い切ってから出します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -25346,7 +25346,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -25703,7 +25703,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -26415,7 +26415,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -26653,7 +26653,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -26925,7 +26925,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -27044,7 +27044,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -27061,7 +27061,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -27098,7 +27098,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -27115,7 +27115,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -27478,7 +27478,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nボタン電池は、電器店などのボタン電池回収ボックスか、クリーンセンターの窓口へ。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nボタン電池は、電器店などのボタン電池回収ボックスか、クリーンセンターの窓口へ。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -27832,7 +27832,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n販売店や専門の処理業者に相談します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n販売店や専門の処理業者に相談します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -27866,7 +27866,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -28194,7 +28194,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -28296,7 +28296,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -28638,7 +28638,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -28655,7 +28655,7 @@
       "dispositions": [
         {
           "category_id": "sodai",
-          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "予約・受付センター(0797-87-3363)に電話かインターネットで申し込みます(有料。インターネットで初めて戸別収集を頼むときは、先に電話での登録が要ります)。\nどの辺も30cm以下のものは小型不燃ごみに出せます。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002040.html"
         }
       ],
@@ -28910,7 +28910,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -29114,7 +29114,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -29236,7 +29236,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -29304,7 +29304,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -29410,7 +29410,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ。膨らんだものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ(膨らんだものは除く)。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -29685,7 +29685,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\n事業で出たものは家庭ごみに出せません(事業者が持ち込むか、許可業者に頼みます)。販売店や専門の処理業者に相談します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\n事業で出たものは家庭ごみに出せません(事業者が持ち込むか、許可業者に頼みます)。販売店や専門の処理業者に相談します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -29838,7 +29838,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n高さか直径が30cm超なら粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n高さか直径が30cm超なら粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -29923,7 +29923,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。個人情報は消してから出します。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。個人情報は消してから出します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -29940,7 +29940,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -30025,7 +30025,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -30116,7 +30116,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -30167,7 +30167,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -30371,7 +30371,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置)にも出せます。電池・灯油は抜いてから出します。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。電気で動くもの(電動・電気式・電池式)は、市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。電池・灯油は抜いてから出します。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -30473,7 +30473,7 @@
       "dispositions": [
         {
           "category_id": "shushu-fuka",
-          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ。膨らんだものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。",
+          "note_ja": "市では収集しません。\nごみの収集には出せません。充電式電池・モバイルバッテリーは、市役所本庁舎・クリーンセンター・電器店などの回収ボックスへ(くわしくは https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061245.html)。ただし、電池が膨らんでいるものは回収ボックスに入れず、クリーンセンター管理棟1階の窓口で職員に直接渡します。\nごみには出せません。市役所本庁舎・クリーンセンター・電器店などの充電式電池の回収ボックスへ(膨らんだものは除く)。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
         }
       ],
@@ -30524,7 +30524,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\n市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
@@ -30575,7 +30575,7 @@
       "dispositions": [
         {
           "category_id": "funen",
-          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置)にも出せます。",
+          "note_ja": "電池の入った製品は電池を外して出します(充電式電池が外せないものは、市の小型家電回収ボックスへ)。\nどれか1辺でも30cmを超えるものは粗大ごみです。市の小型家電回収ボックス(市役所などに設置。投入口に入る大きさのもの)にも出せます。",
           "official_link": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
         }
       ],
