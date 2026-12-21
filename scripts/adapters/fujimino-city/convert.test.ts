@@ -29,3 +29,11 @@ describe("ふじみ野市の変換", () => {
     expect(() => toStandardCsv("名前,区分\r\nx,y\r\n")).toThrow("見出し")
   })
 })
+
+describe("冊子に合わせた区分の直し(BOOKLET_LABEL)", () => {
+  it("電池入りの携帯電話は、古いデータの区分ではなく有害ごみになる", () => {
+    const out = toStandardCsv(csv("携帯電話,もやさないごみ,", "コップ,もやさないごみ,"))
+    expect(out).toContain('"携帯電話","有害ごみ"')
+    expect(out).toContain('"コップ","もやさないごみ"')
+  })
+})

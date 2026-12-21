@@ -18,6 +18,21 @@ const LABEL_FIX: Record<string, string> = {
   "雑誌・雑がみ": "資源物2(飲み物のかん・ペットボトル・雑誌・雑がみ)",
 }
 
+/**
+ * CSV(2025-06)が市の冊子「令和8年度 ごみの分け方・出し方」(2026-04)より古く、区分が違う品目(2026-12-21 照合)。
+ * 電池入りの携帯電話などで古い区分のまま出すと危ないので、冊子の区分に直す(利用規約の「加工」。注記で知らせる: index.ts の ITEM_NOTES)
+ */
+export const BOOKLET_LABEL: Record<string, string> = {
+  携帯電話: "有害ごみ",
+  スマートフォン: "有害ごみ",
+  "キーボード（楽器）": "もやさないごみ",
+  "波板（プラスチック製）": "粗大ごみ",
+  歯ブラシ: "もやすごみ",
+  半紙: "資源物2(飲み物のかん・ペットボトル・雑誌・雑がみ)",
+  ヘルメット: "もやさないごみ",
+  ボウリングのボール: "市では収集できないもの",
+}
+
 export function fixNote(raw: string): string {
   return raw
     .replace(/\r\n?/g, "\n")
@@ -40,7 +55,7 @@ export function toStandardCsv(text: string): string {
     const [rawName = "", rawLabel = "", rawNote = ""] = r
     const name = rawName.replace(/\s+/g, " ").trim()
     const l = normalizeLabel(rawLabel)
-    const label = LABEL_FIX[l] ?? l
+    const label = BOOKLET_LABEL[name] ?? LABEL_FIX[l] ?? l
     if (!name || !label) {
       throw new Error(`ふじみ野市CSVの${i + 2}行目の品目か分別区分が空です: ${JSON.stringify(r)}`)
     }
