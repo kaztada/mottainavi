@@ -1,0 +1,170 @@
+/**
+ * 郵便番号 → 自治体の対応表(screens.md §9「郵便番号で選ぶ」)。
+ * 元データ: 日本郵便「郵便番号データ(住所の郵便番号、1レコード1行、UTF-8形式)」utf_ken_all.csv。
+ * 「郵便番号データに限っては日本郵便株式会社は著作権を主張しません。自由に配布していただいて結構です。」
+ * (日本郵便 utf-readme.html)。
+ *
+ * 1行目の全国地方公共団体コード(5桁)を、レジストリの団体コード(6桁)の頭5桁につなぐ。
+ * 政令指定都市の区(例: 大阪市北区 27127)はレジストリに無いので、市区町村名の頭が
+ * 同じ県の市の名前と一致するもの(大阪市)にまとめる。東京23区はそれぞれが1つの自治体。
+ */
+import type { PostalShard } from "../../src/lib/postal"
+
+export interface RegistryLike {
+  slug: string
+  lg_code: string
+  pref: string
+  name_ja: string
+  name_en: string
+  status: "supported" | "unsupported"
+}
+
+export interface KenAllRow {
+  code5: string
+  zip: string
+  pref: string
+  city: string
+}
+
+/** 北方領土の6村(郵便番号データにはあるが、レジストリ=総務省の団体コード一覧の対象外) */
+export const NORTHERN_TERRITORIES_CODES = new Set([
+  "01695",
+  "01696",
+  "01697",
+  "01698",
+  "01699",
+  "01700",
+])
+
+/** utf_ken_all.csv の1行(引用符つき CSV。町域名にカンマが入る行がある)→ 必要な列だけ */
+export function parseKenAllLine(line: string): KenAllRow | null {
+  if (!line.trim()) return null
+  const cols: string[] = []
+  let cur = ""
+  let quoted = false
+  for (const ch of line) {
+    if (ch === '"') quoted = !quoted
+    else if (ch === "," && !quoted) {
+      cols.push(cur)
+      cur = ""
+    } else cur += ch
+  }
+  cols.push(cur)
+  if (cols.length < 9)
+    throw new Error(`郵便番号データの列が足りません: ${line}`)
+  const [code5, , zip, , , , pref, city] = cols
+  if (!/^\d{5}$/.test(code5) || !/^\d{7}$/.test(zip)) {
+    throw new Error(`郵便番号データの形式が違います: ${line}`)
+  }
+  return { code5, zip, pref, city }
+}
+
+/**
+ * 団体コード(5桁)と市区町村名 → レジストリの自治体。
+ * 見つからなければ null(呼び出し側で止める)。
+ */
+export function makeResolver(registry: RegistryLike[]) {
+  const byCode5 = new Map(registry.map((e) => [e.lg_code.slice(0, 5), e]))
+  const cities = registry.filter((e) => e.name_ja.endsWith("市"))
+  return (row: KenAllRow): RegistryLike | null => {
+    const direct = byCode5.get(row.code5)
+    // 団体コードが合っても都道府県が違えば、つながない(合併で番号が使い回されたときに、別の町へ静かにつながないため)
+    if (direct) return direct.pref === row.pref ? direct : null
+    // 政令指定都市の区: 「大阪市北区」→ 同じ県の「大阪市」(名前の長いほうを優先)
+    const parents = cities
+      .filter((c) => c.pref === row.pref && row.city.startsWith(c.name_ja))
+      .filter((c) => row.city.slice(c.name_ja.length).endsWith("区"))
+      .sort((a, b) => b.name_ja.length - a.name_ja.length)
+    return parents[0] ?? null
+  }
+}
+
+/** 対応表の原本(data/postal-codes.json)。自治体ごとに、郵便番号を空白区切りで持つ */
+export interface PostalSourceFile {
+  source: {
+    name: string
+    url: string
+    terms: string
+    last_modified: string
+    fetched_at: string
+  }
+  by_slug: Record<string, string>
+}
+
+/** 行の並び → 自治体ごとの郵便番号(重複を除いて昇順)。解決できない団体コードがあれば止める */
+export function buildBySlug(
+  rows: KenAllRow[],
+  registry: RegistryLike[]
+): Record<string, string> {
+  const resolve = makeResolver(registry)
+  const sets = new Map<string, Set<string>>()
+  const unresolved = new Set<string>()
+  for (const row of rows) {
+    if (NORTHERN_TERRITORIES_CODES.has(row.code5)) continue
+    const entry = resolve(row)
+    if (!entry) {
+      unresolved.add(`${row.code5} ${row.pref}${row.city}`)
+      continue
+    }
+    if (!sets.has(entry.slug)) sets.set(entry.slug, new Set())
+    sets.get(entry.slug)!.add(row.zip)
+  }
+  if (unresolved.size > 0) {
+    throw new Error(
+      `レジストリにつなげない団体コードがあります(合併・改称ならレジストリの更新が先):\n${[...unresolved].join("\n")}`
+    )
+  }
+  const out: Record<string, string> = {}
+  for (const e of registry) {
+    const set = sets.get(e.slug)
+    if (set) out[e.slug] = [...set].sort().join(" ")
+  }
+  return out
+}
+
+/** 原本 → 上3桁ごとの配信ファイル */
+export function buildPostalShards(
+  bySlug: Record<string, string>,
+  registry: RegistryLike[]
+): Map<string, PostalShard> {
+  const entries = new Map(registry.map((e) => [e.slug, e]))
+  const shards = new Map<string, PostalShard>()
+  for (const [slug, codes] of Object.entries(bySlug)) {
+    const e = entries.get(slug)
+    if (!e)
+      throw new Error(
+        `郵便番号の対応表に、レジストリに無い自治体があります: ${slug}`
+      )
+    for (const code of codes.split(" ")) {
+      const prefix = code.slice(0, 3)
+      let shard = shards.get(prefix)
+      if (!shard) {
+        shard = { m: [], z: {} }
+        shards.set(prefix, shard)
+      }
+      let index = shard.m.findIndex((m) => m[0] === slug)
+      if (index < 0) {
+        index = shard.m.length
+        shard.m.push([
+          slug,
+          e.pref,
+          e.name_ja,
+          e.name_en,
+          e.status === "supported" ? 1 : 0,
+        ])
+      }
+      const suffix = code.slice(3)
+      const list = (shard.z[suffix] ??= [])
+      if (!list.includes(index)) list.push(index)
+    }
+  }
+  return shards
+}
+
+/** レジストリの自治体のうち、郵便番号が1つも無いもの(検査用) */
+export function slugsWithoutPostal(
+  bySlug: Record<string, string>,
+  registry: RegistryLike[]
+): string[] {
+  return registry.filter((e) => !bySlug[e.slug]).map((e) => e.slug)
+}

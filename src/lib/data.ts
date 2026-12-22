@@ -202,3 +202,16 @@ export function getMapVersion(): string {
     hash.update(name).update(readFileSync(join(dir, name)))
   return hash.digest("hex").slice(0, 10)
 }
+
+/**
+ * 郵便番号の配信ファイルのキャッシュバスター。配信ファイルには自治体の名前と対応済みかどうかも入るので、
+ * 原本(data/postal-codes.json)ではなく、できあがったファイルから作る(地図と同じ)。
+ */
+export function getPostalVersion(): string {
+  const dir = join(process.cwd(), "public/data/postal")
+  if (!existsSync(dir)) return "dev"
+  const hash = createHash("sha1")
+  for (const name of readdirSync(dir).sort())
+    hash.update(name).update(readFileSync(join(dir, name)))
+  return hash.digest("hex").slice(0, 10)
+}

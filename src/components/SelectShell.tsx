@@ -9,6 +9,7 @@ import { prefNameEn } from "@/lib/japan-tiles"
 import { prefCodeAt, registryUrl } from "@/lib/public-data"
 import { JapanTileMap } from "./JapanTileMap"
 import { LangToggle } from "./LangToggle"
+import { PostalLookup } from "./PostalLookup"
 import { PrefectureMap } from "./PrefectureMap"
 
 interface RegistryItem {
@@ -43,7 +44,7 @@ function SelectFrame({ children }: { children: React.ReactNode }) {
 }
 
 /**
- * S0: 自治体選択(screens.md §9)。デフォルメ日本地図(都道府県のタイル)→ 県の市区町村の地図と、
+ * S0: 自治体選択(screens.md §9)。郵便番号の入力欄、デフォルメ日本地図(都道府県のタイル)→ 県の市区町村の地図と、
  * 都道府県 → 市区町村の2段セレクト。地図とセレクトは同じ都道府県の選択を共有する。
  * 全国リストは都道府県を選ぶときに初めて fetch する(初期表示を軽く保つ)。
  * 保存済みの自治体がある再訪者は、page.tsx のインラインスクリプトで描画前に転送される。
@@ -53,11 +54,13 @@ export function SelectShell({
   supported,
   registryVersion,
   mapVersion,
+  postalVersion,
 }: {
   prefectures: string[]
   supported: SupportedLink[]
   registryVersion: string
   mapVersion: string
+  postalVersion: string
 }) {
   const { lang } = useLang()
   const t = useT()
@@ -125,6 +128,7 @@ export function SelectShell({
       <main className="flex flex-1 flex-col gap-6">
         <section className="flex flex-col gap-3">
           <h2 className="text-base font-bold">{t("select.heading")}</h2>
+          <PostalLookup version={postalVersion} />
           <JapanTileMap
             selected={pref}
             supportedPrefs={supportedPrefs}

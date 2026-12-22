@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import { SelectShell } from "@/components/SelectShell"
 import {
   getMapVersion,
+  getPostalVersion,
   getPrefectures,
   getRegistryVersion,
   getSupportedEntries,
@@ -26,6 +27,7 @@ export default function Home() {
         supported={supported}
         registryVersion={getRegistryVersion()}
         mapVersion={getMapVersion()}
+        postalVersion={getPostalVersion()}
       />
     </>
   )

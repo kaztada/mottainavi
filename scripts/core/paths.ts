@@ -33,3 +33,6 @@ export function municipalityFile(
 ): string {
   return join(municipalityDir(slug), name)
 }
+
+/** 郵便番号 → 自治体の対応表の原本(scripts/tools/postal.ts が作る。日本郵便の郵便番号データから) */
+export const POSTAL_SOURCE_PATH = join(DATA_DIR, "postal-codes.json")

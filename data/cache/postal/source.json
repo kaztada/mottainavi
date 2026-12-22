@@ -1,0 +1,7 @@
+{
+ "name": "日本郵便「郵便番号データ(住所の郵便番号、1レコード1行、UTF-8形式)」",
+ "url": "https://www.post.japanpost.jp/service/search/zipcode/download/utf-zip.html",
+ "terms": "郵便番号データに限っては日本郵便株式会社は著作権を主張しません。自由に配布していただいて結構です。(https://www.post.japanpost.jp/service/search/zipcode/download/utf-readme.html)",
+ "last_modified": "2026-11-30",
+ "fetched_at": "2026-12-20"
+}
