@@ -55,6 +55,7 @@
   "about.contactHeading": "🛠 まちがいを見つけたら",
   "about.contactBody": "分別情報の誤りや不具合は、GitHub Issues からお知らせいただけるとうれしいです。",
   "about.contactLink": "GitHub Issues ↗",
+  "about.contactMunicipality": "掲載している自治体の方から削除・訂正のご連絡をいただいた場合は、すぐに対応します。",
   "muni.change": "{municipality}",
   "muni.changeLabel": "変更",
   "footer.changeMunicipality": "ほかの市区町村を選ぶ(地図へ)",

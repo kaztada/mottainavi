@@ -1,0 +1,14 @@
+[
+  { "id": "moyasu", "kind": "burnable", "name_ja": "もやすごみ", "name_en": "Burnable Waste" },
+  { "id": "moyasanai", "kind": "non-burnable", "name_ja": "もやさないごみ", "name_en": "Non-burnable Waste" },
+  { "id": "youki-pla", "kind": "plastic", "name_ja": "容器包装プラスチック類", "name_en": "Plastic Containers and Packaging" },
+  { "id": "sonota-pla", "kind": "plastic", "name_ja": "容器包装以外のプラスチック類", "name_en": "Other Plastics" },
+  { "id": "shigen1", "kind": "recyclable", "name_ja": "資源物1(びん・新聞紙・ダンボール・紙パック・布類)", "name_en": "Recyclables 1 (Bottles, Newspapers, Cardboard, Cartons, Cloth)" },
+  { "id": "shigen2", "kind": "recyclable", "name_ja": "資源物2(飲み物のかん・ペットボトル・雑誌・雑がみ)", "name_en": "Recyclables 2 (Drink Cans, PET Bottles, Magazines, Mixed Paper)" },
+  { "id": "yugai", "kind": "hazardous", "name_ja": "有害ごみ", "name_en": "Hazardous Waste" },
+  { "id": "sodai", "kind": "non-burnable", "accepts_large_items": true, "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
+  { "id": "sodai-yuryo", "kind": "non-burnable", "accepts_large_items": true, "name_ja": "粗大ごみ(有料品目)", "name_en": "Bulky Waste (Fee Required)" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "pc", "kind": "not-collected", "name_ja": "家庭用パソコンリサイクル", "name_en": "PCs for Maker Recycling" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "市では収集できないもの", "name_en": "Items the City Cannot Collect" }
+]

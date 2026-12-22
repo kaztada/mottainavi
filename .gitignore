@@ -48,3 +48,6 @@ next-env.d.ts
 
 # 作業用ファイル(英訳の下書き・レビュー用の一覧など。npm run items-en)
 /work/
+
+# 利用条件の表記が無い自治体の原本(ページを丸ごと再配布しない。コミットするのは品目名・区分だけの CSV。scripts/core/own-words.ts)
+/data/cache/raw/
