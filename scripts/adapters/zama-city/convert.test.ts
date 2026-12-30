@@ -47,4 +47,11 @@ describe("座間市のアダプタ(取得済みの Excel から作った CSV で
     for (const row of rows)
       expect(row.note?.startsWith("※もったいナビ注: 市のリチウムイオン電池のページ")).toBe(true)
   })
+
+  it("排出禁止でも条件に合えば出せる品目は、その区分のカードを先に置く", () => {
+    const rows = find("金庫")?.rows ?? []
+    expect(rows.map((r) => r.category_label)).toEqual(["燃えないごみ", "排出禁止"])
+    expect(rows[0].note).toContain("長辺50cm以下の手さげ金庫")
+    expect(find("マネキン")?.rows.map((r) => r.category_label)).toEqual(["燃やすごみ", "粗大ごみ", "排出禁止"])
+  })
 })
