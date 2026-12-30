@@ -118,6 +118,46 @@ describe("makeResolver", () => {
       })
     ).toBeNull()
   })
+  it("同じ都道府県でも、団体コードと市区町村名が食い違えばつながない", () => {
+    const row = { code5: "27227", zip: "5300001", pref: "大阪府" }
+    expect(resolve({ ...row, city: "大阪市北区" })).toBeNull()
+    // 名前の終わりだけが同じ別の市(大阪市の番号で東大阪市)
+    expect(
+      resolve({ ...row, code5: "27100", city: "東大阪市" })
+    ).toBeNull()
+  })
+  it("行政区の番号と市の名前が食い違えばつながない", () => {
+    const cities = makeResolver([
+      ...registry,
+      {
+        ...registry[0],
+        slug: "osaka-sakai-city",
+        lg_code: "271403",
+        pref: "大阪府",
+        name_ja: "堺市",
+      },
+    ])
+    const row = { zip: "5300001", pref: "大阪府" }
+    const slug = (code5: string, city: string) =>
+      cities({ ...row, code5, city })?.slug ?? null
+    expect(slug("27127", "大阪市北区")).toBe("osaka-city")
+    expect(slug("27146", "堺市北区")).toBe("osaka-sakai-city")
+    expect(slug("27127", "堺市北区")).toBeNull()
+    expect(slug("27146", "大阪市北区")).toBeNull()
+    expect(slug("99999", "大阪市北区")).toBeNull()
+  })
+  it("郡・島の名前と字体の違いは同じ自治体とみなす", () => {
+    const names = [
+      ["39405", "高知県", "梼原町", "高岡郡檮原町"],
+      ["13381", "東京都", "三宅村", "三宅島三宅村"],
+    ] as const
+    for (const [code5, pref, name_ja, city] of names) {
+      const only = makeResolver([
+        { ...registry[0], lg_code: `${code5}0`, pref, name_ja },
+      ])
+      expect(only({ code5, zip: "0000000", pref, city })?.name_ja).toBe(name_ja)
+    }
+  })
   it("つなげなければ null", () => {
     expect(
       resolve({
@@ -171,7 +211,12 @@ describe("buildBySlug / buildPostalShards", () => {
   })
   it("上3桁ごとのファイル。またがる番号は2つの自治体を指す", () => {
     const shards = buildPostalShards(buildBySlug(rows, registry), registry)
-    expect([...shards.keys()].sort()).toEqual(["035", "100", "530", "577"])
+    expect(shards.size).toBe(1000)
+    expect(
+      [...shards].filter(([, s]) => s.m.length > 0).map(([prefix]) => prefix)
+    ).toEqual(["035", "100", "530", "577"])
+    // 自治体の無い上3桁も、空のファイルがある
+    expect(shards.get("000")).toEqual({ m: [], z: {} })
     expect(shards.get("035")).toEqual({
       m: [
         ["mutsu-city", "青森県", "むつ市", "Mutsu City", 0],
