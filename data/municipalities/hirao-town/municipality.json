@@ -1,0 +1,14 @@
+{
+  "slug": "hirao-town",
+  "item_id_prefix": "hra",
+  "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/353442_garbage_separation",
+  "source_type": "opendata-pdf",
+  "source_license": "CC BY(やまぐちオープンデータカタログのデータセットの登録。2026-12-30 確認)",
+  "source_attribution": "出典: 平生町「【平生町】ゴミの分別方法一覧」(品目別分類表。やまぐちオープンデータカタログ https://yamaguchi-opendata.jp/ckan/dataset/353442_garbage_separation 、CC BY)を加工して作成",
+  "source_attribution_en": "Source: Created by adapting \"Garbage Sorting Method List\" (【平生町】ゴミの分別方法一覧; the item classification table), Hirao Town (Yamaguchi Open Data Catalog https://yamaguchi-opendata.jp/ckan/dataset/353442_garbage_separation, CC BY)",
+  "sodai_apply_url": null,
+  "sodai_tel_landline": "0820-56-7126",
+  "sodai_tel_mobile": null,
+  "data_fetched_at": "2026-12-30",
+  "data_version": "20261230"
+}

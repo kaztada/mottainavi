@@ -14,11 +14,13 @@ import { TAISHI_RULES, osakaTaishiTownAdapter } from "./osaka-taishi-town"
 import { parseTaishiXlsx } from "./osaka-taishi-town/parse"
 import { TAKARAZUKA_RULES, takarazukaCityAdapter } from "./takarazuka-city"
 import { normalizeTakarazukaName } from "./takarazuka-city/parse"
+import { nishioCityAdapter, nishioCityConfig } from "./nishio-city"
+import { NODA_RULES, nodaCityAdapter } from "./noda-city"
 import { TOYAMA_RULES, toyamaCityAdapter } from "./toyama-city"
 import { parseToyamaPage } from "./toyama-city/parse"
 
 /**
- * 利用条件の表記が無い5市町(docs/data-model.md「利用条件の表記が無い自治体」)。
+ * 利用条件の表記が無い7市町(docs/data-model.md「利用条件の表記が無い自治体」)。
  * 市の注意書きの文は写さず、品目名・区分と自分の言葉の文だけをコミットしている。
  * 原本(data/cache/raw/)はリポジトリに無いので、ここでは読み取りの形と、コミットした CSV の形を確かめる。
  */
@@ -28,6 +30,8 @@ const NAMES_ONLY: [StandardCsvAdapter, string, readonly OwnWordsRule[]][] = [
   [takarazukaCityAdapter, "282146", TAKARAZUKA_RULES],
   [hitachinakaCityAdapter, "082210", HITACHINAKA_RULES],
   [osakaTaishiTownAdapter, "273813", TAISHI_RULES],
+  [nodaCityAdapter, "122084", NODA_RULES],
+  [nishioCityAdapter, "232131", []],
 ]
 
 describe("コミットした品目名・区分だけの CSV", () => {
@@ -54,12 +58,26 @@ describe("規則の文は市の言い回しを写さない", () => {
     "takarazuka-city": ["電池を抜いてから小型不燃ごみに出してください", "ボタン電池回収ボックスへお願いします"],
     "hitachinaka-city": ["電池は外して資源物【使用済み乾電池】に出してください", "電極をテープで絶縁してから出してください"],
     "osaka-taishi-town": ["電池は抜いてから粗大ごみに出してください", "取り外した電池は役場窓口へお持ちください"],
+    "noda-city": ["中身を使い切って、穴を空けないで資源回収で出してください", "紙などに包んで「包丁在中」と書いて出してください"],
   }
-  it.each(NAMES_ONLY.map(([a, , rules]) => [a.slug, rules] as const))("%s", (slug, rules) => {
+  const WITH_RULES = NAMES_ONLY.filter(([, , rules]) => rules.length > 0)
+  it.each(WITH_RULES.map(([a, , rules]) => [a.slug, rules] as const))("%s", (slug, rules) => {
     const city = SAMPLES[slug]
     const ours = city.map((n) => ownWordsNote(rules, n))
     for (const o of ours) expect(o).not.toBe("")
     expect(findCopiedPhrases(city, ours, 12)).toEqual([])
+  })
+})
+
+describe("西尾市: 品目ごとの注意書きを使わない", () => {
+  it("コミットした CSV の注意点の列は空で、安全の注意は itemNotes だけ", () => {
+    const rows = parseCsv(readFileSync(join(CACHE_DIR, "nishio-city.csv"), "utf-8")).slice(1)
+    for (const r of rows) expect(r[4]).toBe("")
+    const names = new Set(rows.map((r) => r[2]))
+    for (const n of ["乾電池", "モバイルバッテリー", "スプレー缶", "カセットボンベ", "ライター(使い捨て）"]) {
+      expect(names.has(n)).toBe(true)
+      expect(nishioCityConfig.itemNotes?.[n]).toBeTruthy()
+    }
   })
 })
 

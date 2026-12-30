@@ -1,0 +1,20 @@
+[
+  { "id": "moeru", "kind": "burnable", "name_ja": "燃えるごみ類", "name_en": "Burnable Waste" },
+  { "id": "kan", "kind": "recyclable", "name_ja": "アルミ缶・スチール缶", "name_en": "Aluminum and Steel Cans" },
+  { "id": "bin", "kind": "recyclable", "name_ja": "ビン類", "name_en": "Glass Bottles" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "youki-pla", "kind": "plastic", "name_ja": "プラスチック容器包装類", "name_en": "Plastic Containers and Packaging" },
+  { "id": "seihin-pla", "kind": "plastic", "name_ja": "プラスチック製品", "name_en": "Plastic Products" },
+  { "id": "kogata", "kind": "small-appliance", "name_ja": "小型家電", "name_en": "Small Appliances" },
+  { "id": "denchi", "kind": "hazardous", "name_ja": "乾電池", "name_en": "Dry-cell Batteries" },
+  { "id": "koshi", "kind": "paper", "name_ja": "古紙類", "name_en": "Used Paper" },
+  { "id": "garasu", "kind": "non-burnable", "name_ja": "ガラス・陶磁器類", "name_en": "Glass and Ceramics" },
+  { "id": "keikou", "kind": "hazardous", "name_ja": "蛍光管類", "name_en": "Fluorescent Tubes and Mercury Thermometers" },
+  { "id": "kinzoku", "kind": "non-burnable", "name_ja": "金属類(小)", "name_en": "Small Metal Items" },
+  { "id": "sodai", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大ごみ類", "name_en": "Bulky Waste" },
+  { "id": "haishoku", "kind": "recyclable", "name_ja": "使用済み食用油", "name_en": "Used Cooking Oil" },
+  { "id": "mochikomi", "kind": "not-collected", "name_ja": "持ち込みごみ", "name_en": "Self-delivery Waste" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル法対象(収集できません)", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "取り扱いできないごみ", "name_en": "Items the City Cannot Handle" },
+  { "id": "iryo", "kind": "not-collected", "name_ja": "医療機関に相談", "name_en": "Consult Your Medical Institution" }
+]

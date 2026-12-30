@@ -5225,8 +5225,8 @@
     "pref": "千葉県",
     "name_ja": "野田市",
     "name_en": "Noda City",
-    "status": "unsupported",
-    "official_url": "https://www.city.noda.chiba.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000606.html"
   },
   {
     "slug": "mobara-city",
@@ -6953,8 +6953,8 @@
     "pref": "石川県",
     "name_ja": "加賀市",
     "name_en": "Kaga City",
-    "status": "unsupported",
-    "official_url": "https://www.city.kaga.ishikawa.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.kaga.ishikawa.jp/kurashi/gomi_recycle/katei_gomi/4040.html"
   },
   {
     "slug": "hakui-city",
@@ -8978,8 +8978,8 @@
     "pref": "愛知県",
     "name_ja": "西尾市",
     "name_en": "Nishio City",
-    "status": "unsupported",
-    "official_url": "https://www.city.nishio.aichi.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.nishio.aichi.jp/kurashi/gomi/1001393/1001864.html"
   },
   {
     "slug": "gamagori-city",
@@ -11840,8 +11840,8 @@
     "pref": "岡山県",
     "name_ja": "真庭市",
     "name_en": "Maniwa City",
-    "status": "unsupported",
-    "official_url": "https://www.city.maniwa.lg.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.maniwa.lg.jp/soshiki/171/98300.html"
   },
   {
     "slug": "mimasaka-city",
@@ -12254,8 +12254,8 @@
     "pref": "山口県",
     "name_ja": "長門市",
     "name_en": "Nagato City",
-    "status": "unsupported",
-    "official_url": "https://www.city.nagato.yamaguchi.jp/"
+    "status": "supported",
+    "official_url": "https://yamaguchi-opendata.jp/ckan/dataset/seikatsu1"
   },
   {
     "slug": "yanai-city",
@@ -12290,8 +12290,8 @@
     "pref": "山口県",
     "name_ja": "山陽小野田市",
     "name_en": "Sanyoonoda City",
-    "status": "unsupported",
-    "official_url": "https://www.city.sanyo-onoda.lg.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
   },
   {
     "slug": "suooshima-town",
@@ -12335,8 +12335,8 @@
     "pref": "山口県",
     "name_ja": "平生町",
     "name_en": "Hirao Town",
-    "status": "unsupported",
-    "official_url": "https://www.town.hirao.lg.jp/"
+    "status": "supported",
+    "official_url": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/index.html"
   },
   {
     "slug": "abu-town",

@@ -1,0 +1,14 @@
+{
+  "slug": "nagato-city",
+  "item_id_prefix": "ngt",
+  "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/seikatsu1",
+  "source_type": "opendata-pdf",
+  "source_license": "CC BY(やまぐちオープンデータカタログのデータセットの登録。2026-12-30 確認)",
+  "source_attribution": "出典: 長門市「【長門市】ゴミの分別方法一覧」(冊子「ごみの分け方・出し方」のごみ分別早見表。やまぐちオープンデータカタログ https://yamaguchi-opendata.jp/ckan/dataset/seikatsu1 、CC BY)を加工して作成",
+  "source_attribution_en": "Source: Created by adapting \"Garbage Sorting Method List\" (【長門市】ゴミの分別方法一覧; the sorting chart in the booklet ごみの分け方・出し方), Nagato City (Yamaguchi Open Data Catalog https://yamaguchi-opendata.jp/ckan/dataset/seikatsu1, CC BY)",
+  "sodai_apply_url": null,
+  "sodai_tel_landline": null,
+  "sodai_tel_mobile": null,
+  "data_fetched_at": "2026-12-30",
+  "data_version": "20261230"
+}

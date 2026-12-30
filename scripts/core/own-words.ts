@@ -58,13 +58,22 @@ export function toNamesOnlyCsv(
   rows: readonly NamesOnlyRow[],
   rules: readonly OwnWordsRule[]
 ): string {
+  return toRowsCsv(lgCode, rows, (r) => ownWordsNote(rules, r.cityNote))
+}
+
+/**
+ * 品目名・区分・注意点(noteOf で決める)の、国の標準形式の CSV にする(列名の接頭辞なし)。
+ * 利用条件の表記が無い自治体は toNamesOnlyCsv(自分の言葉の文だけ)を使う。
+ * CC BY などで注意書きをそのまま使ってよい自治体の PDF は、noteOf に r => r.cityNote を渡す。
+ */
+export function toRowsCsv(
+  lgCode: string,
+  rows: readonly NamesOnlyRow[],
+  noteOf: (r: NamesOnlyRow) => string
+): string {
   const lines = [HEADER.map(quote).join(",")]
   for (const r of rows) {
-    lines.push(
-      [lgCode, "", r.name, r.label, ownWordsNote(rules, r.cityNote)]
-        .map(quote)
-        .join(",")
-    )
+    lines.push([lgCode, "", r.name, r.label, noteOf(r)].map(quote).join(","))
   }
   return lines.join("\n") + "\n"
 }
@@ -129,6 +138,25 @@ export function namesOnlyFetchSource(opts: {
   rules: readonly OwnWordsRule[]
   loadRows: (o: { refresh: boolean; rawDir: string }) => Promise<NamesOnlyRow[]>
 }): MunicipalityAdapter["fetchSource"] {
+  return rowsFetchSource({
+    slug: opts.slug,
+    lgCode: opts.lgCode,
+    loadRows: opts.loadRows,
+    note: (r) => ownWordsNote(opts.rules, r.cityNote),
+  })
+}
+
+/**
+ * 原本(HTML・Excel・PDF)から行を作り、標準形式の CSV(data/cache/<slug>.csv)にして使う fetchSource。
+ * 原本のキャッシュ(data/cache/raw/<slug>/)が無いとき(CI・ほかの手元)は、コミット済みの CSV をそのまま使う。
+ * 注意点は note で決める(表記が無い自治体は namesOnlyFetchSource の自分の言葉の規則、CC BY などは市の注意書き)。
+ */
+export function rowsFetchSource(opts: {
+  slug: string
+  lgCode: string
+  loadRows: (o: { refresh: boolean; rawDir: string }) => Promise<NamesOnlyRow[]>
+  note: (r: NamesOnlyRow) => string
+}): MunicipalityAdapter["fetchSource"] {
   return async ({ refresh }) => {
     const csvPath = join(CACHE_DIR, `${opts.slug}.csv`)
     const rawDir = join(RAW_CACHE_DIR, opts.slug)
@@ -140,7 +168,7 @@ export function namesOnlyFetchSource(opts: {
       }
     }
     const rows = await opts.loadRows({ refresh, rawDir })
-    const csv = toNamesOnlyCsv(opts.lgCode, rows, opts.rules)
+    const csv = toRowsCsv(opts.lgCode, rows, opts.note)
     await writeFile(csvPath, csv, "utf-8")
     return { source: csv, fromCache: !refresh, location: csvPath }
   }

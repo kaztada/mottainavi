@@ -76,6 +76,13 @@ https://mottainavi.kaztada.eco
 | 太子町(大阪府)     | [品目別ごみ分別表](https://www.town.taishi.osaka.jp/kurashi/gomi_kankyo/gomi_shinyosyusyu/3375.html) | 表記なし(参照。品目名と区分のみ) |
 | ふじみ野市(埼玉県) | [ごみ分別辞典(オープンデータ)](https://www.city.fujimino.saitama.jp/soshikiichiran/joho_tokeika/digital/opendata/10554.html) | ふじみ野市オープンデータ利用規約(CC BY 4.0 互換) |
 | 周防大島町(山口県) | [【周防大島町】ゴミの分別方法一覧](https://yamaguchi-opendata.jp/ckan/dataset/gomibunbetsu) | やまぐちオープンデータカタログ利用規約 |
+| 長門市(山口県)     | [ごみの分け方・出し方(冊子)](https://yamaguchi-opendata.jp/ckan/dataset/seikatsu1) | CC BY |
+| 加賀市(石川県)     | [ごみ分別一覧](https://ckan.opendata.pref.ishikawa.lg.jp/dataset/172065_gomibunbetu) | CC BY |
+| 真庭市(岡山県)     | [ごみの分別一覧(50音順)](https://www.city.maniwa.lg.jp/soshiki/14/1801.html) | CC BY |
+| 山陽小野田市(山口県) | [【山陽小野田市】ゴミの分別方法一覧](https://yamaguchi-opendata.jp/ckan/dataset/352161_howtotrush) | CC BY |
+| 平生町(山口県)     | [【平生町】ゴミの分別方法一覧](https://yamaguchi-opendata.jp/ckan/dataset/353442_garbage_separation) | CC BY |
+| 野田市(千葉県)     | [ごみ分別一覧](https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000606.html) | 表記なし(参照。品目名と区分のみ) |
+| 西尾市(愛知県)     | [50音順別家庭ごみの分け方・出し方](https://www.city.nishio.aichi.jp/kurashi/gomi/1001393/1001864.html) | 表記なし(参照。品目名と区分のみ) |
 
 品目データを二次利用できるライセンスで公開している自治体から、順に追加しています。利用条件の表記が無い自治体(サイトポリシーに転載の禁止の記載が無いもの)は、市の案内を参照して品目名と区分だけを載せ、注意書きはもったいナビが自分の言葉で書いています(削除・訂正の依頼があればすぐに対応します)。まだ対応していない自治体を選ぶと、その自治体の公式サイトへの案内を表示します。
 

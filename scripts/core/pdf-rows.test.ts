@@ -1,0 +1,26 @@
+import { join } from "node:path"
+import { describe, expect, it } from "vitest"
+import { RAW_CACHE_DIR, toRowsCsv } from "./own-words"
+import { pdfExtractCommand, pdfTextPath } from "./pdf-rows"
+
+describe("pdfTextPath・pdfExtractCommand(PDF から取り出したテキストの置き場所と、取り出しの案内)", () => {
+  it("共通の取り出しは、PDF の名前に .<mode>.txt を付けた場所", () => {
+    const src = { slug: "x-city", pdfFile: "list.PDF", mode: "lines" as const }
+    expect(pdfTextPath(src)).toBe(join(RAW_CACHE_DIR, "x-city", "list.lines.txt"))
+    const cmd = pdfExtractCommand(src)
+    expect(cmd).toContain("scripts/tools/pdf-text.swift")
+    expect(cmd).toContain(`lines ${join(RAW_CACHE_DIR, "x-city", "list.PDF")} > ${pdfTextPath(src)}`)
+  })
+  it("自治体ごとの Swift は .custom.txt", () => {
+    const src = { slug: "x-city", pdfFile: "a.pdf", mode: { custom: "scripts/adapters/x-city/cells.swift" } }
+    expect(pdfTextPath(src)).toBe(join(RAW_CACHE_DIR, "x-city", "a.custom.txt"))
+    expect(pdfExtractCommand(src)).toContain("scripts/adapters/x-city/cells.swift")
+  })
+})
+
+describe("toRowsCsv(行を国の標準形式の CSV にする)", () => {
+  it("注意点は note で決め、カンマや引用符はくくる", () => {
+    const csv = toRowsCsv("123456", [{ name: "a,b", label: "可燃", cityNote: "市の文" }], (r) => `自分の"文"(${r.label})`)
+    expect(csv).toBe('"全国地方公共団体コード","ID","品目","分別区分","注意点"\n"123456","","a,b","可燃","自分の""文""(可燃)"\n')
+  })
+})

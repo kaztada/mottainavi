@@ -1,0 +1,12 @@
+[
+  { "id": "kanen", "kind": "burnable", "name_ja": "可燃ごみ", "name_en": "Burnable Waste" },
+  { "id": "funen", "kind": "non-burnable", "name_ja": "不燃ごみ", "name_en": "Non-burnable Waste" },
+  { "id": "shigen", "kind": "recyclable", "name_ja": "資源", "name_en": "Recyclables" },
+  { "id": "sodai-kanen", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大ごみ(可燃)", "name_en": "Bulky Waste (Burnable)" },
+  { "id": "sodai-funen", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大ごみ(不燃)", "name_en": "Bulky Waste (Non-burnable)" },
+  { "id": "sodai", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大ごみ(可燃・不燃)", "name_en": "Bulky Waste (Burnable or Non-burnable)" },
+  { "id": "yugai", "kind": "hazardous", "name_ja": "有害ごみ", "name_en": "Hazardous Waste (Batteries, Fluorescent Tubes)" },
+  { "id": "iryo", "kind": "drop-off", "name_ja": "医療ごみ(拠点回収)", "name_en": "Home Medical Waste (Drop-off)" },
+  { "id": "pc", "kind": "not-collected", "name_ja": "メーカーによる自主回収", "name_en": "Maker Take-back (PCs)" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "収集しません", "name_en": "Items the City Does Not Collect" }
+]
