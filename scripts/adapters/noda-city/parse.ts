@@ -130,8 +130,8 @@ const NAME_HEADS = new Set<string>([
 /**
  * 崩れた行の並び(from)を、ふつうの行の形(to)に書き直す。
  * from は見出し・ページ番号・索引のかなだけの行を除いたあとの、連続した行そのまま。
- * 2回以上現れたら例外にする。見つからなければ書き直さない(崩れた行が残れば、
- * 区分だけの行や品名と素材の切れ目が分からない行として例外になる)。
+ * ちょうど1回現れなければ例外にする(見つからないまま進むと、崩れた行が隣の品目に混ざって
+ * 読めてしまうことがある)。
  */
 export interface Rewrite {
   from: readonly string[]
@@ -167,12 +167,13 @@ function applyRewrites(lines: string[], rewrites: readonly Rewrite[]): string[] 
     for (let i = 0; i + rw.from.length <= out.length; i++) {
       if (rw.from.every((l, k) => out[i + k] === l)) at.push(i)
     }
-    if (at.length > 1) {
+    // ちょうど1か所でなければ止める(0か所のまま進むと、崩れた行が別の品目に混ざって読めてしまう)
+    if (at.length !== 1) {
       throw new Error(
-        `野田市の一覧: 書き直す行の並びが${at.length}か所: 「${rw.from[0]}」`
+        `野田市の一覧: 書き直す行の並びが${at.length}か所(1か所のはず。PDF の版が変わった?): 「${rw.from[0]}」`
       )
     }
-    if (at.length === 1) out.splice(at[0], rw.from.length, ...rw.to)
+    out.splice(at[0], rw.from.length, ...rw.to)
   }
   return out
 }

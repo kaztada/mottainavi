@@ -33,6 +33,17 @@ const LABEL_FIX: Record<string, string> = {
   "バッテリー（小型家電用）（電動自転車用）": "充電式電池回収ボックス",
 }
 
+/** 早見表の1行に2つの物が入っている品目を分ける(電動自転車のバッテリーは、早見表の「電動自転車」の行で市では収集不可) */
+const SPLIT: Record<string, { name: string; label: string; cityNote?: string }[]> = {
+  "バッテリー（小型家電用）（電動自転車用）": [
+    { name: "バッテリー（小型家電用）", label: "充電式電池回収ボックス" },
+    { name: "バッテリー（電動自転車用）", label: NOT_COLLECTED, cityNote: "" },
+  ],
+}
+
+const GAS_NOTE =
+  "※もったいナビ注: 中身は屋内(台所のシンクなど)で出すと、たまったガスに火が付くおそれがあります。風のある屋外の、火の気のない所で、音がしなくなるまで出し切ります(市の「スプレー缶、カセットボンベ、使い捨てライターの処分について」)。"
+
 export const sanyoonodaCityConfig: StandardCsvConfig = {
   slug: "sanyoonoda-city",
   name: "山陽小野田市",
@@ -104,8 +115,15 @@ export const sanyoonodaCityConfig: StandardCsvConfig = {
   itemNotes: {
     モバイルバッテリー:
       "※もったいナビ注: 市の早見表では「電池回収ボックス」ですが、市の「家庭ごみの出し方」(2026年10月更新)に合わせて充電式電池等回収ボックスにしています。",
-    "バッテリー（小型家電用）（電動自転車用）":
-      "※もったいナビ注: 市の早見表では「電池回収ボックス」ですが、市の「家庭ごみの出し方」(2026年10月更新)に合わせて、小型家電の充電式バッテリーは充電式電池等回収ボックスにしています。電動自転車のバッテリーは回収ボックスに入らないので、買った店やメーカーの回収に相談します。",
+    "バッテリー（小型家電用）":
+      "※もったいナビ注: 市の早見表では「電池回収ボックス」ですが、市の「家庭ごみの出し方」(2026年10月更新)に合わせて充電式電池等回収ボックスにしています。端子にはテープを貼ります。",
+    "バッテリー（電動自転車用）":
+      "※もったいナビ注: 市の早見表の「電動自転車」の行のとおり、バッテリーは市では収集しません。買った店やメーカーの回収に相談します。",
+    スプレー缶: GAS_NOTE,
+    塗料スプレー缶: GAS_NOTE,
+    カセット式ガスボンベ: GAS_NOTE,
+    ライター:
+      "※もったいナビ注: ほかのごみとは別の透明な袋に入れて「危険ごみ」と書き、燃やせないごみに出します(市の「スプレー缶、カセットボンベ、使い捨てライターの処分について」)。",
   },
 }
 
@@ -117,18 +135,30 @@ export const sanyoonodaCityAdapter: StandardCsvAdapter = {
     "早見表の HTML(gomibunbetu.html)を読み直し、PDF の早見表と食い違いがないか、市の「家庭ごみの出し方」と電池の区分が合っているかを確かめてください",
   fetchSource: rowsFetchSource({
     slug: "sanyoonoda-city",
+    minRows: sanyoonodaCityConfig.expectedMinItems,
     lgCode: "352161",
     async loadRows({ refresh, rawDir }) {
       const { html } = await fetchWithCache(TABLE_URL, join(rawDir, "gomibunbetu.html"), refresh)
-      return parseSanyoonodaHtml(html).map((r) => {
+      return parseSanyoonodaHtml(html).flatMap((r) => {
+        const split = SPLIT[r.name]
+        const fixed = fixRow(r)
+        if (!split) return [fixed]
+        return split.map((s) => ({ name: s.name, label: s.label, cityNote: s.cityNote ?? fixed.cityNote }))
+      })
+      function fixRow(r: { name: string; label: string; cityNote: string }) {
         if (!(r.name in LABEL_FIX)) return r
         // 「モバイルバッテリーのみ」は電池回収ボックスについての文なので、区分を直した品目では外す(注意は itemNotes で書く)
         const cityNote = r.name === "モバイルバッテリー" ? r.cityNote : r.cityNote.replace(/^モバイルバッテリーのみ。/, "")
         return { ...r, label: LABEL_FIX[r.name], cityNote }
-      })
+      }
     },
     // CC BY。市の注意事項をそのまま使う(収集しない品目の「市では収集不可」は区分の文と重なるので除く)
-    note: (r) => (r.label === NOT_COLLECTED ? r.cityNote.replace(/^市では収集不可\s*/, "") : r.cityNote),
+    // 外した電池の行き先は、市のページ(2026-10)では乾電池と充電式で回収ボックスが別なので書き足す(CC BY の加工)
+    note: (r) =>
+      (r.label === NOT_COLLECTED ? r.cityNote.replace(/^市では収集不可\s*/, "") : r.cityNote).replace(
+        /電池回収ボックスへ/,
+        "電池回収ボックスへ(充電式の電池は充電式電池等回収ボックスへ)"
+      ),
   }),
   parse: (source) => parseStandardCsv(sanyoonodaCityConfig, source),
 }

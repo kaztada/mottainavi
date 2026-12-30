@@ -156,6 +156,8 @@ export function rowsFetchSource(opts: {
   lgCode: string
   loadRows: (o: { refresh: boolean; rawDir: string }) => Promise<NamesOnlyRow[]>
   note: (r: NamesOnlyRow) => string
+  /** 原本から読めた行がこれより少なければ、CSV を書き出す前に止める(ページや列の欠けを通さない) */
+  minRows?: number
 }): MunicipalityAdapter["fetchSource"] {
   return async ({ refresh }) => {
     const csvPath = join(CACHE_DIR, `${opts.slug}.csv`)
@@ -168,6 +170,11 @@ export function rowsFetchSource(opts: {
       }
     }
     const rows = await opts.loadRows({ refresh, rawDir })
+    if (opts.minRows !== undefined && rows.length < opts.minRows) {
+      throw new Error(
+        `${opts.slug}: 原本から読めた品目が ${rows.length} 件で、${opts.minRows} 件より少ない(ページや列の欠けのおそれ。CSV は書き出していません)`
+      )
+    }
     const csv = toRowsCsv(opts.lgCode, rows, opts.note)
     await writeFile(csvPath, csv, "utf-8")
     return { source: csv, fromCache: !refresh, location: csvPath }

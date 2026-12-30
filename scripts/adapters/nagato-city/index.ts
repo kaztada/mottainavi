@@ -28,7 +28,8 @@ const DENCHI = "電池類"
 const SPRAY_NOTE = "中身を使い切り、風通しのよい屋外で穴をあけてから出します(市の「スプレー缶・カセットボンベ等の処分について」)。"
 const LIGHTER_NOTE = "ガスを使い切ってから出します。"
 const LIB_DEVICE_NOTE =
-  "充電式の電池が入っている製品は、燃えないごみの指定袋に入れず、拠点回収の場所(窓口か小型家電の回収ボックス)へ。収集車の中で押しつぶされると発火するおそれがあります(市の「充電式電池等の処分について」2026年5月)。"
+  "充電式の電池が入っている製品は、燃えないごみの指定袋に入れず、拠点回収の場所(窓口か小型家電の回収ボックス)へ。膨らんだり変形したりしているものは、回収ボックスに入れず窓口へ直接持ち込みます。収集車の中で押しつぶされると発火するおそれがあります(市の「充電式電池等の処分について」2026年5月)。"
+const CAN_NOTE = "中身は必ず使い切ってから出します(冊子「ごみの分け方・出し方」の燃えないごみ)。"
 
 export const nagatoCityConfig: StandardCsvConfig = {
   slug: "nagato-city",
@@ -111,6 +112,11 @@ export const nagatoCityConfig: StandardCsvConfig = {
     ガスライター: LIGHTER_NOTE,
     使い捨てライター: LIGHTER_NOTE,
     "ライター（使い捨て）": LIGHTER_NOTE,
+    チャッカマン: LIGHTER_NOTE,
+    一斗缶: CAN_NOTE,
+    オイル缶: CAN_NOTE,
+    "塗料缶（事業活動に係らないもの）": CAN_NOTE,
+    ペンキの缶: CAN_NOTE,
     "携帯電話（本体）": LIB_DEVICE_NOTE,
     "ゲーム機・専用ソフト（家庭用）": LIB_DEVICE_NOTE,
     "シェーバー（電気かみそり）": LIB_DEVICE_NOTE,
@@ -141,6 +147,7 @@ export const nagatoCityAdapter: StandardCsvAdapter = {
   manualUpdateReason: PDF_MANUAL_UPDATE,
   fetchSource: pdfRowsFetchSource({
     slug: "nagato-city",
+    minRows: nagatoCityConfig.expectedMinItems,
     lgCode: "352110",
     pdfFile: "nagato-sasshi.pdf",
     mode: { custom: "scripts/adapters/nagato-city/cells.swift" },

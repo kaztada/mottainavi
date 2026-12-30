@@ -29,6 +29,8 @@ export type PdfTextMode = "text" | "lines" | { custom: string }
 export interface PdfRowsSource {
   slug: string
   lgCode: string
+  /** 読めた行がこれより少なければ止める(rowsFetchSource の minRows。各市の expectedMinItems と同じ数) */
+  minRows: number
   /** 省略すると source.json の file_url(更新の検知が書き換える取得元)を使う */
   pdfUrl?: string
   /** 原本のキャッシュの中の PDF のファイル名 */
@@ -74,6 +76,11 @@ export function checkAllPages(slug: string, text: string): void {
   if (seen.join(",") !== want.join(",")) {
     throw new Error(`${slug}: テキストのページが欠けています(${n}ページのうち ${seen.length}ページ)`)
   }
+  // 見出しの行だけで本文の無いページも欠けとみなす
+  const bodies = text.split(/^=== page \d+.*$/m).slice(1)
+  bodies.forEach((b, i) => {
+    if (b.trim() === "") throw new Error(`${slug}: ${i + 1}ページ目の本文がありません`)
+  })
 }
 
 export function pdfRowsFetchSource(src: PdfRowsSource): MunicipalityAdapter["fetchSource"] {
@@ -81,6 +88,7 @@ export function pdfRowsFetchSource(src: PdfRowsSource): MunicipalityAdapter["fet
     slug: src.slug,
     lgCode: src.lgCode,
     note: src.note,
+    minRows: src.minRows,
     async loadRows({ refresh, rawDir }) {
       const pdfPath = join(rawDir, src.pdfFile)
       const { fromCache } = await fetchBinaryWithCache(src.pdfUrl ?? readSource(src.slug).file_url, pdfPath, refresh)

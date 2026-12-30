@@ -1,6 +1,6 @@
 {
   "municipality_id": "hirao-town",
-  "generated_at": "2026-12-30T08:41:22.063Z",
+  "generated_at": "2026-12-30T08:59:29.032Z",
   "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/353442_garbage_separation",
   "item_count": 714,
   "items": [
@@ -222,7 +222,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切り、よく洗ってから出す",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切り、よく洗ってから出す",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -694,7 +694,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す つぶして出してもよい",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す つぶして出してもよい",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -2061,7 +2061,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -2184,7 +2184,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -4467,7 +4467,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す キャップなどのプラスチック部分は燃えるごみへ",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す キャップなどのプラスチック部分は燃えるごみへ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -5869,7 +5869,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す プラスチック製のキャップなどは燃えるごみへ",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す プラスチック製のキャップなどは燃えるごみへ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -8377,7 +8377,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -9017,7 +9017,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
@@ -10689,7 +10689,7 @@
       "dispositions": [
         {
           "category_id": "kan",
-          "note_ja": "すすいで、つぶさずに透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す",
+          "note_ja": "すすいで、つぶさずに(一斗缶はつぶしてもよい)透明の指定袋(不燃物)に入れ、ごみステーションへ(ふつう月1回)。スプレー缶・カセットボンベは中身を完全に使い切ります。プラスチックのキャップは燃えるごみへ。\n中身を使い切ってから出す",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/can.html"
         }
       ],
