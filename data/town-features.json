@@ -413,5 +413,69 @@
     "story": "kamikatsu",
     "ja": "羽毛50%以上のふとんやダウンジャケットを、山口県共同募金会の事業として回収しています。衣類や紙は「可燃系資源」です。",
     "en": "Futons and jackets with at least 50% down are collected through a project of the Yamaguchi community chest. Clothes and paper count as \"burnable-type recyclables\"."
+  },
+  "toyama-city": {
+    "category_ids": [
+      "kan",
+      "bin",
+      "danboru",
+      "shinbun",
+      "zasshi"
+    ],
+    "story": "kamikatsu",
+    "ja": "缶やびん、新聞、段ボールなどは、収集のほかに、常設の「資源物ステーション」にも持っていけます。",
+    "en": "Cans, bottles, newspapers and cardboard can also be taken to the city's permanent recycling stations."
+  },
+  "akita-city": {
+    "category_ids": [
+      "kinzoku",
+      "kan"
+    ],
+    "story": "osaki",
+    "ja": "アイロンやアイスピックなどの「金属類」を、資源として集めています。食べ物や飲み物の空き缶とは、別の区分です。",
+    "en": "Metal items, such as irons and ice picks, are collected as recyclables, in a category apart from food and drink cans."
+  },
+  "takarazuka-city": {
+    "category_ids": [
+      "ueki"
+    ],
+    "story": "kyoto",
+    "ja": "庭木の枝などに「植木ごみ」という区分があります。予約して出すか、「緑のリサイクルセンター」へ持ち込みます。",
+    "en": "Garden cuttings have their own category. People book a pick-up or take them to the Green Recycling Center."
+  },
+  "hitachinaka-city": {
+    "category_ids": [
+      "returnable",
+      "oil"
+    ],
+    "story": "kamikatsu",
+    "ja": "ビールびんや一升びんは「リターナブルびん」。洗って何度も使われるので、ほかのびんと分けています。植物性の食用油も、回収拠点に持ち込めます。",
+    "en": "Beer and large sake bottles are washed and used again, so they are kept apart from other glass. Vegetable cooking oil can be taken to collection points."
+  },
+  "osaka-taishi-town": {
+    "category_ids": [
+      "kinzoku"
+    ],
+    "story": "osaki",
+    "ja": "「金属ごみ」という区分があって、金属類のごみステーションも、もえるごみとは別の場所にあります。",
+    "en": "Metal waste has its own category, and even its own collection spot, separate from burnable waste."
+  },
+  "fujimino-city": {
+    "category_ids": [
+      "youki-pla",
+      "sonota-pla"
+    ],
+    "story": "kameoka",
+    "ja": "プラスチックは2つに分けています。「容器包装」と、アクリル板や浮き輪のような「容器包装以外」です。",
+    "en": "Plastics come in two groups: packaging, and other items such as acrylic sheets and swim rings."
+  },
+  "suooshima-town": {
+    "category_ids": [
+      "youki-pla",
+      "sonota-pla"
+    ],
+    "story": "kameoka",
+    "ja": "プラスチックは2つに分けています。「容器包装」と、浮き輪やいすのような「その他」です。",
+    "en": "Plastics come in two groups: packaging, and other items such as swim rings and plastic chairs."
   }
 }

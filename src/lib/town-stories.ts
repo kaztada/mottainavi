@@ -1,4 +1,4 @@
-// まちの分別の特徴と、ほかの街の事例(data-model.md §41、screens.md §14)。
+// まちの分別の特徴と、ほかの街の事例(data-model.md §42、screens.md §14)。
 // 特徴は対応自治体ごとに手で書いた短い文。事例は一次資料で確かめた取り組みの紹介で、分別の答えではない。
 import { z } from "zod"
 import { CategoryIdSchema, HttpUrlSchema, SlugSchema } from "./schemas"

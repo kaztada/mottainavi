@@ -196,7 +196,7 @@ function filterReuse(
 }
 
 /**
- * ほかの街の事例と、対応自治体の分別の特徴(data-model.md §41)。
+ * ほかの街の事例と、対応自治体の分別の特徴(data-model.md §42)。
  * レジストリ・区分と食い違っていたら止める(開発サーバーでも、ビルドでも)
  */
 function getTownData() {

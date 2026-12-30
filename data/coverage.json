@@ -8362,41 +8362,6 @@
       }
     ]
   },
-  "akita-city": {
-    "status": "no-data",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "データカタログの総当たり(2026-10-16)。品目別の分別データは見つからなかった"
-      },
-      {
-        "label": "市区町村のサイトの冊子(PDF など。オープンデータの表示なし)",
-        "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/006/164/17-24_ichiran_2026.7.1.pdf"
-      }
-    ],
-    "searched": [
-      {
-        "label": "BODIK(九州・関西などの市区町村のオープンデータカタログ)",
-        "url": "https://data.bodik.jp/"
-      },
-      {
-        "label": "search.ckan.jp(国内の CKAN 37サイトの横断検索)",
-        "url": "https://search.ckan.jp/"
-      },
-      {
-        "label": "e-Gov データポータル(国の CKAN)",
-        "url": "https://data.e-gov.go.jp/"
-      },
-      {
-        "label": "秋田県オープンデータカタログサイト",
-        "url": "https://opendata.pref.akita.lg.jp/"
-      },
-      {
-        "label": "市区町村のサイト(オープンデータ・ごみの分別のページ)",
-        "url": "https://www.city.akita.lg.jp/_res/projects/default_project/_page_/001/006/164/17-24_ichiran_2026.7.1.pdf"
-      }
-    ]
-  },
   "noshiro-city": {
     "status": "no-data",
     "checked_at": "2026-10-16",
@@ -12209,37 +12174,6 @@
       }
     ]
   },
-  "hitachinaka-city": {
-    "status": "no-data",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "データカタログの総当たり(2026-10-16)。品目別の分別データは見つからなかった"
-      }
-    ],
-    "searched": [
-      {
-        "label": "BODIK(九州・関西などの市区町村のオープンデータカタログ)",
-        "url": "https://data.bodik.jp/"
-      },
-      {
-        "label": "search.ckan.jp(国内の CKAN 37サイトの横断検索)",
-        "url": "https://search.ckan.jp/"
-      },
-      {
-        "label": "e-Gov データポータル(国の CKAN)",
-        "url": "https://data.e-gov.go.jp/"
-      },
-      {
-        "label": "茨城オープンデータポータルサイト",
-        "url": "https://www.ibaraki-opendata.jp/"
-      },
-      {
-        "label": "市区町村のサイト(オープンデータ・ごみの分別のページ)",
-        "url": "https://www.city.hitachinaka.lg.jp/kurashi/gomi/search/index.html"
-      }
-    ]
-  },
   "ibaraki-kashima-city": {
     "status": "no-data",
     "checked_at": "2026-10-16",
@@ -15738,17 +15672,6 @@
         "url": "https://opendata.pref.saitama.lg.jp/"
       }
     ]
-  },
-  "fujimino-city": {
-    "status": "candidate",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "【ふじみ野市】ごみ分別辞典(saitama)",
-        "url": "https://opendata.pref.saitama.lg.jp/datasets/339"
-      }
-    ],
-    "note": "総当たり 2026-10-16: csv・0行・データの基準日 不明・カタログの更新日 2022-07-26・ライセンスの登録 (なし)(登録からは確かめられない。原文を確かめる)"
   },
   "shiraoka-city": {
     "status": "no-data",
@@ -20945,37 +20868,6 @@
       {
         "label": "新潟県オープンデータ(県のページ)",
         "url": "https://www.pref.niigata.lg.jp/site/opendata/"
-      }
-    ]
-  },
-  "toyama-city": {
-    "status": "no-data",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "データカタログの総当たり(2026-10-16)。品目別の分別データは見つからなかった"
-      },
-      {
-        "label": "市区町村のサイトの冊子(PDF など。オープンデータの表示なし)",
-        "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/010/229/gomi_bunbetsujiten20250626.pdf"
-      }
-    ],
-    "searched": [
-      {
-        "label": "BODIK(九州・関西などの市区町村のオープンデータカタログ)",
-        "url": "https://data.bodik.jp/"
-      },
-      {
-        "label": "search.ckan.jp(国内の CKAN 37サイトの横断検索)",
-        "url": "https://search.ckan.jp/"
-      },
-      {
-        "label": "e-Gov データポータル(国の CKAN)",
-        "url": "https://data.e-gov.go.jp/"
-      },
-      {
-        "label": "市区町村のサイト(オープンデータ・ごみの分別のページ)",
-        "url": "https://www.city.toyama.lg.jp/_res/projects/default_project/_page_/001/010/229/gomi_bunbetsujiten20250626.pdf"
       }
     ]
   },
@@ -30887,21 +30779,6 @@
     ],
     "note": "品目一覧は市のサイトの検索システム・PDF の冊子・アプリ・外部サービス(ごみサク・さんあ〜る)だけで、ライセンスの表記なし"
   },
-  "osaka-taishi-town": {
-    "status": "license",
-    "checked_at": "2026-09-23",
-    "detail_ja": "サイトに品目の一覧はありますが、ほかのサイトで使ってよい条件(ライセンス)が示されていません。",
-    "detail_en": "The website has a list of items, but it does not state terms (a license) that allow reuse on other sites.",
-    "evidence": [
-      {
-        "label": "太子町(Excel): ライセンスの表記なし"
-      },
-      {
-        "label": "docs/roadmap.md「大阪府内43市町村の棚卸し」(2026-09-23)"
-      }
-    ],
-    "note": "準候補。市に打診する候補"
-  },
   "kanan-town": {
     "status": "no-data",
     "checked_at": "2026-09-23",
@@ -31259,41 +31136,6 @@
       {
         "label": "兵庫県オープンデータカタログページ",
         "url": "https://web.pref.hyogo.lg.jp/opendata/index.php"
-      }
-    ]
-  },
-  "takarazuka-city": {
-    "status": "no-data",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "データカタログの総当たり(2026-10-16)。品目別の分別データは見つからなかった"
-      }
-    ],
-    "searched": [
-      {
-        "label": "BODIK(九州・関西などの市区町村のオープンデータカタログ)",
-        "url": "https://data.bodik.jp/"
-      },
-      {
-        "label": "search.ckan.jp(国内の CKAN 37サイトの横断検索)",
-        "url": "https://search.ckan.jp/"
-      },
-      {
-        "label": "e-Gov データポータル(国の CKAN)",
-        "url": "https://data.e-gov.go.jp/"
-      },
-      {
-        "label": "姫路市・播磨圏域連携中枢都市圏オープンデータカタログ",
-        "url": "https://city.himeji.gkan.jp/gkan/"
-      },
-      {
-        "label": "兵庫県オープンデータカタログページ",
-        "url": "https://web.pref.hyogo.lg.jp/opendata/index.php"
-      },
-      {
-        "label": "市区町村のサイト(オープンデータ・ごみの分別のページ)",
-        "url": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html"
       }
     ]
   },
@@ -36527,21 +36369,6 @@
       }
     ],
     "note": "総当たり 2026-10-16: pdf・0行・データの基準日 不明・カタログの更新日 2025-03-13・ライセンスの登録 cc-by。第7弾の見送り(2026-10-26): 品目の一覧は PDF だけ。第2群(書き起こし)の候補"
-  },
-  "suooshima-town": {
-    "status": "candidate",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "【周防大島町】ゴミの分別方法一覧(search-ckan-jp)",
-        "url": "https://yamaguchi-opendata.jp/ckan/dataset/gomibunbetsu"
-      },
-      {
-        "label": "ファイル",
-        "url": "https://www.town.suo-oshima.lg.jp/soshiki/16/1282.html"
-      }
-    ],
-    "note": "総当たり 2026-10-16: pdf・0行・データの基準日 不明・カタログの更新日 2024-11-25・ライセンスの登録 (なし)(登録からは確かめられない。原文を確かめる)。第7弾の見送り(2026-10-26): 品目の一覧は PDF だけ。第2群(書き起こし)の候補"
   },
   "waki-town": {
     "status": "license",

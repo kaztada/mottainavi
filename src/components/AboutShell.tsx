@@ -163,6 +163,7 @@ export function AboutShell({
             >
               {t("about.contactLink")}
             </a>
+            <p className="mt-3">{t("about.contactMunicipality")}</p>
           </Section>
         </div>
       </main>

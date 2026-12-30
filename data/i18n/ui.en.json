@@ -55,6 +55,7 @@
   "about.contactHeading": "🛠 Found a mistake?",
   "about.contactBody": "If you spot incorrect sorting info or a bug, I'd be happy to hear about it via GitHub Issues.",
   "about.contactLink": "GitHub Issues ↗",
+  "about.contactMunicipality": "If a listed municipality asks us to remove or correct its information, we will respond right away.",
   "muni.change": "{municipality}",
   "muni.changeLabel": "Change",
   "footer.changeMunicipality": "Choose another municipality (map)",
