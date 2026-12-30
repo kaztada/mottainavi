@@ -4,7 +4,11 @@ import { describe, expect, it } from "vitest"
 import { parseCsv } from "../../core/csv"
 import { CACHE_DIR } from "../../core/paths"
 import { normalizeLabel, normalizeNote, toStandardCsv } from "./convert"
-import { ichinomiyaCityAdapter } from "./index"
+import {
+  BOX_CLOSED_ITEMS,
+  applyBoxEnded,
+  ichinomiyaCityAdapter,
+} from "./index"
 
 const EMPTY14 = ",".repeat(14)
 const HEAD = `分別帳一覧,,,${EMPTY14}\r\n,,,${EMPTY14}\r\nごみ名,索引,分別区分,分別注意文${EMPTY14}\r\n,,,${EMPTY14}\r\n`
@@ -99,12 +103,35 @@ describe("一宮市のアダプタ(取得済みの CSV で)", () => {
 
   it("「もしくは」の2区分はカードを分ける", () => {
     expect(
-      find("モバイルバッテリー")?.rows.map((r) => r.category_label)
+      find("デジタルカメラ")?.rows.map((r) => r.category_label)
     ).toEqual(["リチウムイオン電池を使用した小型家電など", "小型家電"])
+    // 回収ボックスでの回収が終わったので、「小型家電」のカードは出さない
+    expect(
+      find("モバイルバッテリー")?.rows.map((r) => r.category_label)
+    ).toEqual(["リチウムイオン電池を使用した小型家電など"])
     expect(find("アルカリ電池")?.rows.map((r) => r.category_label)).toEqual([
       "町内回収資源",
       "拠点回収",
     ])
+  })
+
+  it("回収ボックスの古い案内が残るカードは、すべて注記で始まる", () => {
+    const old = items.flatMap((item) =>
+      item.rows
+        .filter((r) => /外すことが困難|外せないものは/.test(r.note ?? ""))
+        .filter((r) => /回収ボックスに?へ?入れ|は小型家電/.test(r.note ?? ""))
+        .map((r) => [item.name_ja, r.note ?? ""] as const)
+    )
+    expect(old.length).toBeGreaterThan(60)
+    expect(
+      old
+        .filter(([, n]) => !/^※もったいナビ注: .*12月23日で終わりました/.test(n))
+        .map(([name]) => name)
+    ).toEqual([])
+    for (const name of BOX_CLOSED_ITEMS)
+      expect(find(name)?.rows[0].note).toMatch(
+        /^※もったいナビ注: この品目は、小型家電回収ボックスの対象ではありません/
+      )
   })
 
   it("バッテリーは車・バイク用を先に書く", () => {
@@ -133,5 +160,45 @@ describe("一宮市のアダプタ(取得済みの CSV で)", () => {
     const note = find("アイロン台")?.rows[0].note ?? ""
     expect(note.startsWith("※もったいナビ注: 一辺が60cm以上のもの")).toBe(true)
     expect(note).toContain("一辺が６０ｃｍのもの、６ｋｇ以上のものは粗大ごみ")
+  })
+})
+
+describe("applyBoxEnded(2026-12-23 で終わった回収ボックスの案内)", () => {
+  const row = (category_label: string, note: string | null) => ({
+    category_label,
+    note,
+    official_link: null,
+  })
+  const OLD =
+    "構造上電池を取り外すことが困難なものは、可燃ごみと同じ収集日に収集します。小型家電回収ボックスに入れることもできます。"
+  const closed = BOX_CLOSED_ITEMS.map((name_ja) => ({
+    name_ja,
+    rows: [row("不燃ごみ", OLD), row("小型家電", OLD)],
+  }))
+
+  it("古い案内の前に注記を置き、市の注意点は変えない", () => {
+    const [item, adapter] = applyBoxEnded([
+      { name_ja: "イヤホン", rows: [row("不燃ごみ", OLD)] },
+      {
+        name_ja: "ACアダプター",
+        rows: [row("小型家電", "小型家電回収ボックスへ入れてください。")],
+      },
+      ...closed,
+    ])
+    expect(item.rows[0].note).toMatch(/^※もったいナビ注: .*12月23日で終わりました/)
+    expect(item.rows[0].note?.endsWith(`\n${OLD}`)).toBe(true)
+    expect(adapter.rows[0].note).toBe("小型家電回収ボックスへ入れてください。")
+  })
+  it("モバイルバッテリーなどの回収ボックスのカードを除く", () => {
+    for (const item of applyBoxEnded(closed))
+      expect(item.rows.map((r) => r.category_label)).toEqual(["不燃ごみ"])
+  })
+  it("市がデータを直したら止める", () => {
+    expect(() => applyBoxEnded(closed.slice(1))).toThrow(/想定と違います/)
+    expect(() =>
+      applyBoxEnded(
+        closed.map((i) => ({ ...i, rows: [row("不燃ごみ", OLD)] }))
+      )
+    ).toThrow(/想定と違います/)
   })
 })
