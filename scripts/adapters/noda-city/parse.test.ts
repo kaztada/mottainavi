@@ -2,10 +2,10 @@ import { existsSync, readFileSync } from "node:fs"
 import { join } from "node:path"
 import { describe, expect, it } from "vitest"
 import { RAW_CACHE_DIR } from "../../core/own-words"
-import { NODA_LABELS, parseNodaText } from "./parse"
+import { NODA_LABELS, type Rewrite, parseNodaText } from "./parse"
 
-const TEXT_PATH =
-  join(RAW_CACHE_DIR, "noda-city", "R08bunbetsu.text.txt")
+const TEXT_PATH = join(RAW_CACHE_DIR, "noda-city", "R08bunbetsu.text.txt")
+const REWRITES_PATH = join(RAW_CACHE_DIR, "noda-city", "R08bunbetsu.rewrites.json")
 
 describe("parseNodaText(小さな例)", () => {
   it("品名・素材・区分・注意事項の行と、注意事項の続きの行を読む", () => {
@@ -14,12 +14,12 @@ describe("parseNodaText(小さな例)", () => {
       "ごみ分別一覧",
       "【分かりにくい・間違いやすい品目】 ※お問い合わせの多い物を掲載しています。",
       "索引 品名 素材など 分別区分 注意事項",
-      "アイロン 不燃 基準以上は不燃粗大ごみまたは、小型家電持込、宅配回",
-      "収対象です。詳細は24、26頁を参照してください。",
+      "アイロン 不燃 ここは注意事項の一行目で、",
+      "二行目に続きます。",
       "圧力鍋 金属製 資源",
       "あ",
       "アダプター 資源",
-      "資源回収または小型家電持込、宅配回収対象です。",
+      "注意事項だけの行。",
       "ご み 分 別",
       "一 覧",
       "●粗大ごみの素材によって持ち込まれる場所が異なりますので、ご注意ください。",
@@ -30,13 +30,13 @@ describe("parseNodaText(小さな例)", () => {
         name: "アイロン",
         label: "不燃",
         cityNote:
-          "基準以上は不燃粗大ごみまたは、小型家電持込、宅配回収対象です。詳細は24、26頁を参照してください。",
+          "ここは注意事項の一行目で、二行目に続きます。",
       },
       { name: "圧力鍋（金属製）", label: "資源", cityNote: "" },
       {
         name: "アダプター",
         label: "資源",
-        cityNote: "資源回収または小型家電持込、宅配回収対象です。",
+        cityNote: "注意事項だけの行。",
       },
     ])
   })
@@ -44,12 +44,12 @@ describe("parseNodaText(小さな例)", () => {
   it("品名のセルが複数の素材の行にまたがる品目(品名の行が素材の行の間に出る)", () => {
     const text = [
       "=== page 2",
-      "金属製 資源 ２mを超えるものについては、事前に清掃計画課へ連絡してください。",
+      "金属製 資源 注意その一。",
       "園芸用の支柱",
-      "プラスチック製 不燃 基準に関わらず粗大ごみとならない品目です。",
-      "木製 可燃 基準以上は可燃粗大ごみ",
-      "温度計 電子式 不燃 小型家電持込、宅配回収対象です。",
-      "水銀式 有害 詳細は34頁を参照してください。",
+      "プラスチック製 不燃 注意その二。",
+      "木製 可燃 注意その三",
+      "温度計 電子式 不燃 注意その四。",
+      "水銀式 有害 注意その五。",
     ].join("\n")
     expect(parseNodaText(text).map((r) => [r.name, r.label])).toEqual([
       ["園芸用の支柱（金属製）", "資源"],
@@ -65,10 +65,10 @@ describe("parseNodaText(小さな例)", () => {
       "そ 掃除機 不燃",
       "竹刀 可燃 し",
       "ガスコンロ・カセットコンロ・",
-      "ガスストーブ 資源 ホースや乾電池などは外して出してください。",
+      "ガスストーブ 資源 注意その六。",
       "パソコン メーカーによる",
       "自主回収",
-      "「PCリサイクル」マークが付いているものはメーカーが回収します。",
+      "注意その七。",
     ].join("\n")
     expect(parseNodaText(text)).toEqual([
       { name: "掃除機", label: "不燃", cityNote: "" },
@@ -76,13 +76,12 @@ describe("parseNodaText(小さな例)", () => {
       {
         name: "ガスコンロ・カセットコンロ・ガスストーブ",
         label: "資源",
-        cityNote: "ホースや乾電池などは外して出してください。",
+        cityNote: "注意その六。",
       },
       {
         name: "パソコン",
         label: "メーカーによる自主回収",
-        cityNote:
-          "「PCリサイクル」マークが付いているものはメーカーが回収します。",
+        cityNote: "注意その七。",
       },
     ])
   })
@@ -93,7 +92,14 @@ describe("parseNodaText(小さな例)", () => {
       "不燃",
       "蚊取り線香 可燃",
     ].join("\n")
-    expect(parseNodaText(text).map((r) => [r.name, r.label])).toEqual([
+    const rewrites = [
+      {
+        from: ["カップめんの容器 紙製 プラスチック製 可燃", "不燃"],
+        to: ["カップめんの容器 紙製 可燃", "カップめんの容器 プラスチック製 不燃"],
+      },
+    ]
+    expect(() => parseNodaText(text)).toThrow()
+    expect(parseNodaText(text, rewrites).map((r) => [r.name, r.label])).toEqual([
       ["カップめんの容器（紙製）", "可燃"],
       ["カップめんの容器（プラスチック製）", "不燃"],
       ["蚊取り線香", "可燃"],
@@ -103,7 +109,7 @@ describe("parseNodaText(小さな例)", () => {
   it("読めない行は捨てずに例外を投げる", () => {
     // 品名の無い区分だけの行
     expect(() =>
-      parseNodaText("アイロン 不燃\n可燃 基準以上は可燃粗大ごみ")
+      parseNodaText("アイロン 不燃\n可燃 注意")
     ).toThrow(/品名の無い区分の行/)
     // 品名・素材が3つ以上並ぶ行(セルが1行にまとめられて崩れたもの)
     expect(() => parseNodaText("机 木製 金属製 可燃 資源")).toThrow(
@@ -126,11 +132,15 @@ describe("parseNodaText(小さな例)", () => {
   })
 })
 
-describe.skipIf(!existsSync(TEXT_PATH))(
-  "parseNodaText(野田市の PDF のテキスト)",
+const HAS_RAW = existsSync(TEXT_PATH) && existsSync(REWRITES_PATH)
+describe.skipIf(!HAS_RAW)(
+  "parseNodaText(野田市の PDF のテキスト。原本のキャッシュがあるときだけ)",
   () => {
-    const rows = existsSync(TEXT_PATH)
-      ? parseNodaText(readFileSync(TEXT_PATH, "utf8"))
+    const rows = HAS_RAW
+      ? parseNodaText(
+          readFileSync(TEXT_PATH, "utf8").replace(/^=== pages \d+\n/, ""),
+          JSON.parse(readFileSync(REWRITES_PATH, "utf8")) as Rewrite[]
+        )
       : []
     const byName = new Map(rows.map((r) => [r.name, r]))
     const get = (name: string) => {

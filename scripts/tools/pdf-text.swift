@@ -3,6 +3,8 @@
 //   swiftc -module-cache-path "$TMPDIR/swift-mc" scripts/tools/pdf-text.swift -o "$TMPDIR/pdf-text"
 //   "$TMPDIR/pdf-text" <text|lines> 入力.pdf > 出力.txt
 //
+// - 先頭に "=== pages <ページ数>" の行(読む側で、ページが欠けていないかを確かめる)
+// - 文字の無いページ・読めないページがあれば、途中で止める(終了コード 1)。表の一部が欠けたまま品目にしないため
 // - text:  ページごとに "=== page N" の行と、PDFKit のページの文字列(page.string)
 // - lines: ページごとに "=== page N" の行と、PDFKit の行(selectionsByLine)ごとに
 //          "上端<TAB>左端<TAB>幅<TAB>高さ<TAB>文字列"(単位はポイント。上端はページの上からの距離)
@@ -19,16 +21,25 @@ else {
   FileHandle.standardError.write("使い方: pdf-text <text|lines> 入力.pdf\n".data(using: .utf8)!)
   exit(2)
 }
+func fail(_ msg: String) -> Never {
+  FileHandle.standardError.write((msg + "\n").data(using: .utf8)!)
+  exit(1)
+}
+print("=== pages \(doc.pageCount)")
 for i in 0..<doc.pageCount {
-  guard let page = doc.page(at: i) else { continue }
+  guard let page = doc.page(at: i) else { fail("\(i + 1)ページ目が読めません") }
   print("=== page \(i + 1)")
   if args[1] == "text" {
-    print(page.string ?? "")
+    let s = page.string ?? ""
+    if s.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty { fail("\(i + 1)ページ目に文字がありません") }
+    print(s)
     continue
   }
   let box = page.bounds(for: .mediaBox)
-  guard let sel = page.selection(for: box) else { continue }
-  for line in sel.selectionsByLine() {
+  guard let sel = page.selection(for: box) else { fail("\(i + 1)ページ目の文字を選べません") }
+  let lines = sel.selectionsByLine()
+  if lines.isEmpty { fail("\(i + 1)ページ目に文字がありません") }
+  for line in lines {
     let r = line.bounds(for: page)
     let s = (line.string ?? "")
       .replacingOccurrences(of: "\n", with: " ")

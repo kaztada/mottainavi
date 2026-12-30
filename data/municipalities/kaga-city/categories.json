@@ -7,6 +7,6 @@
   { "id": "shigen", "kind": "recyclable", "name_ja": "資源ごみ(缶・びん・ペットボトル・紙パック)", "name_en": "Cans, Bottles, PET Bottles and Paper Cartons" },
   { "id": "yugai", "kind": "hazardous", "name_ja": "有害ごみ", "name_en": "Hazardous Waste (Batteries, Spray Cans, Fluorescent Lamps)" },
   { "id": "umetate", "kind": "other", "name_ja": "埋立ごみ", "name_en": "Landfill Waste" },
-  { "id": "sodai", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大ごみ(持ち込み)", "name_en": "Bulky Waste (Self-delivery)" },
+  { "id": "sodai", "kind": "not-collected", "accepts_large_items": true, "name_ja": "粗大ごみ(持ち込み)", "name_en": "Bulky Waste (Self-delivery)" },
   { "id": "fuka", "kind": "not-collected", "name_ja": "市で処理できないもの", "name_en": "Items the City Cannot Process" }
 ]

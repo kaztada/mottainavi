@@ -1,4 +1,4 @@
-import { pdfRowsFetchSource } from "../../core/pdf-rows"
+import { PDF_MANUAL_UPDATE, pdfRowsFetchSource } from "../../core/pdf-rows"
 import {
   type StandardCsvAdapter,
   type StandardCsvConfig,
@@ -19,7 +19,6 @@ import { parseHiraoText } from "./parse"
  * 充電式電池(収集・搬入不可、販売店の回収ボックスへ)の別名にする(aliases.json)。
  */
 const TOWN = "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/"
-const PDF_URL = "https://www.town.hirao.lg.jp/material/files/group/40/gomibunnrui.pdf"
 const DASHIKATA = TOWN + "seikatsu/teiki_shushu/dasikata/"
 const SODAI = DASHIKATA + "sodaigomi.html"
 const KADEN = "https://www.town.hirao.lg.jp/kurashi/gomi_kankyo/gomi/1679.html"
@@ -32,7 +31,7 @@ export const hiraoTownConfig: StandardCsvConfig = {
   watch: { kind: "page-link", pageUrl: TOWN + "seikatsu/teiki_shushu/2891.html", linkText: /品目別分類表/ },
   encoding: "utf-8",
   headerPrefix: "",
-  expectedMinItems: 680,
+  expectedMinItems: 705,
   labelToId: {
     燃えるごみ: "moeru",
     ガレキ類: "gareki",
@@ -63,7 +62,7 @@ export const hiraoTownConfig: StandardCsvConfig = {
     pc: PC,
     fuka: FUKA,
   },
-  notCollectedIds: ["kaden", "pc", "fuka"], // 可燃性粗大ごみ(持ち込み)は bulky のまま。収集しないことは区分の説明の先頭に書いた
+  notCollectedIds: ["sodai-kanen", "kaden", "pc", "fuka"],
   // 町の「ごみの出し方」ほかのページ(2024-03〜2025-04)の事実を、自分の言葉で書いた
   categoryNotes: {
     moeru: "緑色の指定袋に入れて、ごみステーションへ(ふつう週2回)。袋に入らない大きさなら可燃性粗大ごみです。",
@@ -76,12 +75,12 @@ export const hiraoTownConfig: StandardCsvConfig = {
     koshi: "種類ごとにひもで十字にしばって出します(ふつう月1回。ガムテープでまとめたものは収集されません)。雨の日は出しません。",
     furugi: "洗ったものを、ひもでしばって出します(ふつう月1回)。雨の日は出しません。",
     "sodai-kanen":
-      "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+      "周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
     "sodai-funen":
       "熊南総合事務組合 資源活用センター(平生町曽根、0820-57-0530。火曜日と第2日曜日の午前)に持ち込めます(家庭のごみは無料。田布施町・平生町の住民に限ります)。自分で運べないときは、町の環境政策室(0820-56-7126)で収集券を買って、玄関先に出す方法もあります(有料)。",
     kaden: "家電リサイクル法の対象で、ごみステーションにもセンターにも出せません。買い替える店か買った店に引き取りを頼むか、郵便局でリサイクル券を買って指定引取場所へ運びます(許可業者に頼むこともできます)。",
     pc: "ごみステーションには出せません。宅配便の回収(リネットジャパン)、町の環境政策室の窓口(平日、データを消して回収依頼書を添える)、メーカーの回収のどれかで。",
-    fuka: "町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
+    fuka: "町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
   },
 }
 
@@ -99,10 +98,10 @@ const base = createStandardCsvAdapter(hiraoTownConfig)
 
 export const hiraoTownAdapter: StandardCsvAdapter = {
   ...base,
+  manualUpdateReason: PDF_MANUAL_UPDATE,
   fetchSource: pdfRowsFetchSource({
     slug: "hirao-town",
     lgCode: "353442",
-    pdfUrl: PDF_URL,
     pdfFile: "gomibunnrui.pdf",
     mode: "lines",
     parse: parseHiraoText,

@@ -14,6 +14,11 @@ const HEADER = ["全国地方公共団体コード", "ID", "品目", "分別区�
  * データは令和5年3月現在のため。知らせる文は index.ts の itemNotes に書く
  */
 export const LABEL_FIX: Record<string, string> = { "ガスボンべ（家庭用カセット式）": "有害ごみ" }
+/** 摘要が市の現在の案内と食い違う品目(2026-12-30 確認)。古い出し方を、現在の指示と並べて出さないために外す */
+export const NOTE_FIX: Record<string, string> = {
+  // 「家電製品用の小さいものは「もえないごみ」」は古い。今は有害ごみ(index.ts の itemNotes で知らせる)
+  バッテリー: "販売店に相談",
+}
 
 const quote = (s: string) => `"${s.replace(/"/g, '""')}"`
 
@@ -28,7 +33,7 @@ export function toStandardCsv(text: string): string {
     const name = (r[5] ?? "").trim()
     const label = LABEL_FIX[name] ?? (r[7] ?? "").trim()
     if (!name || !label) throw new Error(`加賀市CSVの${i + 2}行目の名称か区分が空です: ${JSON.stringify(r)}`)
-    out.push([r[0] ?? "", r[1] ?? "", name, label, (r[8] ?? "").trim()].map(quote).join(","))
+    out.push([r[0] ?? "", r[1] ?? "", name, label, NOTE_FIX[name] ?? (r[8] ?? "").trim()].map(quote).join(","))
   })
   return out.join("\n") + "\n"
 }

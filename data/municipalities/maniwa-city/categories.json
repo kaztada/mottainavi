@@ -11,7 +11,7 @@
   { "id": "garasu", "kind": "non-burnable", "name_ja": "ガラス・陶磁器類", "name_en": "Glass and Ceramics" },
   { "id": "keikou", "kind": "hazardous", "name_ja": "蛍光管類", "name_en": "Fluorescent Tubes and Mercury Thermometers" },
   { "id": "kinzoku", "kind": "non-burnable", "name_ja": "金属類(小)", "name_en": "Small Metal Items" },
-  { "id": "sodai", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大ごみ類", "name_en": "Bulky Waste" },
+  { "id": "sodai", "kind": "non-burnable", "accepts_large_items": true, "name_ja": "粗大ごみ類", "name_en": "Bulky Waste" },
   { "id": "haishoku", "kind": "recyclable", "name_ja": "使用済み食用油", "name_en": "Used Cooking Oil" },
   { "id": "mochikomi", "kind": "not-collected", "name_ja": "持ち込みごみ", "name_en": "Self-delivery Waste" },
   { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル法対象(収集できません)", "name_en": "Home Appliances under the Recycling Law" },

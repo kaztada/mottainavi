@@ -29,7 +29,7 @@ describe("parseNishioText(小さな例)", () => {
       "粗大",
       "特定家電",
       "出し方・ワンポイント",
-      "指定袋に入るものは 「プラスチック資源」",
+      "注意の文その一",
     ].join("\n")
     expect(parseNishioText(text)).toEqual([
       {
@@ -62,7 +62,7 @@ describe("parseNishioText(小さな例)", () => {
       "分別したけど",
       "燃やすしかないごみ",
       "出し方・ワンポイント",
-      "刃は紙などに包む",
+      "注意の文その二",
     ].join("\n")
     expect(parseNishioText(text).map((r) => [r.name, r.label])).toEqual([
       ["アイスピック", "燃えないごみ「その他不燃ごみ」"],
@@ -134,7 +134,7 @@ describe.skipIf(!existsSync(TEXT_PATH))(
   "parseNishioText(令和8年4月作成版のテキスト)",
   () => {
     const rows = existsSync(TEXT_PATH)
-      ? parseNishioText(readFileSync(TEXT_PATH, "utf8"))
+      ? parseNishioText(readFileSync(TEXT_PATH, "utf8").replace(/^=== pages \d+\n/, ""))
       : []
     const byName = new Map(rows.map((r) => [r.name, r]))
     const labelOf = (name: string) => {

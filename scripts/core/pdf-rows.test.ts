@@ -1,7 +1,7 @@
 import { join } from "node:path"
 import { describe, expect, it } from "vitest"
 import { RAW_CACHE_DIR, toRowsCsv } from "./own-words"
-import { pdfExtractCommand, pdfTextPath } from "./pdf-rows"
+import { checkAllPages, pdfExtractCommand, pdfTextPath } from "./pdf-rows"
 
 describe("pdfTextPath・pdfExtractCommand(PDF から取り出したテキストの置き場所と、取り出しの案内)", () => {
   it("共通の取り出しは、PDF の名前に .<mode>.txt を付けた場所", () => {
@@ -22,5 +22,17 @@ describe("toRowsCsv(行を国の標準形式の CSV にする)", () => {
   it("注意点は note で決め、カンマや引用符はくくる", () => {
     const csv = toRowsCsv("123456", [{ name: "a,b", label: "可燃", cityNote: "市の文" }], (r) => `自分の"文"(${r.label})`)
     expect(csv).toBe('"全国地方公共団体コード","ID","品目","分別区分","注意点"\n"123456","","a,b","可燃","自分の""文""(可燃)"\n')
+  })
+})
+
+describe("checkAllPages(ページの欠けを止める)", () => {
+  it("1〜N ページがそろっていれば通す", () => {
+    expect(() => checkAllPages("x", "=== pages 2\n=== page 1\na\n=== page 2\nb\n")).not.toThrow()
+  })
+  it("欠けていれば止める", () => {
+    expect(() => checkAllPages("x", "=== pages 3\n=== page 1\na\n=== page 3\nb\n")).toThrow(/欠けて/)
+  })
+  it("ページ数の行が無ければ止める", () => {
+    expect(() => checkAllPages("x", "=== page 1\na\n")).toThrow(/pages N/)
   })
 })

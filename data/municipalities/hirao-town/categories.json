@@ -7,7 +7,7 @@
   { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
   { "id": "koshi", "kind": "paper", "name_ja": "古紙", "name_en": "Used Paper" },
   { "id": "furugi", "kind": "paper", "name_ja": "古着", "name_en": "Used Clothes" },
-  { "id": "sodai-kanen", "kind": "bulky", "accepts_large_items": true, "name_ja": "可燃性粗大ごみ(持ち込み)", "name_en": "Burnable Bulky Waste (Self-delivery)" },
+  { "id": "sodai-kanen", "kind": "not-collected", "accepts_large_items": true, "name_ja": "可燃性粗大ごみ(持ち込み)", "name_en": "Burnable Bulky Waste (Self-delivery)" },
   { "id": "sodai-funen", "kind": "bulky", "accepts_large_items": true, "name_ja": "不燃性粗大ごみ", "name_en": "Non-burnable Bulky Waste" },
   { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル", "name_en": "Home Appliances under the Recycling Law" },
   { "id": "pc", "kind": "not-collected", "name_ja": "パソコンリサイクル", "name_en": "PC Recycling" },

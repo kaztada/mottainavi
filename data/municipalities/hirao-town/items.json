@@ -1,6 +1,6 @@
 {
   "municipality_id": "hirao-town",
-  "generated_at": "2026-12-30T07:42:17.476Z",
+  "generated_at": "2026-12-30T08:41:22.063Z",
   "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/353442_garbage_separation",
   "item_count": 714,
   "items": [
@@ -511,7 +511,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -745,7 +745,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\nかかりつけ医に相談または販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\nかかりつけ医に相談または販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -955,7 +955,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -1290,7 +1290,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -2116,7 +2116,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -3193,7 +3193,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n鏡部分はガレキ類または不燃性粗大ごみ",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n鏡部分はガレキ類または不燃性粗大ごみ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -3210,7 +3210,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -3261,7 +3261,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -3606,7 +3606,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -3930,7 +3930,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -4236,7 +4236,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n金属部分は取り外して金属へ",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n金属部分は取り外して金属へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -4392,7 +4392,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -4764,7 +4764,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "clothing",
+      "reuse_category": null,
       "name_en": "Underwear"
     },
     {
@@ -4849,7 +4849,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -4951,7 +4951,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -4982,13 +4982,17 @@
       "name_kana": "じゅうでんしきでんち",
       "name_romaji": "juudenshikidenchi",
       "aliases": [
+        "充電池",
+        "充電電池",
+        "二次電池",
+        "rechargeable battery",
         "モバイルバッテリー",
         "リチウムイオン電池"
       ],
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -5056,7 +5060,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -5463,7 +5467,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n金属製の伸縮する取っ手がついているものは金属ごみ",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n金属製の伸縮する取っ手がついているものは金属ごみ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -5706,7 +5710,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -5984,7 +5988,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -6142,7 +6146,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -6547,7 +6551,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n田布施町・平生町の環境担当課にお問い合わせください",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n田布施町・平生町の環境担当課にお問い合わせください",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -6581,7 +6585,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -6632,7 +6636,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -6717,7 +6721,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -6844,7 +6848,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -6968,7 +6972,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\nかかりつけ医に相談または専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\nかかりつけ医に相談または専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -7108,7 +7112,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -7125,7 +7129,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -7345,7 +7349,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -7525,7 +7529,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\nガラス部分は取り外してガレキ類へ",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\nガラス部分は取り外してガレキ類へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -7901,7 +7905,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -7952,7 +7956,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -8356,7 +8360,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -8424,7 +8428,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n鏡部分はガレキ類または不燃性粗大ごみ",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\n鏡部分はガレキ類または不燃性粗大ごみ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -8441,7 +8445,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -8872,7 +8876,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -8889,7 +8893,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -8906,7 +8910,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -8923,7 +8927,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -9085,7 +9089,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -9102,7 +9106,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -9194,7 +9198,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -9438,7 +9442,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -9765,7 +9769,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -10160,7 +10164,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -10438,7 +10442,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\nスプリングが入っているマットは不燃性粗大ごみ（熊南）",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\nスプリングが入っているマットは不燃性粗大ごみ（熊南）",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -10668,7 +10672,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -10960,7 +10964,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -11079,7 +11083,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -11839,7 +11843,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\nガラスや鏡部分は取り外してガレキ類または不燃性粗大ごみ",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。\nガラスや鏡部分は取り外してガレキ類または不燃性粗大ごみ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -11907,7 +11911,7 @@
       "dispositions": [
         {
           "category_id": "sodai-kanen",
-          "note_ja": "町では収集しません。周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
+          "note_ja": "町では収集しません。\n周東環境衛生組合清掃センター(柳井市、0820-22-2270)に自分で持ち込むか(有料)、許可業者に頼みます。",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/dasikata/sodaigomi.html"
         }
       ],
@@ -11992,7 +11996,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n販売店か専門の処理業者へ",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],
@@ -12301,7 +12305,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "町では収集しません。\n町では収集も受け入れもしません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
+          "note_ja": "町では収集しません。\n町の施設でも受け入れません。販売店や専門の業者に相談します(充電式電池・ボタン電池は電器店などの回収ボックスへ)。\n家電量販店などに設置されている回収ボックスを利用してください",
           "official_link": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/2862.html"
         }
       ],

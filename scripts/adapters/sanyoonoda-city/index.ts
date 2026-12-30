@@ -17,7 +17,7 @@ import { NOT_COLLECTED, parseSanyoonodaHtml } from "./parse"
  *
  * 鮮度の確認(2026-12-30): 市の「家庭ごみの出し方」(2026-10-01 更新)・スプレー缶(2023-09)・大型ごみ(2024-04)・
  * 家電(2026-06)のページと照合。食い違いは電池だけで、注意文言で知らせる:
- * - モバイルバッテリー: 早見表は「電池回収ボックス」、市のページは「充電式電池等回収ボックス」→ 市のページに合わせる(LABEL_FIX)
+ * - モバイルバッテリー・小型家電用バッテリー: 早見表は「電池回収ボックス」、市のページは「充電式電池等回収ボックス」→ 市のページに合わせる(LABEL_FIX)
  * - 乾電池・充電式電池: 早見表は回収ボックスだけだが、市のページでは燃やせないごみとしてステーションにも出せる → 区分の説明に書く
  */
 const CITY = "https://www.city.sanyo-onoda.lg.jp/"
@@ -28,15 +28,19 @@ const KADEN = CITY + "soshiki/14/kaden1.html"
 const MOCHIKOMI = CITY + "soshiki/14/mochikomigomi1.html"
 
 /** 早見表の区分が、市の「家庭ごみの出し方」のページと食い違う品目(2026-12-30 確認) */
-const LABEL_FIX: Record<string, string> = { モバイルバッテリー: "充電式電池回収ボックス" }
+const LABEL_FIX: Record<string, string> = {
+  モバイルバッテリー: "充電式電池回収ボックス",
+  "バッテリー（小型家電用）（電動自転車用）": "充電式電池回収ボックス",
+}
 
 export const sanyoonodaCityConfig: StandardCsvConfig = {
   slug: "sanyoonoda-city",
   name: "山陽小野田市",
-  watch: { kind: "page-link", pageUrl: DASHIKATA, linkText: /50音順/ },
+  // 早見表の HTML のページにある PDF のリンク(更新で添付の番号が変わる)で更新を知る
+  watch: { kind: "page-link", pageUrl: TABLE_URL, linkText: /50音順 ごみ分別早見表 \[PDF/ },
   encoding: "utf-8",
   headerPrefix: "",
-  expectedMinItems: 600,
+  expectedMinItems: 615,
   labelToId: {
     燃やせるごみ: "moyaseru",
     燃やせないごみ: "moyasenai",
@@ -95,13 +99,13 @@ export const sanyoonodaCityConfig: StandardCsvConfig = {
     kaden: "家電リサイクル法の対象で、市は収集も受け入れもしません。販売店に引き取りを頼むか、郵便局でリサイクル券を買って指定引取場所へ運びます(市の案内にある協力店・許可業者に頼むこともできます)。",
     pc: "ごみステーションには出せません。メーカーの回収(PCリサイクルマークがあれば無料)、小型家電回収ボックス(投入口に入る大きさ)、環境衛生センターへの持ち込みのどれかで。個人情報は必ず消します。",
     mochikomi: "ごみステーションには出せません。環境衛生センターへ持ち込みます(平日9時〜12時・13時〜16時、第3日曜日9時〜11時30分)。",
-    fuka: "市では収集しません。販売店や専門の業者に相談します。",
+    fuka: "販売店や専門の業者に相談します。",
   },
   itemNotes: {
     モバイルバッテリー:
       "※もったいナビ注: 市の早見表では「電池回収ボックス」ですが、市の「家庭ごみの出し方」(2026年10月更新)に合わせて充電式電池等回収ボックスにしています。",
     "バッテリー（小型家電用）（電動自転車用）":
-      "※もったいナビ注: 電動自転車のバッテリーは市では収集しません(販売店に相談します)。回収ボックスに入れられるのはモバイルバッテリーです。",
+      "※もったいナビ注: 市の早見表では「電池回収ボックス」ですが、市の「家庭ごみの出し方」(2026年10月更新)に合わせて、小型家電の充電式バッテリーは充電式電池等回収ボックスにしています。電動自転車のバッテリーは回収ボックスに入らないので、買った店やメーカーの回収に相談します。",
   },
 }
 
@@ -109,12 +113,19 @@ const base = createStandardCsvAdapter(sanyoonodaCityConfig)
 
 export const sanyoonodaCityAdapter: StandardCsvAdapter = {
   ...base,
+  manualUpdateReason:
+    "早見表の HTML(gomibunbetu.html)を読み直し、PDF の早見表と食い違いがないか、市の「家庭ごみの出し方」と電池の区分が合っているかを確かめてください",
   fetchSource: rowsFetchSource({
     slug: "sanyoonoda-city",
     lgCode: "352161",
     async loadRows({ refresh, rawDir }) {
       const { html } = await fetchWithCache(TABLE_URL, join(rawDir, "gomibunbetu.html"), refresh)
-      return parseSanyoonodaHtml(html).map((r) => (r.name in LABEL_FIX ? { ...r, label: LABEL_FIX[r.name] } : r))
+      return parseSanyoonodaHtml(html).map((r) => {
+        if (!(r.name in LABEL_FIX)) return r
+        // 「モバイルバッテリーのみ」は電池回収ボックスについての文なので、区分を直した品目では外す(注意は itemNotes で書く)
+        const cityNote = r.name === "モバイルバッテリー" ? r.cityNote : r.cityNote.replace(/^モバイルバッテリーのみ。/, "")
+        return { ...r, label: LABEL_FIX[r.name], cityNote }
+      })
     },
     // CC BY。市の注意事項をそのまま使う(収集しない品目の「市では収集不可」は区分の文と重なるので除く)
     note: (r) => (r.label === NOT_COLLECTED ? r.cityNote.replace(/^市では収集不可\s*/, "") : r.cityNote),

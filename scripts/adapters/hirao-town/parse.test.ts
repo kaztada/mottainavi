@@ -118,7 +118,7 @@ describe("joinNoteLines", () => {
 
 describe.skipIf(!existsSync(LINES_PATH))("平生町 品目別分類表(実ファイル)", () => {
   const rows = existsSync(LINES_PATH)
-    ? parseHiraoText(readFileSync(LINES_PATH, "utf8"))
+    ? parseHiraoText(readFileSync(LINES_PATH, "utf8").replace(/^=== pages \d+\n/, ""))
     : []
   const byName = new Map(rows.map((r) => [r.name, r]))
   const labelOf = (name: string) => byName.get(name)?.label

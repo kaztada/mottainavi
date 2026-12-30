@@ -1,5 +1,6 @@
 import { fetchBinaryWithCache } from "../../core/fetch-cache"
 import { rowsFetchSource } from "../../core/own-words"
+import { readSource } from "../../core/source"
 import { join } from "node:path"
 import {
   type StandardCsvAdapter,
@@ -20,10 +21,9 @@ import { parseManiwaXlsx } from "./parse"
  * データにモバイルバッテリーの行は無い。充電式電池(市では取り扱わない・販売店へ)の別名にする(aliases.json)。
  */
 const CITY = "https://www.city.maniwa.lg.jp/"
-const XLSX_URL = CITY + "uploaded/attachment/40546.xlsx"
 const BUNBETSU = CITY + "soshiki/171/98300.html" // 令和8年度のごみ収集日程及び家庭ごみ分別表
 const RECHARGEABLE_NOTE =
-  "※もったいナビ注: 充電式電池・モバイルバッテリーは、家電量販店などの回収ボックス(リサイクル協力店)に持っていけます。発火のおそれがあるので、ほかのごみには混ぜません。"
+  "※もったいナビ注: ごみの収集には出せませんが、家電量販店などの回収ボックス(リサイクル協力店)に持っていけます。クリーンセンターや中継施設に直接持ち込むこともでき、こわれていて協力店に断られたものも、そこで受け付けます(市の「令和8年度のごみ収集日程及び家庭ごみ分別表」のページ)。発火のおそれがあるので、ほかのごみには混ぜません。"
 
 export const maniwaCityConfig: StandardCsvConfig = {
   slug: "maniwa-city",
@@ -95,9 +95,9 @@ export const maniwaCityConfig: StandardCsvConfig = {
     sodai: "袋に入らないもの(大人の自転車・ねこ車くらいの大きさ、10キロまで)は、粗大用の札を貼って出します。",
     haishoku: "揚げかすをこして、ペットボトルなどの容器に入れ、ふたを固く閉めて出します。",
     mochikomi:
-      "市では収集しません。クリーンセンターまにわ(0867-42-7453)などの施設に自分で持ち込みます(月〜金曜日と毎月第1・第3日曜日、9時〜12時・13時〜16時30分)。",
+      "クリーンセンターまにわ(0867-42-7453)などの施設に自分で持ち込みます(月〜金曜日と毎月第1・第3日曜日、9時〜12時・13時〜16時30分)。",
     kaden: "家電リサイクル法の対象です。家電販売店に引き取ってもらうか、郵便局でリサイクル券を買ってクリーンセンターに持ち込みます(運搬費がかかります)。",
-    fuka: "市では処理できません。まずは販売店や取扱店に相談します。",
+    fuka: "まずは販売店や取扱店に相談します。",
     iryo: "かかりつけの医療機関に相談します。",
   },
   itemNotes: {
@@ -113,7 +113,7 @@ export const maniwaCityAdapter: StandardCsvAdapter = {
     slug: "maniwa-city",
     lgCode: "332143",
     async loadRows({ refresh, rawDir }) {
-      const { data } = await fetchBinaryWithCache(XLSX_URL, join(rawDir, "gomi-bunbetsu.xlsx"), refresh)
+      const { data } = await fetchBinaryWithCache(readSource("maniwa-city").file_url, join(rawDir, "gomi-bunbetsu.xlsx"), refresh)
       return parseManiwaXlsx(data)
     },
     // CC BY。市の出し方のワンポイントをそのまま使う

@@ -1,6 +1,6 @@
 {
   "municipality_id": "sanyoonoda-city",
-  "generated_at": "2026-12-30T07:41:09.300Z",
+  "generated_at": "2026-12-30T08:41:21.864Z",
   "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/352161_howtotrush",
   "item_count": 626,
   "items": [
@@ -737,7 +737,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -952,7 +952,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -1142,7 +1142,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -1596,7 +1596,10 @@
       "name_ja": "カセット式ガスボンベ",
       "name_kana": "かせっとしきがすぼんべ",
       "name_romaji": "kasettoshikigasubonbe",
-      "aliases": [],
+      "aliases": [
+        "カセットボンベ",
+        "ガスボンベ"
+      ],
       "dispositions": [
         {
           "category_id": "kan",
@@ -1911,7 +1914,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -2772,7 +2775,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -2989,7 +2992,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -3142,7 +3145,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -3654,7 +3657,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -3928,7 +3931,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -4144,7 +4147,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -4331,7 +4334,8 @@
         "充電池",
         "充電電池",
         "二次電池",
-        "rechargeable battery"
+        "rechargeable battery",
+        "リチウムイオン電池"
       ],
       "dispositions": [
         {
@@ -4387,7 +4391,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -4774,7 +4778,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -5300,7 +5304,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -5356,7 +5360,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -5642,7 +5646,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -5750,7 +5754,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -5997,7 +6001,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -6126,7 +6130,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -6653,7 +6657,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7061,7 +7065,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7236,7 +7240,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7307,7 +7311,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7532,7 +7536,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7549,7 +7553,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\nアスベストを含む可能性があるため、材質不明やスレートは市では収集不可。 販売店・専門業者へご相談を。 塩ビ製の場合は、50cm以内に切って指定袋で燃やせるごみ",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\nアスベストを含む可能性があるため、材質不明やスレートは市では収集不可。 販売店・専門業者へご相談を。 塩ビ製の場合は、50cm以内に切って指定袋で燃やせるごみ",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7807,7 +7811,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7824,7 +7828,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -7930,7 +7934,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -8197,7 +8201,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -8213,8 +8217,8 @@
       "aliases": [],
       "dispositions": [
         {
-          "category_id": "denchi",
-          "note_ja": "※もったいナビ注: 電動自転車のバッテリーは市では収集しません(販売店に相談します)。回収ボックスに入れられるのはモバイルバッテリーです。\n小型家電回収ボックスと同じ場所の「電池類回収ボックス」(乾電池・ボタン電池・コイン電池・電子たばこ)へ。乾電池などは、燃やせないごみとしてステーションにも出せます(市の「家庭ごみの出し方」)。\nモバイルバッテリーのみ。破損や膨張している物は、環境衛生センターへ直接持ち込んでください。",
+          "category_id": "juden",
+          "note_ja": "※もったいナビ注: 市の早見表では「電池回収ボックス」ですが、市の「家庭ごみの出し方」(2026年10月更新)に合わせて、小型家電の充電式バッテリーは充電式電池等回収ボックスにしています。電動自転車のバッテリーは回収ボックスに入らないので、買った店やメーカーの回収に相談します。\n小型家電回収ボックスと同じ場所の「充電式電池等回収ボックス」(リチウムイオン電池・ニカド電池・ニッケル水素電池・モバイルバッテリー)へ。燃やせないごみとしてステーションにも出せます。こわれたり膨らんだりしたモバイルバッテリーは発火のおそれがあるので、環境衛生センターへ直接持ち込みます。\n破損や膨張している物は、環境衛生センターへ直接持ち込んでください。",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -8231,7 +8235,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -8507,7 +8511,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -8524,7 +8528,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -8748,7 +8752,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n基本的にごみではない。未使用であれば販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n基本的にごみではない。未使用であれば販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -8935,7 +8939,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -9602,7 +9606,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\nタイヤは市では収集不可",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\nタイヤは市では収集不可",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -10380,7 +10384,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を 解体したものは、環境衛生センターへ直接持ち込み可",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を 解体したものは、環境衛生センターへ直接持ち込み可",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],
@@ -10574,7 +10578,7 @@
       "dispositions": [
         {
           "category_id": "fuka",
-          "note_ja": "市では収集しません。\n市では収集しません。販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
+          "note_ja": "市では収集しません。\n販売店や専門の業者に相談します。\n販売店・専門業者へご相談を",
           "official_link": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
         }
       ],

@@ -2,7 +2,7 @@
   { "id": "moeru", "kind": "burnable", "name_ja": "燃えるごみ", "name_en": "Burnable Waste" },
   { "id": "moenai", "kind": "non-burnable", "name_ja": "燃えないごみ", "name_en": "Non-burnable Waste" },
   { "id": "denchi", "kind": "hazardous", "name_ja": "電池類", "name_en": "Batteries" },
-  { "id": "sodai", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
+  { "id": "sodai", "kind": "non-burnable", "accepts_large_items": true, "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
   { "id": "shigen", "kind": "recyclable", "name_ja": "資源ごみ(ビン・缶・ペットボトル)", "name_en": "Bottles, Cans and PET Bottles" },
   { "id": "pla", "kind": "plastic", "name_ja": "プラスチック製容器包装類", "name_en": "Plastic Containers and Packaging" },
   { "id": "kami", "kind": "paper", "name_ja": "紙製容器包装類", "name_en": "Paper Containers and Packaging" },

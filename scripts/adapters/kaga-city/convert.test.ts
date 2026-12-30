@@ -20,3 +20,10 @@ describe("加賀市の CSV を国の標準形式にする", () => {
     expect(() => toStandardCsv("a,b,c\n1,2,3\n")).toThrow(/見出し/)
   })
 })
+
+describe("加賀市の古い摘要", () => {
+  it("バッテリーの「小さいものはもえないごみ」は外す", () => {
+    const rows = parseCsv(toStandardCsv(`${head}\n172065,3,石川県,加賀市,は,バッテリー,バッテリー,市で処理できないもの,販売店に相談家電製品用の小さいものは「もえないごみ」\n`))
+    expect(rows[1][4]).toBe("販売店に相談")
+  })
+})
