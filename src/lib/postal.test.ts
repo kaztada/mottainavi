@@ -75,6 +75,7 @@ describe("isPostalShard", () => {
     [{ m: [["osaka-city"]], z: {} }, false],
     [{ m, z: { "0001": [1] } }, false],
     [{ m, z: { "0001": [] } }, false],
+    [{ m, z: { "1": [0] } }, false],
   ])("%j → %s", (data, ok) => {
     expect(isPostalShard(data)).toBe(ok)
   })

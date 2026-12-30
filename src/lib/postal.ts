@@ -60,8 +60,9 @@ export function isPostalShard(data: unknown): data is PostalShard {
         e.slice(0, 4).every((v) => typeof v === "string" && v !== "") &&
         (e[4] === 0 || e[4] === 1)
     ) &&
-    Object.values(z).every(
-      (list) =>
+    Object.entries(z).every(
+      ([suffix, list]) =>
+        /^\d{4}$/.test(suffix) &&
         Array.isArray(list) &&
         list.length > 0 &&
         list.every((i) => Number.isInteger(i) && i >= 0 && i < m.length)
