@@ -115,6 +115,25 @@ describe("一宮市のアダプタ(取得済みの CSV で)", () => {
     ])
   })
 
+  it("回収ボックスの古い案内が残るカードは、すべて注記で始まる", () => {
+    const old = items.flatMap((item) =>
+      item.rows
+        .filter((r) => /外すことが困難|外せないものは/.test(r.note ?? ""))
+        .filter((r) => /回収ボックスに?へ?入れ|は小型家電/.test(r.note ?? ""))
+        .map((r) => [item.name_ja, r.note ?? ""] as const)
+    )
+    expect(old.length).toBeGreaterThan(60)
+    expect(
+      old
+        .filter(([, n]) => !/^※もったいナビ注: .*12月23日で終わりました/.test(n))
+        .map(([name]) => name)
+    ).toEqual([])
+    for (const name of BOX_CLOSED_ITEMS)
+      expect(find(name)?.rows[0].note).toMatch(
+        /^※もったいナビ注: この品目は、小型家電回収ボックスの対象ではありません/
+      )
+  })
+
   it("バッテリーは車・バイク用を先に書く", () => {
     const note = find("バッテリー")?.rows[0].note ?? ""
     expect(
