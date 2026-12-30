@@ -239,6 +239,44 @@ describe("parseStandardCsv", () => {
       ["粗大ごみ", "長いもの"],
     ])
   })
+  it("区分の説明が付いていても、同じ区分の注意点なしの行は別のカードにしない", () => {
+    const text =
+      header(base.headerPrefix) +
+      "472115,172,キックボード,不燃ごみ,袋に入らない場合は粗大ごみ,,,,\n" +
+      "472115,189,キックボード,不燃ごみ,,,,,\n" +
+      "472115,190,かさ,不燃ごみ,短いもの,,,,\n" +
+      "472115,191,かさ,不燃ごみ,長いもの,,,,\n" +
+      "472115,192,時計,不燃ごみ,電池を外す,,,,\n" +
+      '472115,193,時計,不燃ごみ,"電池を外す\n金属製に限る",,,,\n'
+    const items = parseStandardCsv(
+      { ...base, categoryNotes: { funen: "指定袋に入れて出します。" } },
+      text
+    )
+    expect(items[0].rows.map((r) => r.note)).toEqual([
+      "指定袋に入れて出します。\n袋に入らない場合は粗大ごみ",
+    ])
+    // 注意点が違う行は、どちらも残す
+    expect(items[1].rows.map((r) => r.note)).toEqual([
+      "指定袋に入れて出します。\n短いもの",
+      "指定袋に入れて出します。\n長いもの",
+    ])
+    // 片方の注意点がもう一方に含まれていても、市の注意点なので消さない
+    expect(items[2].rows).toHaveLength(2)
+  })
+  it("区分名と違う市の表記(出し方)がある行は、注意点が無くても消さない", () => {
+    const text =
+      header(base.headerPrefix) +
+      "472115,1,電池,JBRCの回収協力店の回収BOXへ,,,,,\n" +
+      "472115,2,電池,回収協力店,ボタン電池の場合,,,,\n"
+    const items = parseStandardCsv(
+      { ...base, sameAsCategory: new Set(["回収協力店"]) },
+      text
+    )
+    expect(items[0].rows.map((r) => r.note)).toEqual([
+      "出し方: JBRCの回収協力店の回収BOXへ。",
+      "ボタン電池の場合",
+    ])
+  })
   it("列構成や接頭辞が違えばエラー", () => {
     expect(() => readRows(base, "品目,分別区分\na,b\n")).toThrow("テスト市")
     expect(() => readRows(base, header("ゴミの分別方法_") + "1,,a,b,\n")).toThrow()

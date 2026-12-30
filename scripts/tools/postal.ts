@@ -7,24 +7,20 @@
  *   取得の記録 data/cache/postal/source.json(最終更新日・取得日)。どちらもコミットする
  * - このスクリプトはネットに出ない。新しい版に替えるときは、zip を1回だけ取り直して置き換え、
  *   source.json の last_modified・fetched_at を書き換えてから実行する(手順は docs/tech-stack.md §10)
- * - zip の展開は OS の unzip を使う(パッケージを増やさない。macOS・Linux に標準で入っている)
  * - レジストリにつなげない団体コード(合併・改称)があれば止まる。レジストリの更新が先
  */
-import { execFileSync } from "node:child_process"
 import { readFileSync, writeFileSync } from "node:fs"
 import { join } from "node:path"
 
 import { RegistryFileSchema } from "../../src/lib/schemas"
 import {
   buildBySlug,
-  parseKenAllLine,
   slugsWithoutPostal,
-  type KenAllRow,
   type PostalSourceFile,
 } from "../core/postal"
+import { readKenAllRows } from "../core/postal-source"
 import { CACHE_DIR, POSTAL_SOURCE_PATH, REGISTRY_PATH } from "../core/paths"
 
-const ZIP_PATH = join(CACHE_DIR, "postal/utf_ken_all.zip")
 const META_PATH = join(CACHE_DIR, "postal/source.json")
 
 function main() {
@@ -35,14 +31,7 @@ function main() {
     readFileSync(META_PATH, "utf-8")
   ) as PostalSourceFile["source"]
 
-  const csv = execFileSync("unzip", ["-p", ZIP_PATH, "utf_ken_all.csv"], {
-    maxBuffer: 64 * 1024 * 1024,
-  }).toString("utf-8")
-  const rows: KenAllRow[] = []
-  for (const line of csv.split(/\r?\n/)) {
-    const row = parseKenAllLine(line)
-    if (row) rows.push(row)
-  }
+  const rows = readKenAllRows()
 
   const bySlug = buildBySlug(rows, registry)
   const missing = slugsWithoutPostal(bySlug, registry)

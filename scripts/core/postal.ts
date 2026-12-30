@@ -6,7 +6,7 @@
  *
  * 1行目の全国地方公共団体コード(5桁)を、レジストリの団体コード(6桁)の頭5桁につなぐ。
  * 政令指定都市の区(例: 大阪市北区 27127)はレジストリに無いので、市区町村名の頭が
- * 同じ県の市の名前と一致するもの(大阪市)にまとめる。東京23区はそれぞれが1つの自治体。
+ * 同じ県の市の名前と一致し、番号もその市(27100)の続きにあるもの(大阪市)にまとめる。東京23区はそれぞれが1つの自治体。
  */
 import type { PostalShard } from "../../src/lib/postal"
 
@@ -59,6 +59,22 @@ export function parseKenAllLine(line: string): KenAllRow | null {
   return { code5, zip, pref, city }
 }
 
+/** 郵便番号データとレジストリで字体が違う自治体名(郵便番号データの表記 → レジストリの表記) */
+const NAME_VARIANTS: Record<string, string> = { 檮原町: "梼原町" }
+
+/**
+ * 郵便番号データの市区町村名が、レジストリの自治体名と同じか。
+ * 郵便番号データは町村に郡や島の名前が付く(「下北郡東通村」「三宅島三宅村」)ので、それだけは許す
+ */
+function sameCityName(city: string, nameJa: string): boolean {
+  let name = city
+  for (const [from, to] of Object.entries(NAME_VARIANTS))
+    name = name.replace(from, to)
+  if (!name.endsWith(nameJa)) return false
+  const head = name.slice(0, name.length - nameJa.length)
+  return head === "" || /[郡島]$/.test(head)
+}
+
 /**
  * 団体コード(5桁)と市区町村名 → レジストリの自治体。
  * 見つからなければ null(呼び出し側で止める)。
@@ -66,16 +82,29 @@ export function parseKenAllLine(line: string): KenAllRow | null {
 export function makeResolver(registry: RegistryLike[]) {
   const byCode5 = new Map(registry.map((e) => [e.lg_code.slice(0, 5), e]))
   const cities = registry.filter((e) => e.name_ja.endsWith("市"))
+  const code5s = [...byCode5.keys()].sort()
+  /** 行政区の番号は親の市の番号のすぐ後に続く(大阪市 27100 → 27102〜、堺市 27140 → 27141〜)。同じ県で直前にある番号を返す */
+  const precedingCode5 = (code5: string) =>
+    code5s
+      .filter((c) => c.slice(0, 2) === code5.slice(0, 2) && c < code5)
+      .at(-1)
   return (row: KenAllRow): RegistryLike | null => {
     const direct = byCode5.get(row.code5)
-    // 団体コードが合っても都道府県が違えば、つながない(合併で番号が使い回されたときに、別の町へ静かにつながないため)
-    if (direct) return direct.pref === row.pref ? direct : null
+    // 団体コードが合っても都道府県か名前が違えば、つながない(合併で番号が使い回されたときに、別の町へ静かにつながないため)
+    if (direct)
+      return direct.pref === row.pref && sameCityName(row.city, direct.name_ja)
+        ? direct
+        : null
     // 政令指定都市の区: 「大阪市北区」→ 同じ県の「大阪市」(名前の長いほうを優先)
     const parents = cities
       .filter((c) => c.pref === row.pref && row.city.startsWith(c.name_ja))
       .filter((c) => row.city.slice(c.name_ja.length).endsWith("区"))
       .sort((a, b) => b.name_ja.length - a.name_ja.length)
-    return parents[0] ?? null
+    const parent = parents[0]
+    // 番号と名前が別の市を指していたら(大阪市北区の番号に「堺市北区」など)、つながない
+    return parent && parent.lg_code.slice(0, 5) === precedingCode5(row.code5)
+      ? parent
+      : null
   }
 }
 
@@ -122,13 +151,21 @@ export function buildBySlug(
   return out
 }
 
-/** 原本 → 上3桁ごとの配信ファイル */
+/**
+ * 原本 → 上3桁ごとの配信ファイル(000〜999 の1,000本)。
+ * 自治体の無い上3桁も空のファイルを作る。画面で「存在しない番号」と「ファイルの配信の失敗(404)」を区別するため
+ */
 export function buildPostalShards(
   bySlug: Record<string, string>,
   registry: RegistryLike[]
 ): Map<string, PostalShard> {
   const entries = new Map(registry.map((e) => [e.slug, e]))
-  const shards = new Map<string, PostalShard>()
+  const shards = new Map<string, PostalShard>(
+    Array.from({ length: 1000 }, (_, i) => [
+      String(i).padStart(3, "0"),
+      { m: [], z: {} },
+    ])
+  )
   for (const [slug, codes] of Object.entries(bySlug)) {
     const e = entries.get(slug)
     if (!e)
@@ -137,11 +174,9 @@ export function buildPostalShards(
       )
     for (const code of codes.split(" ")) {
       const prefix = code.slice(0, 3)
-      let shard = shards.get(prefix)
-      if (!shard) {
-        shard = { m: [], z: {} }
-        shards.set(prefix, shard)
-      }
+      const shard = shards.get(prefix)
+      if (!shard)
+        throw new Error(`郵便番号の対応表の形式が違います: ${slug} ${code}`)
       let index = shard.m.findIndex((m) => m[0] === slug)
       if (index < 0) {
         index = shard.m.length

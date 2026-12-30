@@ -2,8 +2,12 @@ import { describe, expect, it } from "vitest"
 import categories from "../../../data/municipalities/hirakata-city/categories.json"
 import {
   CATEGORY_NAME,
+  EXCEPTION_FIRST_PREFIX,
+  FIXED_FEE_GUIDE,
+  IPPAN_CONDITIONS,
   LABEL_TO_ID,
   OFFICIAL_LINK,
+  SPECIAL_RULE_PREFIX,
   feeFromLabel,
   resolveCategoryId,
 } from "./category-map"
@@ -25,6 +29,26 @@ describe("resolveCategoryId / feeFromLabel", () => {
 })
 
 describe("buildNote", () => {
+  it("粗ごみだけの品目でも、一般ごみに出せる条件があれば袋の条件を後に足す", () => {
+    const city = "＊厚さ3cm以下で、45㍑袋に収まる場合は、一般ごみへ排出"
+    expect(buildNote("粗ごみ", "aragomi", city)).toBe(
+      `${city}\n${IPPAN_CONDITIONS}`
+    )
+    expect(buildNote("粗ごみ", "aragomi", "中身は除く")).toBe("中身は除く")
+  })
+  it.each([
+    "＊芯支柱の直径が５ｃｍ以上は大型ごみ",
+    "＊ギター類・三味線は、ケースに入れた状態（1㍍以上）で排出されても粗ごみ扱い",
+    "＊丸テーブルの直径1㍍以上のものは600円",
+  ])("品目だけの決まりは、サイズ判断の説明より先に置く: %s", (city) => {
+    const note = buildNote("粗ごみ・大型ごみ", "aragomi-ogata", city)
+    expect(note?.startsWith(`${city}\n${SPECIAL_RULE_PREFIX}`)).toBe(true)
+  })
+  it("手数料が決まっている品目に「1メートル未満は無料」と書かない", () => {
+    expect(
+      buildNote("粗ごみ・大型ごみ300円", "aragomi-ogata", "＊指定品目")
+    ).toBe(`処理手数料 300円(指定品目)。\n${FIXED_FEE_GUIDE}\n＊指定品目`)
+  })
   it("指定品目は処理手数料を先頭に置く(共通パイプラインの手数料抽出が拾う形)", () => {
     expect(buildNote("大型ごみ600円", "ogata", "指定品目")).toBe(
       "処理手数料 600円(指定品目)。\n指定品目"
@@ -34,6 +58,22 @@ describe("buildNote", () => {
     expect(
       buildNote("粗ごみ・大型ごみ", "aragomi-ogata", "サイズ判断品目")
     ).toMatch(/^サイズ判断品目: 幅・奥行き・高さが1メートル未満は粗ごみ/)
+  })
+  it("一般ごみに出せる条件がある品目は、市の条件を先に、サイズ判断の説明を後に置く", () => {
+    for (const exception of [
+      "＊45㍑袋に収まる場合は、一般ごみへ排出",
+      "＊厚さ3cm以下の木製で、45㍑袋に収まる場合は、一般ごみへ排出",
+      "＊４５ℓ袋に入れば一般ごみ（金具部分なし）",
+    ]) {
+      const note = buildNote(
+        "粗ごみ・大型ごみ",
+        "aragomi-ogata",
+        `＊サイズ判断品目\n${exception}`
+      )
+      expect(note).toBe(
+        `＊サイズ判断品目\n${exception}\n${EXCEPTION_FIRST_PREFIX}幅・奥行き・高さが1メートル未満は粗ごみ(無料)、1辺が1メートル以上は大型ごみ(有料)。どちらも粗大ごみ予約センターへの申込みが必要です。`
+      )
+    }
   })
   it("家電リサイクル品目は注意点が無くても市で収集しない旨が入る", () => {
     expect(buildNote("家電リサイクル品目", "kaden", "")).toMatch(

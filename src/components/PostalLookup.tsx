@@ -6,6 +6,7 @@ import { Search } from "lucide-react"
 import { useLang, useT } from "@/lib/i18n"
 import { prefNameEn } from "@/lib/japan-tiles"
 import {
+  isPostalShard,
   lookupPostal,
   normalizePostalCode,
   postalShardUrl,
@@ -34,54 +35,65 @@ export function PostalLookup({ version }: { version: string }) {
   const [state, setState] = useState<State>({ kind: "idle" })
   const cacheRef = useRef(new Map<string, PostalShard>())
   const lastCodeRef = useRef("")
+  // 何回目の検索か。最後の検索だけが結果を出す(同じ番号を引き直したときに、前の失敗で上書きしないため)
+  const requestRef = useRef(0)
+  // 日本語入力の変換中か。変換中は、入力しても検索ボタンの送信が起きても検索しない
+  const composingRef = useRef(false)
 
   async function lookup(code: string) {
     lastCodeRef.current = code
-    const prefix = code.slice(0, 3)
+    const request = ++requestRef.current
+    // 上3桁の URL(版つき)ごとに覚える
+    const url = postalShardUrl(code.slice(0, 3), version)
     let matches: PostalMatch[]
     try {
-      let shard = cacheRef.current.get(prefix)
+      let shard = cacheRef.current.get(url)
       if (!shard) {
         setState({ kind: "loading" })
-        const res = await fetch(postalShardUrl(prefix, version))
-        if (res.status === 404) {
-          // 上3桁に当たる自治体が無い(存在しない番号)。一時的な 404 もありうるので覚えない
-          shard = { m: [], z: {} }
-        } else if (!res.ok) {
+        // 自治体の無い上3桁にも空のファイルがあるので、404 も配信の失敗
+        const res = await fetch(url)
+        if (!res.ok)
           throw new Error(`郵便番号のデータの取得に失敗: ${res.status}`)
-        } else {
-          shard = (await res.json()) as PostalShard
-          cacheRef.current.set(prefix, shard)
-        }
+        const data: unknown = await res.json()
+        // 形の壊れた応答は覚えない(覚えると、やり直しても直らないため)
+        if (!isPostalShard(data))
+          throw new Error("郵便番号のデータの形が想定と違います")
+        shard = data
+        cacheRef.current.set(url, shard)
       }
       matches = lookupPostal(shard, code)
     } catch (err) {
       console.error(err)
-      if (lastCodeRef.current === code) setState({ kind: "error" })
+      if (requestRef.current === request) setState({ kind: "error" })
       return
     }
-    // 読み込みのあいだに別の番号へ打ち直されていたら、古い結果は出さない
-    if (lastCodeRef.current !== code) return
+    // 読み込みのあいだに打ち直し・引き直しがあれば、古い結果は出さない
+    if (requestRef.current !== request) return
     setState({ kind: "found", code, matches })
   }
 
   function onChange(next: string) {
     setValue(next)
-    const code = normalizePostalCode(next)
+    const code = composingRef.current ? null : normalizePostalCode(next)
     if (code) {
       if (code !== lastCodeRef.current || state.kind === "error")
         void lookup(code)
     } else {
       lastCodeRef.current = ""
+      requestRef.current++
       setState({ kind: "idle" })
     }
   }
 
   function onSubmit(e: React.FormEvent) {
     e.preventDefault()
+    if (composingRef.current) return
     const code = normalizePostalCode(value)
     if (code) void lookup(code)
-    else setState({ kind: "invalid" })
+    else {
+      requestRef.current++
+      setState({ kind: "invalid" })
+    }
   }
 
   const name = (m: PostalMatch) => {
@@ -102,10 +114,16 @@ export function PostalLookup({ version }: { version: string }) {
           inputMode="numeric"
           autoComplete="postal-code"
           enterKeyHint="search"
-          maxLength={20}
           placeholder={t("postal.placeholder")}
           value={value}
           onChange={(e) => onChange(e.target.value)}
+          onCompositionStart={() => {
+            composingRef.current = true
+          }}
+          onCompositionEnd={(e) => {
+            composingRef.current = false
+            onChange(e.currentTarget.value)
+          }}
           aria-describedby={resultId}
           className="min-h-12 w-full min-w-0 flex-1 rounded-2xl border border-border bg-card px-4 text-base text-foreground placeholder:text-muted"
         />

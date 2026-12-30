@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest"
-import { lookupPostal, normalizePostalCode, postalShardUrl } from "./postal"
+import {
+  isPostalShard,
+  lookupPostal,
+  normalizePostalCode,
+  postalShardUrl,
+} from "./postal"
 
 describe("normalizePostalCode", () => {
   it("7桁の半角数字はそのまま", () => {
@@ -21,6 +26,11 @@ describe("normalizePostalCode", () => {
     expect(normalizePostalCode("53000012")).toBeNull()
     expect(normalizePostalCode("530-000a")).toBeNull()
     expect(normalizePostalCode("大阪市")).toBeNull()
+    expect(normalizePostalCode(" ".repeat(13) + "53000012")).toBeNull()
+  })
+  it("丸数字・上付きの数字は数字とみなさない", () => {
+    expect(normalizePostalCode("530-000¹")).toBeNull()
+    expect(normalizePostalCode("⑩0-0001")).toBeNull()
   })
 })
 
@@ -50,6 +60,24 @@ describe("lookupPostal", () => {
   })
   it("無ければ空", () => {
     expect(lookupPostal(shard, "0359999")).toEqual([])
+  })
+})
+
+describe("isPostalShard", () => {
+  const m = [["osaka-city", "大阪府", "大阪市", "Osaka City", 1]]
+  it.each([
+    [{ m, z: { "0001": [0] } }, true],
+    [{ m: [], z: {} }, true],
+    [{}, false],
+    [null, false],
+    [{ z: [] }, false],
+    [{ m, z: [] }, false],
+    [{ m: [["osaka-city"]], z: {} }, false],
+    [{ m, z: { "0001": [1] } }, false],
+    [{ m, z: { "0001": [] } }, false],
+    [{ m, z: { "1": [0] } }, false],
+  ])("%j → %s", (data, ok) => {
+    expect(isPostalShard(data)).toBe(ok)
   })
 })
 
