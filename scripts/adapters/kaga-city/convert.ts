@@ -20,6 +20,26 @@ export const NOTE_FIX: Record<string, string> = {
   バッテリー: "販売店に相談",
 }
 
+/**
+ * 粗大ごみの行の摘要にある「小さければふだんのごみ」の条件(例: 縦・横・高さの合計が1メートル以内のものは「もえないごみ」)。
+ * 粗大ごみは市では収集しない(not-collected)ので、そのままだと小さいものまで「市では収集しません」と案内してしまう。
+ * 条件に合うものを、同じ品目名の別の行(その区分)として足す(市の「ごみの分け方、出し方」2026-04 の粗大ごみの大きさの基準とも合う)
+ */
+const SMALL_ENOUGH =
+  /((?:縦・横・高さの合計が|縦横高さの合計が|長さ)?[0-9.]+(?:センチ)?メートル(?:×[0-9.]+(?:センチ)?メートル)?以内(?:のもの)?|(?:木製・プラスチック製で)?指定ごみ袋に入るもの)は「(もえないごみ|もえるごみ)」/
+/** 粗大ごみだけの条件(1日に出せる数など)。ふだんのごみの行には持ち越さない */
+const SODAI_ONLY = /1日(?:あたり|当たり)[^。、]*?まで(?:。)?|スプリング解体費別途500円\/1台/g
+
+/** 粗大ごみの行から、小さいものをふだんのごみとして出す行を作る(条件が無ければ null) */
+export function smallEnoughRow(label: string, note: string): { label: string; note: string } | null {
+  if (label !== "粗大ごみ") return null
+  const m = note.match(SMALL_ENOUGH)
+  if (!m) return null
+  const cond = m[1].endsWith("もの") ? m[1] : `${m[1]}のもの`
+  const rest = note.replace(m[0], "").replace(SODAI_ONLY, "").trim()
+  return { label: m[2], note: [`${cond}に限ります。`, rest && !rest.endsWith("。") ? `${rest}。` : rest].filter(Boolean).join("") }
+}
+
 const quote = (s: string) => `"${s.replace(/"/g, '""')}"`
 
 export function toStandardCsv(text: string): string {
@@ -33,7 +53,11 @@ export function toStandardCsv(text: string): string {
     const name = (r[5] ?? "").trim()
     const label = LABEL_FIX[name] ?? (r[7] ?? "").trim()
     if (!name || !label) throw new Error(`加賀市CSVの${i + 2}行目の名称か区分が空です: ${JSON.stringify(r)}`)
-    out.push([r[0] ?? "", r[1] ?? "", name, label, NOTE_FIX[name] ?? (r[8] ?? "").trim()].map(quote).join(","))
+    const note = NOTE_FIX[name] ?? (r[8] ?? "").trim()
+    // 小さければふだんのごみになるものは、その行を先に置く(多くの家庭のものはこちらに当たるため)
+    const small = smallEnoughRow(label, note)
+    if (small) out.push([r[0] ?? "", r[1] ?? "", name, small.label, small.note].map(quote).join(","))
+    out.push([r[0] ?? "", r[1] ?? "", name, label, note].map(quote).join(","))
   })
   return out.join("\n") + "\n"
 }
