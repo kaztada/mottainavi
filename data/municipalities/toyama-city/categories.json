@@ -1,0 +1,15 @@
+[
+  { "id": "kanen", "kind": "burnable", "name_ja": "可燃ごみ", "name_en": "Burnable Waste" },
+  { "id": "funen", "kind": "non-burnable", "name_ja": "不燃ごみ", "name_en": "Non-burnable Waste" },
+  { "id": "kan", "kind": "recyclable", "name_ja": "缶", "name_en": "Cans" },
+  { "id": "bin", "kind": "recyclable", "name_ja": "びん", "name_en": "Glass Bottles" },
+  { "id": "pla", "kind": "plastic", "name_ja": "プラスチック製容器包装", "name_en": "Plastic Containers and Packaging" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "shinbun", "kind": "paper", "name_ja": "新聞", "name_en": "Newspapers" },
+  { "id": "danboru", "kind": "paper", "name_ja": "段ボール", "name_en": "Cardboard" },
+  { "id": "zasshi", "kind": "paper", "name_ja": "雑誌・雑がみ", "name_en": "Magazines and Mixed Paper" },
+  { "id": "hakki", "kind": "hazardous", "name_ja": "発火性危険物", "name_en": "Ignitable Hazardous Waste (Batteries, Spray Cans, Lighters)" },
+  { "id": "pc", "kind": "maker-recycle", "name_ja": "パソコン(メーカー回収)", "name_en": "PCs (Maker Recycling)" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル法対象品", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "haikin", "kind": "not-collected", "name_ja": "排出禁止物", "name_en": "Items the City Does Not Accept" }
+]

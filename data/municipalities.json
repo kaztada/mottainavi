@@ -2588,8 +2588,8 @@
     "pref": "秋田県",
     "name_ja": "秋田市",
     "name_en": "Akita City",
-    "status": "unsupported",
-    "official_url": "https://www.city.akita.lg.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.akita.lg.jp/kurashi/recycle/1006071/1010211/1006211.html"
   },
   {
     "slug": "noshiro-city",
@@ -3803,8 +3803,8 @@
     "pref": "茨城県",
     "name_ja": "ひたちなか市",
     "name_en": "Hitachinaka City",
-    "status": "unsupported",
-    "official_url": "https://www.city.hitachinaka.lg.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.hitachinaka.lg.jp/kurashi/gomi/search/bunbetsu.html"
   },
   {
     "slug": "ibaraki-kashima-city",
@@ -4937,8 +4937,8 @@
     "pref": "埼玉県",
     "name_ja": "ふじみ野市",
     "name_en": "Fujimino City",
-    "status": "unsupported",
-    "official_url": "https://www.city.fujimino.saitama.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.fujimino.saitama.jp/kurashinojoho/gomi_recycle/1/01/10743.html"
   },
   {
     "slug": "shiraoka-city",
@@ -6773,8 +6773,8 @@
     "pref": "富山県",
     "name_ja": "富山市",
     "name_en": "Toyama City",
-    "status": "unsupported",
-    "official_url": "https://www.city.toyama.lg.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.toyama.lg.jp/kurashi/gomi/1010228/1010229/index.html"
   },
   {
     "slug": "takaoka-city",
@@ -10373,8 +10373,8 @@
     "pref": "大阪府",
     "name_ja": "太子町",
     "name_en": "Taishi Town",
-    "status": "unsupported",
-    "official_url": "https://www.town.taishi.osaka.jp/"
+    "status": "supported",
+    "official_url": "https://www.town.taishi.osaka.jp/kurashi/gomi_kankyo/gomi_shinyosyusyu/3375.html"
   },
   {
     "slug": "kanan-town",
@@ -10517,8 +10517,8 @@
     "pref": "兵庫県",
     "name_ja": "宝塚市",
     "name_en": "Takarazuka City",
-    "status": "unsupported",
-    "official_url": "https://www.city.takarazuka.hyogo.jp/"
+    "status": "supported",
+    "official_url": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1002043.html"
   },
   {
     "slug": "miki-city",
@@ -12299,8 +12299,8 @@
     "pref": "山口県",
     "name_ja": "周防大島町",
     "name_en": "Suooshima Town",
-    "status": "unsupported",
-    "official_url": "https://www.town.suo-oshima.lg.jp/"
+    "status": "supported",
+    "official_url": "https://www.town.suo-oshima.lg.jp/soshiki/16/1282.html"
   },
   {
     "slug": "waki-town",

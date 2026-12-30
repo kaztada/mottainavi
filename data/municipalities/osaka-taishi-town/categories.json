@@ -1,0 +1,11 @@
+[
+  { "id": "moeru", "kind": "burnable", "name_ja": "もえるごみ", "name_en": "Burnable Waste" },
+  { "id": "sodai", "kind": "non-burnable", "accepts_large_items": true, "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
+  { "id": "kinzoku", "kind": "recyclable", "name_ja": "金属ごみ", "name_en": "Metal Waste" },
+  { "id": "binkan", "kind": "recyclable", "name_ja": "ビン・カン", "name_en": "Glass Bottles and Cans" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "pla", "kind": "plastic", "name_ja": "プラスチック製容器包装", "name_en": "Plastic Containers and Packaging" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "定期収集できないもの(家電リサイクルなど)", "name_en": "Items Not Collected Regularly (Home Appliance Recycling etc.)" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "回収できないもの", "name_en": "Items the Town Cannot Collect" },
+  { "id": "soudan", "kind": "other", "name_ja": "要相談", "name_en": "Consult the Town" }
+]

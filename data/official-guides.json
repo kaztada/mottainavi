@@ -4508,26 +4508,6 @@
     ],
     "source": "公式への導線 8段目 2026-11-21"
   },
-  "akita-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "list",
-        "url": "https://www.city.akita.lg.jp/kurashi/recycle/1006071/1006255.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": true,
-        "partial": true
-      }
-    ],
-    "phone": {
-      "dept_ja": "環境部 環境都市推進課 ごみ減量推進担当",
-      "tel": "018-888-5708",
-      "source_url": "https://www.city.akita.lg.jp/kurashi/recycle/1006071/1010211/1006164.html",
-      "checked_at": "2026-11-04"
-    },
-    "source": "第2群の調査 2026-11-01"
-  },
   "noshiro-city": {
     "checked_at": "2026-11-20",
     "links": [
@@ -6496,20 +6476,6 @@
         "known_stop_contexts": [
           "砕機の購入費補助金（受付終了しました）資源物集団回収"
         ]
-      }
-    ],
-    "source": "第2群の調査 2026-11-01"
-  },
-  "hitachinaka-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "list",
-        "url": "https://www.city.hitachinaka.lg.jp/kurashi/gomi/search/bunbetsu.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": true,
-        "partial": true
       }
     ],
     "source": "第2群の調査 2026-11-01"
@@ -8591,31 +8557,6 @@
       "checked_at": "2026-11-15"
     },
     "source": "公式への導線 3段目 2026-11-15"
-  },
-  "fujimino-city": {
-    "checked_at": "2026-11-15",
-    "links": [
-      {
-        "kind": "search",
-        "url": "https://www.gomisaku.jp/0102/?lang=ja",
-        "target": "html-page",
-        "document": "search",
-        "searchable": false,
-        "final_url": "https://www.gomisaku.jp/0102/?lang=ja",
-        "via": {
-          "id": "gomisaku",
-          "linked_from": "https://www.city.fujimino.saitama.jp/soshikiichiran/kankyoka/haikibutsutaisakugakari/kateigomi/wakekatadasikta/2024.html"
-        }
-      },
-      {
-        "kind": "app",
-        "url": "https://www.city.fujimino.saitama.jp/soshikiichiran/kankyoka/haikibutsutaisakugakari/kateigomi/wakekatadasikta/bunnbetuapuri/2545.html",
-        "target": "html-page",
-        "document": "app",
-        "searchable": false
-      }
-    ],
-    "source": "公式への導線 2段目 2026-11-15"
   },
   "shiraoka-city": {
     "checked_at": "2026-11-15",
@@ -11797,25 +11738,6 @@
       "checked_at": "2026-11-25"
     },
     "source": "公式への導線 10段目 2026-11-25"
-  },
-  "toyama-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "list",
-        "url": "https://www.city.toyama.lg.jp/kurashi/gomi/1010228/1010229/index.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": true
-      }
-    ],
-    "phone": {
-      "dept_ja": "環境部 廃棄物対策課",
-      "tel": "076-443-2281",
-      "source_url": "https://www.city.toyama.lg.jp/kurashi/gomi/1010228/1010229/1005381.html",
-      "checked_at": "2026-11-04"
-    },
-    "source": "第2群の調査 2026-11-01"
   },
   "takaoka-city": {
     "checked_at": "2026-11-15",
@@ -18164,26 +18086,6 @@
     },
     "source": "公式への導線 7段目 2026-11-21"
   },
-  "osaka-taishi-town": {
-    "checked_at": "2026-11-21",
-    "links": [
-      {
-        "kind": "top",
-        "url": "http://www.town.taishi.osaka.jp/mokutekibetu/gomi/index.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false,
-        "final_url": "https://www.town.taishi.osaka.jp/mokutekibetu/gomi/index.html"
-      }
-    ],
-    "phone": {
-      "dept_ja": "まちづくり推進部 環境農林課",
-      "tel": "0721-98-5522",
-      "source_url": "https://www.town.taishi.osaka.jp/kurashi/gomi_kankyo/gomi_shinyosyusyu/3375.html",
-      "checked_at": "2026-11-21"
-    },
-    "source": "公式への導線 7段目 2026-11-21"
-  },
   "kanan-town": {
     "checked_at": "2026-11-21",
     "links": [
@@ -18462,25 +18364,6 @@
       }
     ],
     "source": "公式への導線 5段目 2026-11-18"
-  },
-  "takarazuka-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "list",
-        "url": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": true
-      }
-    ],
-    "phone": {
-      "dept_ja": "環境部 クリーンセンター業務課",
-      "tel": "0797-87-7883",
-      "source_url": "https://www.city.takarazuka.hyogo.jp/cleancenter/household_garbage/1061777.html",
-      "checked_at": "2026-11-04"
-    },
-    "source": "第2群の調査 2026-11-01"
   },
   "miki-city": {
     "checked_at": "2026-11-15",
@@ -21784,32 +21667,6 @@
       "checked_at": "2026-11-19"
     },
     "source": "公式への導線 5段目 2026-11-18"
-  },
-  "suooshima-town": {
-    "checked_at": "2026-11-21",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.town.suo-oshima.lg.jp/life/1/5/22/",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false,
-        "known_stop_contexts": [
-          "23年11月20日更新【終了】海ごみゼロフェスタin",
-          "23年11月20日更新【終了】海ごみゼロ大作戦in周",
-          "n周防大島を開催します【終了】海ごみゼロフェスタin",
-          "ベント・講座海ごみ対策【終了】海ごみゼロ大作戦in周"
-        ]
-      }
-    ],
-    "phone": {
-      "dept_ja": "生活衛生課 生活衛生班",
-      "tel": "0820-79-1012",
-      "note_ja": "本庁",
-      "source_url": "https://www.town.suo-oshima.lg.jp/soshiki/16/1282.html",
-      "checked_at": "2026-11-21"
-    },
-    "source": "公式への導線 8段目 2026-11-21"
   },
   "waki-town": {
     "checked_at": "2026-11-21",
