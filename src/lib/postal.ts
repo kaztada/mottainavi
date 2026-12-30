@@ -46,6 +46,29 @@ export function postalShardUrl(prefix: string, version: string): string {
   return `${DATA_BASE_URL}/postal/${prefix}.json?v=${encodeURIComponent(version)}`
 }
 
+/** 読み込んだものが配信ファイルの形をしているか(壊れた応答を「見つからない」と取り違えないため) */
+export function isPostalShard(data: unknown): data is PostalShard {
+  if (typeof data !== "object" || data === null) return false
+  const { m, z } = data as Record<string, unknown>
+  if (!Array.isArray(m)) return false
+  if (typeof z !== "object" || z === null || Array.isArray(z)) return false
+  return (
+    m.every(
+      (e) =>
+        Array.isArray(e) &&
+        e.length === 5 &&
+        e.slice(0, 4).every((v) => typeof v === "string" && v !== "") &&
+        (e[4] === 0 || e[4] === 1)
+    ) &&
+    Object.values(z).every(
+      (list) =>
+        Array.isArray(list) &&
+        list.length > 0 &&
+        list.every((i) => Number.isInteger(i) && i >= 0 && i < m.length)
+    )
+  )
+}
+
 /** 配信ファイルから、7桁の郵便番号に当たる自治体を引く(無ければ空) */
 export function lookupPostal(shard: PostalShard, code: string): PostalMatch[] {
   const indexes = shard.z[code.slice(3)] ?? []

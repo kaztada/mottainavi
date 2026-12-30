@@ -6,6 +6,7 @@ import { Search } from "lucide-react"
 import { useLang, useT } from "@/lib/i18n"
 import { prefNameEn } from "@/lib/japan-tiles"
 import {
+  isPostalShard,
   lookupPostal,
   normalizePostalCode,
   postalShardUrl,
@@ -36,6 +37,8 @@ export function PostalLookup({ version }: { version: string }) {
   const lastCodeRef = useRef("")
   // 何回目の検索か。最後の検索だけが結果を出す(同じ番号を引き直したときに、前の失敗で上書きしないため)
   const requestRef = useRef(0)
+  // 日本語入力の変換中か。変換中は、入力しても検索ボタンの送信が起きても検索しない
+  const composingRef = useRef(false)
 
   async function lookup(code: string) {
     lastCodeRef.current = code
@@ -51,14 +54,16 @@ export function PostalLookup({ version }: { version: string }) {
         const res = await fetch(url)
         if (!res.ok)
           throw new Error(`郵便番号のデータの取得に失敗: ${res.status}`)
-        shard = (await res.json()) as PostalShard
+        const data: unknown = await res.json()
+        // 形の壊れた応答は覚えない(覚えると、やり直しても直らないため)
+        if (!isPostalShard(data))
+          throw new Error("郵便番号のデータの形が想定と違います")
+        shard = data
+        cacheRef.current.set(url, shard)
       }
       matches = lookupPostal(shard, code)
-      // 引けたものだけ覚える(形の壊れた応答を覚えると、やり直しても直らないため)
-      cacheRef.current.set(url, shard)
     } catch (err) {
       console.error(err)
-      cacheRef.current.delete(url)
       if (requestRef.current === request) setState({ kind: "error" })
       return
     }
@@ -67,10 +72,9 @@ export function PostalLookup({ version }: { version: string }) {
     setState({ kind: "found", code, matches })
   }
 
-  /** composing: 日本語入力の変換中。確定するまで検索しない */
-  function onChange(next: string, composing: boolean) {
+  function onChange(next: string) {
     setValue(next)
-    const code = composing ? null : normalizePostalCode(next)
+    const code = composingRef.current ? null : normalizePostalCode(next)
     if (code) {
       if (code !== lastCodeRef.current || state.kind === "error")
         void lookup(code)
@@ -83,6 +87,7 @@ export function PostalLookup({ version }: { version: string }) {
 
   function onSubmit(e: React.FormEvent) {
     e.preventDefault()
+    if (composingRef.current) return
     const code = normalizePostalCode(value)
     if (code) void lookup(code)
     else {
@@ -111,13 +116,14 @@ export function PostalLookup({ version }: { version: string }) {
           enterKeyHint="search"
           placeholder={t("postal.placeholder")}
           value={value}
-          onChange={(e) =>
-            onChange(
-              e.target.value,
-              (e.nativeEvent as InputEvent).isComposing === true
-            )
-          }
-          onCompositionEnd={(e) => onChange(e.currentTarget.value, false)}
+          onChange={(e) => onChange(e.target.value)}
+          onCompositionStart={() => {
+            composingRef.current = true
+          }}
+          onCompositionEnd={(e) => {
+            composingRef.current = false
+            onChange(e.currentTarget.value)
+          }}
           aria-describedby={resultId}
           className="min-h-12 w-full min-w-0 flex-1 rounded-2xl border border-border bg-card px-4 text-base text-foreground placeholder:text-muted"
         />

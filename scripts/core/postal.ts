@@ -6,7 +6,7 @@
  *
  * 1行目の全国地方公共団体コード(5桁)を、レジストリの団体コード(6桁)の頭5桁につなぐ。
  * 政令指定都市の区(例: 大阪市北区 27127)はレジストリに無いので、市区町村名の頭が
- * 同じ県の市の名前と一致するもの(大阪市)にまとめる。東京23区はそれぞれが1つの自治体。
+ * 同じ県の市の名前と一致し、番号もその市(27100)の続きにあるもの(大阪市)にまとめる。東京23区はそれぞれが1つの自治体。
  */
 import type { PostalShard } from "../../src/lib/postal"
 
@@ -82,6 +82,12 @@ function sameCityName(city: string, nameJa: string): boolean {
 export function makeResolver(registry: RegistryLike[]) {
   const byCode5 = new Map(registry.map((e) => [e.lg_code.slice(0, 5), e]))
   const cities = registry.filter((e) => e.name_ja.endsWith("市"))
+  const code5s = [...byCode5.keys()].sort()
+  /** 行政区の番号は親の市の番号のすぐ後に続く(大阪市 27100 → 27102〜、堺市 27140 → 27141〜)。同じ県で直前にある番号を返す */
+  const precedingCode5 = (code5: string) =>
+    code5s
+      .filter((c) => c.slice(0, 2) === code5.slice(0, 2) && c < code5)
+      .at(-1)
   return (row: KenAllRow): RegistryLike | null => {
     const direct = byCode5.get(row.code5)
     // 団体コードが合っても都道府県か名前が違えば、つながない(合併で番号が使い回されたときに、別の町へ静かにつながないため)
@@ -94,7 +100,11 @@ export function makeResolver(registry: RegistryLike[]) {
       .filter((c) => c.pref === row.pref && row.city.startsWith(c.name_ja))
       .filter((c) => row.city.slice(c.name_ja.length).endsWith("区"))
       .sort((a, b) => b.name_ja.length - a.name_ja.length)
-    return parents[0] ?? null
+    const parent = parents[0]
+    // 番号と名前が別の市を指していたら(大阪市北区の番号に「堺市北区」など)、つながない
+    return parent && parent.lg_code.slice(0, 5) === precedingCode5(row.code5)
+      ? parent
+      : null
   }
 }
 

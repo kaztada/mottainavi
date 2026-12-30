@@ -1,8 +1,10 @@
 import {
   type StandardCsvAdapter,
   type StandardCsvConfig,
+  buildNote,
   createStandardCsvAdapter,
   parseStandardCsv,
+  resolveCategoryId,
 } from "../../core/standard-csv"
 import type { RawItem } from "../../core/types"
 import { toStandardCsv } from "./convert"
@@ -97,32 +99,57 @@ export const maizuruCityConfig: StandardCsvConfig = {
  */
 export const HIDDEN_ROWS: Record<
   string,
-  { label: string; note: string; keep: string }
+  { label: string; note: string; keep: { label: string; note: string } }
 > = {
   "ハードディスク付属品（電池が取り外せないもの）": {
     label: "埋立ごみ",
     // 市の注意点の原文。変わったら、見せない判断を見直す
     note: "電池が取り外せないものは有害ごみ。※埋立ごみとしても出せますが、使用済小型家電として公共施設に回収ボックスを設置しています。リサイクルにご協力ください。",
-    keep: "有害ごみ",
+    keep: {
+      label: "有害ごみ",
+      note: "電池が取り外せるものは埋立ごみ、または使用済み小型家電回収ボックスへ。",
+    },
   },
 }
 
+/** 市の区分と注意点の原文 → 品目データに入る注意文言(品目の注記・区分の説明つき) */
+export function noteFromCity(
+  name: string,
+  label: string,
+  note: string
+): string | null {
+  return buildNote(
+    maizuruCityConfig,
+    label,
+    resolveCategoryId(maizuruCityConfig, label),
+    note,
+    null,
+    { itemNote: maizuruCityConfig.itemNotes?.[name] ?? null }
+  )
+}
+
 /**
- * HIDDEN_ROWS の行を除く。除く行の注意点が確かめたときの原文と違う、残る区分が想定と違う、のどちらでも、
+ * HIDDEN_ROWS の行を除く。除く行・残す行の区分と注意文言(市の注意点の全文から作ったもの)が確かめたときと違えば、
  * 市がデータを直した可能性があるので止める
  */
 export function dropHiddenRows(items: RawItem[]): RawItem[] {
   const rest = new Map(Object.entries(HIDDEN_ROWS))
+  const matches = (
+    name: string,
+    rows: RawItem["rows"],
+    want: { label: string; note: string }
+  ) =>
+    rows.length === 1 &&
+    rows[0].category_label === want.label &&
+    rows[0].note === noteFromCity(name, want.label, want.note)
   const result = items.map((item) => {
     const hidden = rest.get(item.name_ja)
     if (!hidden) return item
     const dropped = item.rows.filter((r) => r.category_label === hidden.label)
     const rows = item.rows.filter((r) => r.category_label !== hidden.label)
     const asExpected =
-      dropped.length === 1 &&
-      (dropped[0].note ?? "").split("\n").at(-1) === hidden.note &&
-      rows.length === 1 &&
-      rows[0].category_label === hidden.keep
+      matches(item.name_ja, dropped, hidden) &&
+      matches(item.name_ja, rows, hidden.keep)
     if (!asExpected) return item
     rest.delete(item.name_ja)
     return { ...item, rows }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest"
 import { parseCsv } from "../../core/csv"
 import { toStandardCsv } from "./convert"
-import { HIDDEN_ROWS, dropHiddenRows } from "./index"
+import { HIDDEN_ROWS, dropHiddenRows, noteFromCity } from "./index"
 
 const HEAD =
   "レコード番号,ID,ごみの品目,分別区分,注意点,料金種別,料金,料金備考,備考\r\n"
@@ -77,7 +77,11 @@ describe("toStandardCsv(舞鶴市の CSV → 標準形式の見出し)", () => {
 
 describe("dropHiddenRows(市の案内に反する出し先を見せない)", () => {
   const NAME = "ハードディスク付属品（電池が取り外せないもの）"
-  const NOTE = HIDDEN_ROWS[NAME].note
+  const { note: NOTE, keep: KEEP } = HIDDEN_ROWS[NAME]
+  const umetate = (note = NOTE) =>
+    row("埋立ごみ", noteFromCity(NAME, "埋立ごみ", note))
+  const yugai = (note = KEEP.note) =>
+    row("有害ごみ", noteFromCity(NAME, "有害ごみ", note))
   const row = (category_label: string, note: string | null = null) => ({
     category_label,
     note,
@@ -88,7 +92,7 @@ describe("dropHiddenRows(市の案内に反する出し先を見せない)", () 
     const [target, other] = dropHiddenRows([
       {
         name_ja: NAME,
-        rows: [row("埋立ごみ", `区分の説明\n${NOTE}`), row("有害ごみ")],
+        rows: [umetate(), yugai()],
       },
       { name_ja: "掃除機", rows: [row("埋立ごみ")] },
     ])
@@ -97,13 +101,12 @@ describe("dropHiddenRows(市の案内に反する出し先を見せない)", () 
   })
 
   it.each([
-    ["埋立ごみの行が無くなった", [row("有害ごみ")]],
-    ["有害ごみの行が無くなった", [row("埋立ごみ", NOTE)]],
-    [
-      "埋立ごみの行の注意点が変わった",
-      [row("埋立ごみ", `${NOTE}火気に注意。`), row("有害ごみ")],
-    ],
-    ["残る区分が変わった", [row("埋立ごみ", NOTE), row("金属類")]],
+    ["埋立ごみの行が無くなった", [yugai()]],
+    ["有害ごみの行が無くなった", [umetate()]],
+    ["埋立ごみの注意点の後に足された", [umetate(`${NOTE}火気に注意。`), yugai()]],
+    ["埋立ごみの注意点の前に行が足された", [umetate(`追加の注意\n${NOTE}`), yugai()]],
+    ["有害ごみの注意点が変わった", [umetate(), yugai(`${KEEP.note}火気に注意。`)]],
+    ["残る区分が変わった", [umetate(), row("金属類")]],
   ])("市がデータを直したら止める: %s", (_, rows) => {
     expect(() => dropHiddenRows([{ name_ja: NAME, rows }])).toThrow(
       /想定どおりにありません/

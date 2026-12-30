@@ -1,5 +1,10 @@
 import { describe, expect, it } from "vitest"
-import { lookupPostal, normalizePostalCode, postalShardUrl } from "./postal"
+import {
+  isPostalShard,
+  lookupPostal,
+  normalizePostalCode,
+  postalShardUrl,
+} from "./postal"
 
 describe("normalizePostalCode", () => {
   it("7桁の半角数字はそのまま", () => {
@@ -55,6 +60,23 @@ describe("lookupPostal", () => {
   })
   it("無ければ空", () => {
     expect(lookupPostal(shard, "0359999")).toEqual([])
+  })
+})
+
+describe("isPostalShard", () => {
+  const m = [["osaka-city", "大阪府", "大阪市", "Osaka City", 1]]
+  it.each([
+    [{ m, z: { "0001": [0] } }, true],
+    [{ m: [], z: {} }, true],
+    [{}, false],
+    [null, false],
+    [{ z: [] }, false],
+    [{ m, z: [] }, false],
+    [{ m: [["osaka-city"]], z: {} }, false],
+    [{ m, z: { "0001": [1] } }, false],
+    [{ m, z: { "0001": [] } }, false],
+  ])("%j → %s", (data, ok) => {
+    expect(isPostalShard(data)).toBe(ok)
   })
 })
 

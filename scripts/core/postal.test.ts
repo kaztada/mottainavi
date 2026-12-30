@@ -126,6 +126,26 @@ describe("makeResolver", () => {
       resolve({ ...row, code5: "27100", city: "東大阪市" })
     ).toBeNull()
   })
+  it("行政区の番号と市の名前が食い違えばつながない", () => {
+    const cities = makeResolver([
+      ...registry,
+      {
+        ...registry[0],
+        slug: "osaka-sakai-city",
+        lg_code: "271403",
+        pref: "大阪府",
+        name_ja: "堺市",
+      },
+    ])
+    const row = { zip: "5300001", pref: "大阪府" }
+    const slug = (code5: string, city: string) =>
+      cities({ ...row, code5, city })?.slug ?? null
+    expect(slug("27127", "大阪市北区")).toBe("osaka-city")
+    expect(slug("27146", "堺市北区")).toBe("osaka-sakai-city")
+    expect(slug("27127", "堺市北区")).toBeNull()
+    expect(slug("27146", "大阪市北区")).toBeNull()
+    expect(slug("99999", "大阪市北区")).toBeNull()
+  })
   it("郡・島の名前と字体の違いは同じ自治体とみなす", () => {
     const names = [
       ["39405", "高知県", "梼原町", "高岡郡檮原町"],

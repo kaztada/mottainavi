@@ -3,8 +3,11 @@ import categories from "../../../data/municipalities/hirakata-city/categories.js
 import {
   CATEGORY_NAME,
   EXCEPTION_FIRST_PREFIX,
+  FIXED_FEE_GUIDE,
+  IPPAN_CONDITIONS,
   LABEL_TO_ID,
   OFFICIAL_LINK,
+  SPECIAL_RULE_PREFIX,
   feeFromLabel,
   resolveCategoryId,
 } from "./category-map"
@@ -26,6 +29,26 @@ describe("resolveCategoryId / feeFromLabel", () => {
 })
 
 describe("buildNote", () => {
+  it("粗ごみだけの品目でも、一般ごみに出せる条件があれば袋の条件を後に足す", () => {
+    const city = "＊厚さ3cm以下で、45㍑袋に収まる場合は、一般ごみへ排出"
+    expect(buildNote("粗ごみ", "aragomi", city)).toBe(
+      `${city}\n${IPPAN_CONDITIONS}`
+    )
+    expect(buildNote("粗ごみ", "aragomi", "中身は除く")).toBe("中身は除く")
+  })
+  it.each([
+    "＊芯支柱の直径が５ｃｍ以上は大型ごみ",
+    "＊ギター類・三味線は、ケースに入れた状態（1㍍以上）で排出されても粗ごみ扱い",
+    "＊丸テーブルの直径1㍍以上のものは600円",
+  ])("品目だけの決まりは、サイズ判断の説明より先に置く: %s", (city) => {
+    const note = buildNote("粗ごみ・大型ごみ", "aragomi-ogata", city)
+    expect(note?.startsWith(`${city}\n${SPECIAL_RULE_PREFIX}`)).toBe(true)
+  })
+  it("手数料が決まっている品目に「1メートル未満は無料」と書かない", () => {
+    expect(
+      buildNote("粗ごみ・大型ごみ300円", "aragomi-ogata", "＊指定品目")
+    ).toBe(`処理手数料 300円(指定品目)。\n${FIXED_FEE_GUIDE}\n＊指定品目`)
+  })
   it("指定品目は処理手数料を先頭に置く(共通パイプラインの手数料抽出が拾う形)", () => {
     expect(buildNote("大型ごみ600円", "ogata", "指定品目")).toBe(
       "処理手数料 600円(指定品目)。\n指定品目"

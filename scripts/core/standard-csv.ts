@@ -215,12 +215,14 @@ export function mergeSameName(
   for (const item of byName.values()) {
     if (item.rows.length < 2) continue
     const seen = new Set<string>()
-    // 市の注意点が無いカード: 注意文言が空か、区分から決まる文(buildNote)だけ
+    // 市の注意点が無いカード: 注意文言が空か、区分の説明だけ。
+    // 区分名と違う市の表記(「出し方: JBRCの回収協力店の回収BOXへ。」など)があれば、市の案内なので残す
+    const plainConfig = { ...config, sameAsCategory: undefined }
     const hasOwnNote = (r: RawItem["rows"][number]) =>
       r.note !== null &&
       r.note !==
         buildNote(
-          config,
+          plainConfig,
           r.category_label,
           resolveCategoryId(config, r.category_label),
           ""
