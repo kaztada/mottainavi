@@ -1,0 +1,17 @@
+[
+  { "id": "moyasu", "kind": "burnable", "name_ja": "がんばって分別したけど燃やすしかないごみ", "name_en": "Burnable Waste (After Sorting)" },
+  { "id": "pla", "kind": "plastic", "name_ja": "資源物「プラスチック資源」", "name_en": "Plastic Resources" },
+  { "id": "kan", "kind": "recyclable", "name_ja": "資源物「空き缶」", "name_en": "Empty Cans" },
+  { "id": "bin", "kind": "recyclable", "name_ja": "資源物「空きびん」", "name_en": "Empty Bottles" },
+  { "id": "kinzoku", "kind": "recyclable", "name_ja": "資源物「大部分が金属」", "name_en": "Mostly Metal Items" },
+  { "id": "spray", "kind": "hazardous", "name_ja": "資源物「スプレー缶」", "name_en": "Spray Cans and Gas Cartridges" },
+  { "id": "kogata", "kind": "small-appliance", "name_ja": "資源物「小型家電」", "name_en": "Small Appliances" },
+  { "id": "kami", "kind": "paper", "name_ja": "資源物「紙類」", "name_en": "Paper" },
+  { "id": "nuno", "kind": "paper", "name_ja": "資源物「布類」", "name_en": "Cloth" },
+  { "id": "kyoten", "kind": "drop-off", "name_ja": "資源物「拠点」", "name_en": "Drop-off Points (Batteries, Fluorescent Tubes, Cooking Oil)" },
+  { "id": "funen", "kind": "non-burnable", "name_ja": "燃えないごみ「その他不燃ごみ」", "name_en": "Non-burnable Waste (Other)" },
+  { "id": "umetate", "kind": "non-burnable", "name_ja": "燃えないごみ「埋立」", "name_en": "Non-burnable Waste (Landfill)" },
+  { "id": "sodai", "kind": "bulky", "accepts_large_items": true, "name_ja": "粗大", "name_en": "Bulky Waste" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "特定家電", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "konnan", "kind": "not-collected", "name_ja": "処理困難物", "name_en": "Items the City Cannot Process" }
+]

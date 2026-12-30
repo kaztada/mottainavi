@@ -1,0 +1,12 @@
+[
+  { "id": "moeru", "kind": "burnable", "name_ja": "もえるごみ", "name_en": "Burnable Waste" },
+  { "id": "moenai", "kind": "non-burnable", "name_ja": "もえないごみ", "name_en": "Non-burnable Waste" },
+  { "id": "pla", "kind": "plastic", "name_ja": "プラスチック製容器包装", "name_en": "Plastic Containers and Packaging" },
+  { "id": "kami", "kind": "paper", "name_ja": "紙製容器包装", "name_en": "Paper Containers and Packaging" },
+  { "id": "koshi", "kind": "paper", "name_ja": "古紙", "name_en": "Used Paper" },
+  { "id": "shigen", "kind": "recyclable", "name_ja": "資源ごみ(缶・びん・ペットボトル・紙パック)", "name_en": "Cans, Bottles, PET Bottles and Paper Cartons" },
+  { "id": "yugai", "kind": "hazardous", "name_ja": "有害ごみ", "name_en": "Hazardous Waste (Batteries, Spray Cans, Fluorescent Lamps)" },
+  { "id": "umetate", "kind": "other", "name_ja": "埋立ごみ", "name_en": "Landfill Waste" },
+  { "id": "sodai", "kind": "not-collected", "accepts_large_items": true, "name_ja": "粗大ごみ(持ち込み)", "name_en": "Bulky Waste (Self-delivery)" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "市で処理できないもの", "name_en": "Items the City Cannot Process" }
+]

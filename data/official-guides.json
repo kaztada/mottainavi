@@ -9065,33 +9065,6 @@
     },
     "source": "第2群の調査 2026-11-01"
   },
-  "noda-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "list",
-        "url": "https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000606.html",
-        "target": "html-page",
-        "document": "text-pdf",
-        "searchable": true,
-        "edition": {
-          "value": "2026-04-01",
-          "precision": "day"
-        },
-        "partial": true,
-        "document_url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/000/606/R08bunbetsu.pdf",
-        "document_link_text": "ごみ分別一覧（令和8年4月1日時点） （PDF 244.3 KB）",
-        "document_sha256": "5fe108fe36132b349cb3e7fca776349f4100a6b416ca5150da9dc74809134b79"
-      }
-    ],
-    "phone": {
-      "dept_ja": "環境部 清掃計画課",
-      "tel": "04-7123-1752",
-      "source_url": "https://www.city.noda.chiba.jp/kurashi/kankyo/gomi/1000606.html",
-      "checked_at": "2026-11-04"
-    },
-    "source": "第2群の調査 2026-11-01"
-  },
   "mobara-city": {
     "checked_at": "2026-11-15",
     "links": [
@@ -11992,16 +11965,6 @@
       "checked_at": "2026-11-20"
     },
     "source": "公式への導線 6段目 2026-11-20"
-  },
-  "kaga-city": {
-    "checked_at": "2026-11-19",
-    "phone": {
-      "dept_ja": "環境課生活環境グループ",
-      "tel": "0761-72-7885",
-      "source_url": "https://www.city.kaga.ishikawa.jp/soshiki/siminseikatu/kankyo/1/4/2159.html",
-      "checked_at": "2026-11-19"
-    },
-    "source": "公式への導線 5段目 2026-11-18"
   },
   "hakui-city": {
     "checked_at": "2026-11-20",
@@ -15255,32 +15218,6 @@
       "dept_ja": "環境部 ごみ資源循環課 清掃事業所",
       "tel": "0566-76-3053",
       "source_url": "https://www.city.anjo.aichi.jp/kurasu/gomi/gomidashi/gomidasu/index.html",
-      "checked_at": "2026-11-04"
-    },
-    "source": "第2群の調査 2026-11-01"
-  },
-  "nishio-city": {
-    "checked_at": "2026-11-04",
-    "links": [
-      {
-        "kind": "list",
-        "url": "https://www.city.nishio.aichi.jp/kurashi/gomi/1001393/1001864.html",
-        "target": "html-page",
-        "document": "text-pdf",
-        "searchable": true,
-        "edition": {
-          "value": "2026-04",
-          "precision": "month"
-        },
-        "document_url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/001/864/bunbetuhyou.2026.07.pdf",
-        "document_link_text": "50音順別家庭ごみの分け方・出し方 （PDF 2.2MB）",
-        "document_sha256": "5368bccbb169bb6d5f0f76936cc25419800d21f42e2d1bdce40f0671c0b70435"
-      }
-    ],
-    "phone": {
-      "dept_ja": "環境部 ごみ減量課",
-      "tel": "0563-65-3883",
-      "source_url": "https://www.city.nishio.aichi.jp/kurashi/gomi/1001393/1001864.html",
       "checked_at": "2026-11-04"
     },
     "source": "第2群の調査 2026-11-01"
@@ -20894,19 +20831,6 @@
     ],
     "source": "公式への導線 5段目 2026-11-18"
   },
-  "maniwa-city": {
-    "checked_at": "2026-11-19",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.city.maniwa.lg.jp/life/8/40/128/",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
-    "source": "公式への導線 5段目 2026-11-18"
-  },
   "mimasaka-city": {
     "checked_at": "2026-11-20",
     "links": [
@@ -21607,25 +21531,6 @@
     },
     "source": "公式への導線 4段目 2026-11-15"
   },
-  "nagato-city": {
-    "checked_at": "2026-11-20",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.city.nagato.yamaguchi.jp/life/8/4/",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
-    "phone": {
-      "dept_ja": "生活環境課 廃棄物対策班",
-      "tel": "0837-23-1249",
-      "source_url": "https://www.city.nagato.yamaguchi.jp/soshiki/8/1228.html",
-      "checked_at": "2026-11-20"
-    },
-    "source": "公式への導線 6段目 2026-11-20"
-  },
   "yanai-city": {
     "checked_at": "2026-11-20",
     "links": [
@@ -21657,16 +21562,6 @@
       "checked_at": "2026-11-20"
     },
     "source": "公式への導線 6段目 2026-11-20"
-  },
-  "sanyoonoda-city": {
-    "checked_at": "2026-11-19",
-    "phone": {
-      "dept_ja": "環境衛生センター",
-      "tel": "0836-83-3651",
-      "source_url": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html",
-      "checked_at": "2026-11-19"
-    },
-    "source": "公式への導線 5段目 2026-11-18"
   },
   "waki-town": {
     "checked_at": "2026-11-21",
@@ -21719,25 +21614,6 @@
       "dept_ja": "町民福祉課 環境係",
       "tel": "0820-52-5810",
       "source_url": "https://www.town.tabuse.lg.jp/soshiki/8/",
-      "checked_at": "2026-11-21"
-    },
-    "source": "公式への導線 8段目 2026-11-21"
-  },
-  "hirao-town": {
-    "checked_at": "2026-11-21",
-    "links": [
-      {
-        "kind": "top",
-        "url": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/index.html",
-        "target": "html-page",
-        "document": "html",
-        "searchable": false
-      }
-    ],
-    "phone": {
-      "dept_ja": "環境政策室",
-      "tel": "0820-56-7126",
-      "source_url": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/2891.html",
       "checked_at": "2026-11-21"
     },
     "source": "公式への導線 8段目 2026-11-21"

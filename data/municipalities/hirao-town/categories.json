@@ -1,0 +1,15 @@
+[
+  { "id": "moeru", "kind": "burnable", "name_ja": "燃えるごみ", "name_en": "Burnable Waste" },
+  { "id": "gareki", "kind": "non-burnable", "name_ja": "ガレキ類", "name_en": "Rubble, Glass and Ceramics (Non-burnable)" },
+  { "id": "kinzoku", "kind": "recyclable", "name_ja": "金属", "name_en": "Metals" },
+  { "id": "kan", "kind": "recyclable", "name_ja": "缶", "name_en": "Cans" },
+  { "id": "bin", "kind": "recyclable", "name_ja": "びん", "name_en": "Bottles" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "koshi", "kind": "paper", "name_ja": "古紙", "name_en": "Used Paper" },
+  { "id": "furugi", "kind": "paper", "name_ja": "古着", "name_en": "Used Clothes" },
+  { "id": "sodai-kanen", "kind": "not-collected", "accepts_large_items": true, "name_ja": "可燃性粗大ごみ(持ち込み)", "name_en": "Burnable Bulky Waste (Self-delivery)" },
+  { "id": "sodai-funen", "kind": "bulky", "accepts_large_items": true, "name_ja": "不燃性粗大ごみ", "name_en": "Non-burnable Bulky Waste" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "pc", "kind": "not-collected", "name_ja": "パソコンリサイクル", "name_en": "PC Recycling" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "収集・搬入不可", "name_en": "Items the Town Cannot Collect or Accept" }
+]

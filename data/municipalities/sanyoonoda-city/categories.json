@@ -1,0 +1,18 @@
+[
+  { "id": "moyaseru", "kind": "burnable", "name_ja": "燃やせるごみ", "name_en": "Burnable Waste" },
+  { "id": "moyasenai", "kind": "non-burnable", "name_ja": "燃やせないごみ", "name_en": "Non-burnable Waste" },
+  { "id": "ogata", "kind": "bulky", "accepts_large_items": true, "name_ja": "大型ごみ", "name_en": "Large-sized Waste" },
+  { "id": "koshi", "kind": "paper", "name_ja": "古紙類", "name_en": "Used Paper" },
+  { "id": "furugi", "kind": "paper", "name_ja": "古着・布類", "name_en": "Used Clothes and Cloth" },
+  { "id": "kan", "kind": "recyclable", "name_ja": "空かん", "name_en": "Empty Cans" },
+  { "id": "bin", "kind": "recyclable", "name_ja": "空びん", "name_en": "Empty Bottles" },
+  { "id": "pet", "kind": "recyclable", "name_ja": "ペットボトル", "name_en": "PET Bottles" },
+  { "id": "happou", "kind": "plastic", "name_ja": "発泡スチロール・白色トレイ", "name_en": "Styrofoam and White Trays" },
+  { "id": "kogata", "kind": "small-appliance", "name_ja": "使用済小型家電リサイクルボックス", "name_en": "Small Appliance Recycling Boxes" },
+  { "id": "denchi", "kind": "hazardous", "name_ja": "電池類回収ボックス", "name_en": "Battery Collection Boxes" },
+  { "id": "juden", "kind": "hazardous", "name_ja": "充電式電池等回収ボックス", "name_en": "Rechargeable Battery Collection Boxes" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "リサイクル家電", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "pc", "kind": "not-collected", "name_ja": "パソコン", "name_en": "PCs" },
+  { "id": "mochikomi", "kind": "not-collected", "name_ja": "環境衛生センターへ持ち込みのみ", "name_en": "Self-delivery to the Environmental Sanitation Center Only" },
+  { "id": "fuka", "kind": "not-collected", "name_ja": "市では収集不可", "name_en": "Items the City Does Not Collect" }
+]

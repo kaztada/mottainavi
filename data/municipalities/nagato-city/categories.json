@@ -1,0 +1,15 @@
+[
+  { "id": "moeru", "kind": "burnable", "name_ja": "燃えるごみ", "name_en": "Burnable Waste" },
+  { "id": "moenai", "kind": "non-burnable", "name_ja": "燃えないごみ", "name_en": "Non-burnable Waste" },
+  { "id": "denchi", "kind": "hazardous", "name_ja": "電池類", "name_en": "Batteries" },
+  { "id": "sodai", "kind": "non-burnable", "accepts_large_items": true, "name_ja": "粗大ごみ", "name_en": "Bulky Waste" },
+  { "id": "shigen", "kind": "recyclable", "name_ja": "資源ごみ(ビン・缶・ペットボトル)", "name_en": "Bottles, Cans and PET Bottles" },
+  { "id": "pla", "kind": "plastic", "name_ja": "プラスチック製容器包装類", "name_en": "Plastic Containers and Packaging" },
+  { "id": "kami", "kind": "paper", "name_ja": "紙製容器包装類", "name_en": "Paper Containers and Packaging" },
+  { "id": "koshi", "kind": "paper", "name_ja": "古紙・古着類", "name_en": "Used Paper and Clothes" },
+  { "id": "kyoten", "kind": "drop-off", "name_ja": "拠点回収", "name_en": "Drop-off Collection Points" },
+  { "id": "suigin", "kind": "drop-off", "name_ja": "生活環境課へ持参(水銀を使った製品)", "name_en": "Take to the Living Environment Division (Mercury Products)" },
+  { "id": "kaden", "kind": "not-collected", "name_ja": "家電リサイクル法対象", "name_en": "Home Appliances under the Recycling Law" },
+  { "id": "pc", "kind": "not-collected", "name_ja": "パソコン(メーカーへ引き渡し)", "name_en": "PCs (Return to Maker)" },
+  { "id": "konnan", "kind": "not-collected", "name_ja": "処理困難物", "name_en": "Items the City Cannot Process" }
+]

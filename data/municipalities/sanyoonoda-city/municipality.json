@@ -1,0 +1,14 @@
+{
+  "slug": "sanyoonoda-city",
+  "item_id_prefix": "syo",
+  "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/352161_howtotrush",
+  "source_type": "html-table",
+  "source_license": "CC BY(やまぐちオープンデータカタログのデータセットの登録。2026-12-30 確認)",
+  "source_attribution": "出典: 山陽小野田市「【山陽小野田市】ゴミの分別方法一覧」(50音順 ごみ分別早見表。やまぐちオープンデータカタログ https://yamaguchi-opendata.jp/ckan/dataset/352161_howtotrush 、CC BY)を加工して作成",
+  "source_attribution_en": "Source: Created by adapting \"Garbage Sorting Method List\" (【山陽小野田市】ゴミの分別方法一覧; the 50-sound sorting chart), Sanyo-Onoda City (Yamaguchi Open Data Catalog https://yamaguchi-opendata.jp/ckan/dataset/352161_howtotrush, CC BY)",
+  "sodai_apply_url": null,
+  "sodai_tel_landline": "0836-83-3651",
+  "sodai_tel_mobile": null,
+  "data_fetched_at": "2026-12-30",
+  "data_version": "20261230"
+}

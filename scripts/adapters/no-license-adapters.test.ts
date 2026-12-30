@@ -14,11 +14,13 @@ import { TAISHI_RULES, osakaTaishiTownAdapter } from "./osaka-taishi-town"
 import { parseTaishiXlsx } from "./osaka-taishi-town/parse"
 import { TAKARAZUKA_RULES, takarazukaCityAdapter } from "./takarazuka-city"
 import { normalizeTakarazukaName } from "./takarazuka-city/parse"
+import { NISHIO_RULES, nishioCityAdapter, nishioCityConfig } from "./nishio-city"
+import { NODA_RULES, nodaCityAdapter } from "./noda-city"
 import { TOYAMA_RULES, toyamaCityAdapter } from "./toyama-city"
 import { parseToyamaPage } from "./toyama-city/parse"
 
 /**
- * 利用条件の表記が無い5市町(docs/data-model.md「利用条件の表記が無い自治体」)。
+ * 利用条件の表記が無い7市町(docs/data-model.md「利用条件の表記が無い自治体」)。
  * 市の注意書きの文は写さず、品目名・区分と自分の言葉の文だけをコミットしている。
  * 原本(data/cache/raw/)はリポジトリに無いので、ここでは読み取りの形と、コミットした CSV の形を確かめる。
  */
@@ -28,6 +30,8 @@ const NAMES_ONLY: [StandardCsvAdapter, string, readonly OwnWordsRule[]][] = [
   [takarazukaCityAdapter, "282146", TAKARAZUKA_RULES],
   [hitachinakaCityAdapter, "082210", HITACHINAKA_RULES],
   [osakaTaishiTownAdapter, "273813", TAISHI_RULES],
+  [nodaCityAdapter, "122084", NODA_RULES],
+  [nishioCityAdapter, "232131", NISHIO_RULES],
 ]
 
 describe("コミットした品目名・区分だけの CSV", () => {
@@ -54,12 +58,23 @@ describe("規則の文は市の言い回しを写さない", () => {
     "takarazuka-city": ["電池を抜いてから小型不燃ごみに出してください", "ボタン電池回収ボックスへお願いします"],
     "hitachinaka-city": ["電池は外して資源物【使用済み乾電池】に出してください", "電極をテープで絶縁してから出してください"],
     "osaka-taishi-town": ["電池は抜いてから粗大ごみに出してください", "取り外した電池は役場窓口へお持ちください"],
+    "noda-city": ["残りを全部出してから穴を空けないで回収へ", "厚い紙などに包んで「刃物在中」と記す"],
+    "nishio-city": ["刃の部分は危ないので紙などに包むこと", "中身は使い切ること、穴は開けなくてよいです"],
   }
-  it.each(NAMES_ONLY.map(([a, , rules]) => [a.slug, rules] as const))("%s", (slug, rules) => {
+  const WITH_RULES = NAMES_ONLY.filter(([, , rules]) => rules.length > 0)
+  it.each(WITH_RULES.map(([a, , rules]) => [a.slug, rules] as const))("%s", (slug, rules) => {
     const city = SAMPLES[slug]
     const ours = city.map((n) => ownWordsNote(rules, n))
     for (const o of ours) expect(o).not.toBe("")
     expect(findCopiedPhrases(city, ours, 12)).toEqual([])
+  })
+})
+
+describe("西尾市: 電池・スプレー缶・ライターに注意文言がある", () => {
+  it.each(["乾電池", "モバイルバッテリー", "スプレー缶", "カセットボンベ", "ライター(使い捨て）", "花火", "包丁等の刃物"])("%s", (n) => {
+    const row = parseCsv(readFileSync(join(CACHE_DIR, "nishio-city.csv"), "utf-8")).find((r) => r[2] === n)
+    expect(row).toBeDefined()
+    expect(row?.[4] || nishioCityConfig.itemNotes?.[n]).toBeTruthy()
   })
 })
 

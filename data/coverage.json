@@ -16564,41 +16564,6 @@
       }
     ]
   },
-  "noda-city": {
-    "status": "no-data",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "データカタログの総当たり(2026-10-16)。品目別の分別データは見つからなかった"
-      },
-      {
-        "label": "市区町村のサイトの冊子(PDF など。オープンデータの表示なし)",
-        "url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/000/606/R08bunbetsu.pdf"
-      }
-    ],
-    "searched": [
-      {
-        "label": "BODIK(九州・関西などの市区町村のオープンデータカタログ)",
-        "url": "https://data.bodik.jp/"
-      },
-      {
-        "label": "search.ckan.jp(国内の CKAN 37サイトの横断検索)",
-        "url": "https://search.ckan.jp/"
-      },
-      {
-        "label": "e-Gov データポータル(国の CKAN)",
-        "url": "https://data.e-gov.go.jp/"
-      },
-      {
-        "label": "千葉県オープンデータサイト",
-        "url": "https://opendata.pref.chiba.lg.jp/"
-      },
-      {
-        "label": "市区町村のサイト(オープンデータ・ごみの分別のページ)",
-        "url": "https://www.city.noda.chiba.jp/_res/projects/default_project/_page_/001/000/606/R08bunbetsu.pdf"
-      }
-    ]
-  },
   "mobara-city": {
     "status": "no-data",
     "checked_at": "2026-10-16",
@@ -21330,21 +21295,6 @@
         "url": "https://ckan.opendata.pref.ishikawa.lg.jp/"
       }
     ]
-  },
-  "kaga-city": {
-    "status": "candidate",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "ごみ分別品目一覧(ishikawa)",
-        "url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/172065_gomibunbetu"
-      },
-      {
-        "label": "ファイル",
-        "url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/aa49d3bf-3f95-4a55-9fb2-eee75be1f438/resource/5704ec35-a26c-474a-a722-0cdcdb27f22d/download/172065_gomibunbetu_202303.csv"
-      }
-    ],
-    "note": "総当たり 2026-10-16: csv・1607行・データの基準日 2023・カタログの更新日 2025-09-26・ライセンスの登録 cc-by"
   },
   "hakui-city": {
     "status": "no-data",
@@ -27233,41 +27183,6 @@
       {
         "label": "市区町村のサイト(オープンデータ・ごみの分別のページ)",
         "url": "https://www.city.anjo.aichi.jp/kurasu/gomi/gomidashi/gomidasu/index.html"
-      }
-    ]
-  },
-  "nishio-city": {
-    "status": "no-data",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "データカタログの総当たり(2026-10-16)。品目別の分別データは見つからなかった"
-      },
-      {
-        "label": "市区町村のサイトの冊子(PDF など。オープンデータの表示なし)",
-        "url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/001/864/bunbetuhyou.2026.07.pdf"
-      }
-    ],
-    "searched": [
-      {
-        "label": "BODIK(九州・関西などの市区町村のオープンデータカタログ)",
-        "url": "https://data.bodik.jp/"
-      },
-      {
-        "label": "search.ckan.jp(国内の CKAN 37サイトの横断検索)",
-        "url": "https://search.ckan.jp/"
-      },
-      {
-        "label": "e-Gov データポータル(国の CKAN)",
-        "url": "https://data.e-gov.go.jp/"
-      },
-      {
-        "label": "愛知県オープンデータカタログ・eあいちオープンデータカタログ",
-        "url": "https://www.e-aichi.jp/opendata_catalog/index.html"
-      },
-      {
-        "label": "市区町村のサイト(オープンデータ・ごみの分別のページ)",
-        "url": "https://www.city.nishio.aichi.jp/_res/projects/default_project/_page_/001/001/864/bunbetuhyou.2026.07.pdf"
       }
     ]
   },
@@ -35211,29 +35126,6 @@
       }
     ]
   },
-  "maniwa-city": {
-    "status": "candidate",
-    "checked_at": "2026-10-20",
-    "evidence": [
-      {
-        "label": "市のオープンデータ『ごみ収集関連データ』のごみの分別一覧(Excel・822品目・CC BY・2025-02-25)",
-        "url": "https://www.city.maniwa.lg.jp/soshiki/14/1801.html"
-      },
-      {
-        "label": "ごみの分別一覧 Excel 本体",
-        "url": "https://www.city.maniwa.lg.jp/uploaded/attachment/35511.xlsx"
-      },
-      {
-        "label": "県のカタログの『ごみの分別一覧』は古い URL(2018年のまま)で 404。データは市のサイトの新しい場所にある",
-        "url": "https://www.okayama-opendata.jp/datasets/2898"
-      },
-      {
-        "label": "令和8年度のごみ収集日程及び家庭ごみ分別表(市のごみの案内。更新日 2026-04-01)",
-        "url": "https://www.city.maniwa.lg.jp/soshiki/171/98300.html"
-      }
-    ],
-    "note": "調べ直し 2026-10-20: 市の Excel(822品目・CC BY・2025-02-25)がある。標準形式ではなく、ふりがながセルに混ざる。危険物の区分は市の 2025-05 の PDF・2026-04 のページと一致するが、カセットボンベの穴あけの指示だけ PDF とデータで違う。モバイルバッテリー・スマートフォンの品目なし。全件の区分の照合と粗大ごみの手数料は未確認(次の照合 第5弾の候補)"
-  },
   "mimasaka-city": {
     "status": "no-data",
     "checked_at": "2026-10-16",
@@ -36310,21 +36202,6 @@
       }
     ]
   },
-  "nagato-city": {
-    "status": "candidate",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "【長門市】ゴミの分別方法一覧(search-ckan-jp)",
-        "url": "https://yamaguchi-opendata.jp/ckan/dataset/seikatsu1"
-      },
-      {
-        "label": "ファイル",
-        "url": "https://www.city.nagato.yamaguchi.jp/uploaded/attachment/33909.pdf"
-      }
-    ],
-    "note": "総当たり 2026-10-16: pdf・0行・データの基準日 不明・カタログの更新日 2025-11-05・ライセンスの登録 cc-by"
-  },
   "yanai-city": {
     "status": "candidate",
     "checked_at": "2026-10-16",
@@ -36354,21 +36231,6 @@
       }
     ],
     "note": "総当たり 2026-10-16: pdf・0行・データの基準日 不明・カタログの更新日 2024-02-21・ライセンスの登録 notspecified(登録からは確かめられない。原文を確かめる)"
-  },
-  "sanyoonoda-city": {
-    "status": "candidate",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "【山陽小野田市】ゴミの分別方法一覧(search-ckan-jp)",
-        "url": "https://yamaguchi-opendata.jp/ckan/dataset/352161_howtotrush"
-      },
-      {
-        "label": "ファイル",
-        "url": "https://www.city.sanyo-onoda.lg.jp/soshiki/14/howtotrash3104.html"
-      }
-    ],
-    "note": "総当たり 2026-10-16: pdf・0行・データの基準日 不明・カタログの更新日 2025-03-13・ライセンスの登録 cc-by。第7弾の見送り(2026-10-26): 品目の一覧は PDF だけ。第2群(書き起こし)の候補"
   },
   "waki-town": {
     "status": "license",
@@ -36448,21 +36310,6 @@
         "url": "https://data.e-gov.go.jp/"
       }
     ]
-  },
-  "hirao-town": {
-    "status": "candidate",
-    "checked_at": "2026-10-16",
-    "evidence": [
-      {
-        "label": "【平生町】ゴミの分別方法一覧(search-ckan-jp)",
-        "url": "https://yamaguchi-opendata.jp/ckan/dataset/353442_garbage_separation"
-      },
-      {
-        "label": "ファイル",
-        "url": "https://www.town.hirao.lg.jp/soshiki/kankyo/gomi/seikatsu/teiki_shushu/2891.html"
-      }
-    ],
-    "note": "総当たり 2026-10-16: pdf・0行・データの基準日 不明・カタログの更新日 2025-02-12・ライセンスの登録 cc-by。第7弾の見送り(2026-10-26): 品目の一覧は PDF だけ。第2群(書き起こし)の候補"
   },
   "abu-town": {
     "status": "no-data",

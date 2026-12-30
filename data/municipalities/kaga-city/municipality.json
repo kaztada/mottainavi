@@ -1,0 +1,14 @@
+{
+  "slug": "kaga-city",
+  "item_id_prefix": "kag",
+  "source_url": "https://ckan.opendata.pref.ishikawa.lg.jp/dataset/172065_gomibunbetu",
+  "source_type": "opendata-csv",
+  "source_license": "CC BY(石川県オープンデータカタログのデータセットの登録。2026-12-30 確認)",
+  "source_attribution": "出典: 加賀市「ごみ分別品目一覧(令和5年3月現在)」(石川県オープンデータカタログ https://ckan.opendata.pref.ishikawa.lg.jp/dataset/172065_gomibunbetu 、CC BY)を加工して作成",
+  "source_attribution_en": "Source: Created by adapting \"Garbage Sorting Item List (as of March 2023)\" (ごみ分別品目一覧), Kaga City (Ishikawa Prefecture Open Data Catalog https://ckan.opendata.pref.ishikawa.lg.jp/dataset/172065_gomibunbetu, CC BY)",
+  "sodai_apply_url": null,
+  "sodai_tel_landline": "0761-73-5600",
+  "sodai_tel_mobile": null,
+  "data_fetched_at": "2026-12-30",
+  "data_version": "20261230"
+}

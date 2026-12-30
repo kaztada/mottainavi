@@ -1,0 +1,14 @@
+{
+  "slug": "nishio-city",
+  "item_id_prefix": "nso",
+  "source_url": "https://www.city.nishio.aichi.jp/kurashi/gomi/1001393/1001864.html",
+  "source_type": "opendata-pdf",
+  "source_license": "表記なし(サイトポリシーに転載・利用の禁止の記載なし・2026-12-20 確認。サイトポリシー: https://www.city.nishio.aichi.jp/about/index.html)",
+  "source_attribution": "出典: 西尾市「50音順別家庭ごみの分け方・出し方」(https://www.city.nishio.aichi.jp/kurashi/gomi/1001393/1001864.html)を参照して作成。品目名と区分のみ掲載しています。注意書きは、市の案内をもとにもったいナビが書いたものです。",
+  "source_attribution_en": "Source: Created with reference to \"How to Sort and Put Out Household Waste (in Japanese syllabary order)\" (50音順別家庭ごみの分け方・出し方), Nishio City (https://www.city.nishio.aichi.jp/kurashi/gomi/1001393/1001864.html). Only item names and categories are listed. The notes were written by Mottainavi based on the city's guidance.",
+  "sodai_apply_url": null,
+  "sodai_tel_landline": null,
+  "sodai_tel_mobile": null,
+  "data_fetched_at": "2026-12-30",
+  "data_version": "20261230"
+}
