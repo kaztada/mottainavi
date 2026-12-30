@@ -3,7 +3,6 @@
 import Link from "next/link"
 import {
   BatteryWarning,
-  ChevronDown,
   ChevronLeft,
   FileText,
   House,
@@ -31,7 +30,7 @@ import { CHANGE_MUNICIPALITY_HREF } from "@/lib/municipality-storage"
 import type { ReuseCategory } from "@/lib/schemas"
 import { LangToggle } from "./LangToggle"
 import { RememberMunicipality } from "./RememberMunicipality"
-import { ReuseOptionCard } from "./ReuseOptionCard"
+import { ReuseExplorer } from "./ReuseExplorer"
 
 type Link_ = { slug: string; name_ja: string; name_en: string }
 
@@ -176,32 +175,11 @@ export function UnsupportedShell({
           <p className="mt-1">{t("battery.body", { kind })}</p>
         </section>
 
-        {reuseCategories.length > 0 && (
-          <details className="group rounded-2xl border border-border bg-card p-5 text-sm leading-relaxed">
-            <summary className="flex cursor-pointer list-none items-center justify-between gap-2 font-bold">
-              <span>{t("unsupported.reuseHeading")}</span>
-              <ChevronDown
-                className="size-4 shrink-0 transition-transform group-open:rotate-180"
-                aria-hidden
-              />
-            </summary>
-            <p className="mt-2 text-muted">{t("unsupported.reuseIntro")}</p>
-            <div className="mt-3 flex flex-col gap-4">
-              {reuseCategories.map((rc) => (
-                <div key={rc.id}>
-                  <h3 className="mb-2 text-xs font-medium text-muted">
-                    {lang === "en" ? rc.label_en : rc.label_ja}
-                  </h3>
-                  <div className="flex flex-col gap-2">
-                    {rc.options.map((o) => (
-                      <ReuseOptionCard key={o.title_ja} option={o} />
-                    ))}
-                  </div>
-                </div>
-              ))}
-            </div>
-          </details>
-        )}
+        <ReuseExplorer
+          categories={reuseCategories}
+          intro={t("reuse.introNational")}
+          initialOpenId="furniture"
+        />
 
         <section>
           <h2 className="mb-2.5 text-sm text-muted">

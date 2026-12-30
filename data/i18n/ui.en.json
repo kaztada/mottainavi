@@ -1,6 +1,6 @@
 {
   "app.title": "🌱 Mottainavi",
-  "app.tagline": "How to let go of things in {municipality} — disposal rules and reuse options",
+  "app.tagline": "Letting go of things in {municipality} — how to dispose of them, and what else you could do first",
   "search.placeholder": "Search items (e.g. sofa)",
   "search.ariaLabel": "Search by item name",
   "search.clear": "Clear search",
@@ -127,8 +127,6 @@
   "guides.disclaimer": "We confirmed on {date} that these are {municipality}'s official guides. Mottainavi is unofficial and has not checked what the linked pages say. Follow {municipality}'s guidance on how to put out waste. If a link does not work, look for it from {municipality}'s official website.",
   "battery.heading": "Batteries and products with batteries",
   "battery.body": "How to put them out differs by municipality. Do not mix them into burnable waste — check your municipality's guidance.",
-  "unsupported.reuseHeading": "Before throwing things away, there are other options (nationwide)",
-  "unsupported.reuseIntro": "These options work wherever you live. What is accepted, and any fees, differ by shop or group.",
   "item.loading": "Loading…",
   "item.notFound": "We couldn't find this item.",
   "item.notFoundHint": "The link may have changed or the item may have been removed. Try searching again.",
@@ -144,5 +142,14 @@
   "about.coverageStatus.no-data": "No usable open data found",
   "about.coverageStatus.unsurveyed": "Not yet surveyed",
   "item.tel": "Apply by phone",
-  "item.telSingleNote": "{tel} (Reception Center)"
+  "item.telSingleNote": "{tel} (Reception Center)",
+  "item.toDisposal": "No longer usable? See how to dispose of it ↓",
+  "reuse.introCity": "For things that still work. Tap a type to see options you can use in {municipality}.",
+  "reuse.introNational": "These options work wherever you live. Tap a type to see them.",
+  "reuse.note": "What is accepted, and any fees, differ by shop or group.",
+  "reuse.type.give": "Give away",
+  "reuse.type.resale": "Sell",
+  "reuse.type.donation": "Donate",
+  "reuse.type.official": "Collection points",
+  "select.reuseHint": "For things that still work, you will see options like these too."
 }

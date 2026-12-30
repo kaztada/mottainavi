@@ -1,7 +1,7 @@
 [
   {
     "id": "clothing",
-    "label_ja": "衣類・ファッション",
+    "label_ja": "衣類",
     "label_en": "Clothing & Fashion",
     "options": [
       {
@@ -584,7 +584,7 @@
   },
   {
     "id": "returnable",
-    "label_ja": "リターナブル容器",
+    "label_ja": "返せるびん",
     "label_en": "Returnable Containers",
     "options": [
       {

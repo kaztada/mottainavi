@@ -126,6 +126,30 @@ export function SelectShell({
       </header>
 
       <main className="flex flex-1 flex-col gap-6">
+        {/* 手放す選択肢もあることを、最初の画面で伝える(screens.md §9) */}
+        <div className="rounded-2xl bg-accent-soft px-4 py-3.5">
+          <ul className="flex flex-wrap gap-x-4 gap-y-1 text-sm font-medium">
+            {(
+              [
+                ["give", "🤝"],
+                ["resale", "💰"],
+                ["donation", "🎁"],
+                ["official", "♻️"],
+              ] as const
+            ).map(([type, emoji]) => (
+              <li key={type}>
+                <span aria-hidden className="mr-1">
+                  {emoji}
+                </span>
+                {t(`reuse.type.${type}`)}
+              </li>
+            ))}
+          </ul>
+          <p className="mt-1 text-sm text-foreground/80">
+            {t("select.reuseHint")}
+          </p>
+        </div>
+
         <section className="flex flex-col gap-3">
           <h2 className="text-base font-bold">{t("select.heading")}</h2>
           <PostalLookup version={postalVersion} />

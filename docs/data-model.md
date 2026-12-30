@@ -119,7 +119,7 @@ data/
 [
   {
     "id": "clothing",
-    "label_ja": "衣類・ファッション",
+    "label_ja": "衣類",
     "label_en": "Clothing & Fashion",
     "options": [
       {
@@ -172,7 +172,7 @@ data/
   { "id": "instruments", "label_ja": "楽器", "label_en": "Musical Instruments", "options": [
       { "type": "resale", "title_ja": "楽器店の買取・下取り", "title_en": "Instrument shop trade-in", "desc_ja": "楽器は循環市場が成熟。捨てるのは最後の手段に。", "url": null, "effort": "medium", "money": "earn" }
   ]},
-  { "id": "returnable", "label_ja": "リターナブル容器", "label_en": "Returnable Containers", "options": [
+  { "id": "returnable", "label_ja": "返せるびん", "label_en": "Returnable Containers", "options": [
       { "type": "official", "title_ja": "購入店・販売店へ返却", "title_en": "Return to the retailer", "desc_ja": "ビールびん・一升びんは再使用(リユース)されます。", "url": null, "effort": "low", "money": "free" }
   ]}
 ]

@@ -1,7 +1,7 @@
 "use client"
 
 import Link from "next/link"
-import type { Category, Municipality } from "@/lib/schemas"
+import type { Category, Municipality, ReuseCategory } from "@/lib/schemas"
 import { useLang, useT } from "@/lib/i18n"
 import { LangToggle } from "./LangToggle"
 import { MunicipalitySwitch } from "./MunicipalitySwitch"
@@ -13,9 +13,12 @@ import { SourceNote } from "./SourceNote"
 export function HomeShell({
   categories,
   municipality,
+  reuseCategories,
 }: {
   categories: Category[]
   municipality: Municipality
+  /** この自治体で出してよい手放し導線(全国共通+この自治体だけのもの) */
+  reuseCategories: ReuseCategory[]
 }) {
   const { lang } = useLang()
   const t = useT()
@@ -42,7 +45,11 @@ export function HomeShell({
       </header>
 
       <main className="flex-1">
-        <SearchSection categories={categories} municipality={municipality} />
+        <SearchSection
+          categories={categories}
+          municipality={municipality}
+          reuseCategories={reuseCategories}
+        />
       </main>
 
       <footer className="mt-10 border-t border-border pt-4">
