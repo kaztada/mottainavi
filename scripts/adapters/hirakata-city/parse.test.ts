@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest"
 import categories from "../../../data/municipalities/hirakata-city/categories.json"
 import {
   CATEGORY_NAME,
+  EXCEPTION_FIRST_PREFIX,
   LABEL_TO_ID,
   OFFICIAL_LINK,
   feeFromLabel,
@@ -47,7 +48,7 @@ describe("buildNote", () => {
         `＊サイズ判断品目\n${exception}`
       )
       expect(note).toBe(
-        `＊サイズ判断品目\n${exception}\n上の条件で一般ごみに出せるもの以外は、サイズで判断します: 幅・奥行き・高さが1メートル未満は粗ごみ(無料)、1辺が1メートル以上は大型ごみ(有料)。どちらも粗大ごみ予約センターへの申込みが必要です。`
+        `＊サイズ判断品目\n${exception}\n${EXCEPTION_FIRST_PREFIX}幅・奥行き・高さが1メートル未満は粗ごみ(無料)、1辺が1メートル以上は大型ごみ(有料)。どちらも粗大ごみ予約センターへの申込みが必要です。`
       )
     }
   })

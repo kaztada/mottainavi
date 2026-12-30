@@ -32,9 +32,12 @@ export interface PostalMatch {
 /**
  * 入力 → 7桁の半角数字。7桁にならなければ null。
  * 全角数字・ハイフン(各種)・〒・空白は受け付ける。
+ * 丸数字や上付きの数字は受け付けない(NFKC で数字に変えると、打ったつもりのない番号になるため)。
  */
 export function normalizePostalCode(input: string): string | null {
-  const half = input.normalize("NFKC").replace(/[〒\s\-‐‑‒–—―−ー]/g, "")
+  const half = input
+    .replace(/[０-９]/g, (c) => String.fromCharCode(c.charCodeAt(0) - 0xfee0))
+    .replace(/[〒〶\s\-‐‑‒–—―−ー－ｰ﹣]/g, "")
   return /^\d{7}$/.test(half) ? half : null
 }
 

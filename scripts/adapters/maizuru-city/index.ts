@@ -86,27 +86,44 @@ export const maizuruCityConfig: StandardCsvConfig = {
     "畳（スタイロ以外）": `※もったいナビ注: ${RULEBOOK_NAME}では、清掃事務所に直接搬入できるのは「構成素材が全て自然素材のもの」と案内されています。集積所には出せません。`,
     // 市のデータの注意点は「電池など動力付きは埋立てごみ」だけ。区分が可燃なので、埋立ごみの区分の説明(電池の注意)が付かない
     ぬいぐるみ: `※もったいナビ注: 電池で動くぬいぐるみは、電池を外して本体を埋立ごみへ、外した電池は有害ごみへ出します。充電池や電池を本体から取り外せないものは、埋立ごみではなく「有害ごみ」です(市の小型家電の出し方の案内)。${ASK}`,
-    "ハードディスク付属品（電池が取り外せないもの）": `※もったいナビ注: 市のデータには、この品目名で「埋立ごみ」と「有害ごみ」の2つの行がありますが、市の案内では、充電池や電池が本体から取り外せない小型家電は「有害ごみ」なので、「有害ごみ」だけを表示しています。公共施設の使用済み小型家電の回収ボックスに出すこともできます。電池を取り外せるものは、電池を外して本体を埋立ごみへ、外した電池は有害ごみへ。${ASK}`,
+    "ハードディスク付属品（電池が取り外せないもの）": `※もったいナビ注: 市のデータには、この品目名で「埋立ごみ」と「有害ごみ」の2つの行がありますが、市の案内では、充電池や電池が本体から取り外せない小型家電は「有害ごみ」なので、「有害ごみ」だけを表示しています。電池を取り外せないものは、公共施設の使用済み小型家電の回収ボックスにも入れられません。電池を取り外せるものは、電池を外して本体を埋立ごみか回収ボックスへ、外した電池は有害ごみへ。${ASK}`,
   },
 }
 
 /**
- * 出し先として見せない行(品目名 → 区分の表記)。市のデータの行のうち、品目名そのものと市の案内に反するもの。
+ * 出し先として見せない行(品目名 → 除く区分・その注意点・残す区分)。市のデータの行のうち、品目名そのものと市の案内に反するもの。
  * 「ハードディスク付属品（電池が取り外せないもの）」には埋立ごみの行もあり、注記を添えても
  * 「埋立ごみ」のカードが選択肢に残る。埋立ごみに混ざると収集車で発火するおそれがあるので、カードを出さない。
  */
-export const HIDDEN_ROWS: Record<string, string> = {
-  "ハードディスク付属品（電池が取り外せないもの）": "埋立ごみ",
+export const HIDDEN_ROWS: Record<
+  string,
+  { label: string; note: string; keep: string }
+> = {
+  "ハードディスク付属品（電池が取り外せないもの）": {
+    label: "埋立ごみ",
+    // 市の注意点の原文。変わったら、見せない判断を見直す
+    note: "電池が取り外せないものは有害ごみ。※埋立ごみとしても出せますが、使用済小型家電として公共施設に回収ボックスを設置しています。リサイクルにご協力ください。",
+    keep: "有害ごみ",
+  },
 }
 
-/** HIDDEN_ROWS の行を除く。行が見つからない・除くと出し先が無くなるときは、市がデータを直した可能性があるので止める */
+/**
+ * HIDDEN_ROWS の行を除く。除く行の注意点が確かめたときの原文と違う、残る区分が想定と違う、のどちらでも、
+ * 市がデータを直した可能性があるので止める
+ */
 export function dropHiddenRows(items: RawItem[]): RawItem[] {
   const rest = new Map(Object.entries(HIDDEN_ROWS))
   const result = items.map((item) => {
-    const label = rest.get(item.name_ja)
-    if (label === undefined) return item
-    const rows = item.rows.filter((r) => r.category_label !== label)
-    if (rows.length === item.rows.length || rows.length === 0) return item
+    const hidden = rest.get(item.name_ja)
+    if (!hidden) return item
+    const dropped = item.rows.filter((r) => r.category_label === hidden.label)
+    const rows = item.rows.filter((r) => r.category_label !== hidden.label)
+    const asExpected =
+      dropped.length === 1 &&
+      (dropped[0].note ?? "").split("\n").at(-1) === hidden.note &&
+      rows.length === 1 &&
+      rows[0].category_label === hidden.keep
+    if (!asExpected) return item
     rest.delete(item.name_ja)
     return { ...item, rows }
   })

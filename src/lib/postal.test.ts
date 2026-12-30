@@ -21,6 +21,11 @@ describe("normalizePostalCode", () => {
     expect(normalizePostalCode("53000012")).toBeNull()
     expect(normalizePostalCode("530-000a")).toBeNull()
     expect(normalizePostalCode("大阪市")).toBeNull()
+    expect(normalizePostalCode(" ".repeat(13) + "53000012")).toBeNull()
+  })
+  it("丸数字・上付きの数字は数字とみなさない", () => {
+    expect(normalizePostalCode("530-000¹")).toBeNull()
+    expect(normalizePostalCode("⑩0-0001")).toBeNull()
   })
 })
 

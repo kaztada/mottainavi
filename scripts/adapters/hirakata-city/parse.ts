@@ -5,6 +5,7 @@ import {
   EXCEPTION_FIRST,
   EXCEPTION_FIRST_PREFIX,
   GUIDE_ALREADY_SAID,
+  ITEM_NOTES,
   OFFICIAL_LINK,
   SAME_AS_CATEGORY,
   feeFromLabel,
@@ -151,10 +152,32 @@ export function rowsToRawItems(rows: HirakataRow[]): RawItem[] {
   return [...byName.values()]
 }
 
+/** 市の案内で補う注記を、1枚目のカードの先頭に足す。品目が見つからなければ止める(市が名前を変えた可能性) */
+export function addItemNotes(items: RawItem[]): RawItem[] {
+  const names = new Set(items.map((i) => i.name_ja))
+  const missing = Object.keys(ITEM_NOTES).filter((n) => !names.has(n))
+  if (missing.length > 0)
+    throw new Error(
+      `枚方市: ITEM_NOTES の品目がデータにありません: ${missing.join(", ")}`
+    )
+  return items.map((item) => {
+    const itemNote = ITEM_NOTES[item.name_ja]
+    if (!itemNote) return item
+    return {
+      ...item,
+      rows: item.rows.map((r, i) =>
+        i === 0
+          ? { ...r, note: [itemNote, r.note].filter(Boolean).join("\n") }
+          : r
+      ),
+    }
+  })
+}
+
 /** fetchSource が返す JSON 文字列 → 生レコード */
 export function parseHirakataJson(source: string): RawItem[] {
   const rows = JSON.parse(source) as HirakataRow[]
   if (!Array.isArray(rows))
     throw new Error("枚方市データの形式が想定と違います")
-  return rowsToRawItems(rows)
+  return addItemNotes(rowsToRawItems(rows))
 }
