@@ -1,6 +1,6 @@
 {
   "municipality_id": "kudamatsu-city",
-  "generated_at": "2026-10-31T17:33:22.392Z",
+  "generated_at": "2026-12-30T08:09:19.766Z",
   "source_url": "https://yamaguchi-opendata.jp/ckan/dataset/352071_garbage_separation",
   "item_count": 1474,
   "items": [
@@ -3251,7 +3251,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Warm-air heater (kerosene-fueled, electric-powered)"
     },
     {
@@ -3973,7 +3973,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Gas heater"
     },
     {
@@ -7114,7 +7114,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Fluorescent light fixture (not the tube itself)"
     },
     {
@@ -11561,7 +11561,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Heater (kerosene stove, electric stove)"
     },
     {
@@ -12365,7 +12365,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Kerosene heater / kerosene fan heater"
     },
     {
@@ -12382,7 +12382,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Kerosene pump (automatic)"
     },
     {
@@ -16127,7 +16127,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Kerosene pump (electric)"
     },
     {
@@ -19738,7 +19738,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Fan heater"
     },
     {
@@ -22599,7 +22599,7 @@
         }
       ],
       "sodai_fee_yen": null,
-      "reuse_category": "small-appliance",
+      "reuse_category": null,
       "name_en": "Pump (kerosene pump; electric)"
     },
     {

@@ -25,6 +25,9 @@ const orderOf = (id: string) =>
  * 「種類から見る手放し方」の入口(screens.md §3・§10)。
  * 品目を検索する前でも、手放す選択肢があることに気づけるようにする。
  * 種類を押すとその場で選択肢が開き、もう一度押すと閉じる。
+ * 中身は全部 HTML に入れておき、閉じている種類は CSS の hidden クラスで隠す
+ * (hidden 属性は Tailwind の !important が勝ち、下の noscript で開けない)。JavaScript が動かないときは、
+ * 押せないボタンを隠して全部の種類を出す(読めなくなる選択肢を作らない)。
  */
 export function ReuseExplorer({
   categories,
@@ -43,7 +46,6 @@ export function ReuseExplorer({
   const [openId, setOpenId] = useState<string | null>(initialOpenId)
   const open = categories.find((c) => c.id === openId)
   const headingId = `${baseId}-heading`
-  const panelId = `${baseId}-panel`
 
   if (categories.length === 0) return null
   const sorted = [...categories].sort((a, b) => orderOf(a.id) - orderOf(b.id))
@@ -57,7 +59,10 @@ export function ReuseExplorer({
         {t("item.reuseHeading")}
       </h2>
       <p className="mt-1 text-sm leading-relaxed text-foreground/80">{intro}</p>
-      <div className="mt-3 flex flex-wrap gap-2">
+      <noscript>
+        <style>{`[data-reuse-buttons]{display:none!important}[data-reuse-panel]{display:block!important}`}</style>
+      </noscript>
+      <div data-reuse-buttons className="mt-3 flex flex-wrap gap-2">
         {sorted.map((c) => {
           const selected = c.id === open?.id
           return (
@@ -65,7 +70,7 @@ export function ReuseExplorer({
               key={c.id}
               type="button"
               aria-expanded={selected}
-              aria-controls={selected ? panelId : undefined}
+              aria-controls={`${baseId}-${c.id}`}
               onClick={() => setOpenId(selected ? null : c.id)}
               className={`min-h-11 rounded-full border px-4 text-sm ${
                 selected
@@ -83,16 +88,33 @@ export function ReuseExplorer({
           )
         })}
       </div>
-      {open && (
-        <div id={panelId} className="mt-3 flex flex-col gap-2.5">
-          {open.options.map((o) => (
-            <ReuseOptionCard key={o.title_ja} option={o} />
-          ))}
-          <p className="text-xs leading-relaxed text-foreground/80">
-            {t("reuse.note")}
-          </p>
+      {sorted.map((c) => (
+        <div
+          key={c.id}
+          id={`${baseId}-${c.id}`}
+          role="group"
+          aria-labelledby={`${baseId}-${c.id}-heading`}
+          data-reuse-panel
+          className={c.id === open?.id ? "mt-4" : "mt-4 hidden"}
+        >
+          <h3
+            id={`${baseId}-${c.id}-heading`}
+            className="text-sm font-bold"
+          >
+            {t("reuse.panelHeading", {
+              category: lang === "en" ? c.label_en : c.label_ja,
+            })}
+          </h3>
+          <div className="mt-2 flex flex-col gap-2.5">
+            {c.options.map((o) => (
+              <ReuseOptionCard key={o.title_ja} option={o} />
+            ))}
+          </div>
         </div>
-      )}
+      ))}
+      <p className="mt-3 text-xs leading-relaxed text-foreground/80">
+        {t("reuse.note")}
+      </p>
     </section>
   )
 }

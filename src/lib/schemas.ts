@@ -164,7 +164,8 @@ export const ReuseOptionSchema = z.object({
   desc_en: z.string().min(1),
   url: z.string().url().nullable(),
   effort: z.enum(["low", "medium", "high"]),
-  money: z.enum(["free", "earn", "cost"]),
+  /** varies = 条件によって無料にも有料にもなる(本文に条件を書く) */
+  money: z.enum(["free", "earn", "cost", "varies"]),
   /** 指定があればその自治体でのみ表示(自治体の公式回収など)。無ければ全国共通 */
   municipality_id: SlugSchema.optional(),
 })

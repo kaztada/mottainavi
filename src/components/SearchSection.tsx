@@ -220,13 +220,16 @@ export function SearchSection({
       {/* S1: チップと区分一覧(未入力・未フィルタ時のみ) */}
       {list === null && !loadingSearch && (
         <>
-          <ReuseExplorer
-            categories={reuseCategories}
-            intro={t("reuse.introCity", {
-              municipality:
-                lang === "en" ? municipality.name_en : municipality.name_ja,
-            })}
-          />
+          {/* 打ち始めたらすぐ隠す(検索はデバウンスを待つので、rawQuery で見る) */}
+          {!rawQuery.trim() && (
+            <ReuseExplorer
+              categories={reuseCategories}
+              intro={t("reuse.introCity", {
+                municipality:
+                  lang === "en" ? municipality.name_en : municipality.name_ja,
+              })}
+            />
+          )}
 
           <section>
             <h2 className="mb-2.5 text-sm text-muted">{t("search.popular")}</h2>

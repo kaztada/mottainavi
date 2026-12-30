@@ -14,7 +14,7 @@
   "search.clearFilter": "Clear",
   "item.back": "Back to search",
   "item.reuseHeading": "♻️ Before you toss it",
-  "item.reuseIntro": "If it's still usable, here are some other options",
+  "item.reuseIntro": "If it's still usable, someone else might be glad to have it.",
   "item.disposalHeading": "🗑 How to dispose in {municipality}",
   "item.officialLink": "Official page for this category ↗",
   "item.noteTemplate": "Follow the rules for this category. See the official page (Japanese) for details.",
@@ -34,6 +34,7 @@
   "tags.money.free": "Cost: free",
   "tags.money.earn": "Money: you might earn",
   "tags.money.cost": "Cost: paid",
+  "tags.money.varies": "Cost: depends",
   "footer.checkOfficial": "ⓘ For the latest and accurate information, check the official {municipality} website",
   "footer.officialPage": "Official page ↗",
   "footer.unofficial": "ⓘ This is an unofficial tool.",
@@ -144,12 +145,13 @@
   "item.tel": "Apply by phone",
   "item.telSingleNote": "{tel} (Reception Center)",
   "item.toDisposal": "No longer usable? See how to dispose of it ↓",
-  "reuse.introCity": "For things that still work. Tap a type to see options you can use in {municipality}.",
+  "reuse.introCity": "Tap a type to see options you can use in {municipality}, for things that still work and things that can be recycled.",
   "reuse.introNational": "These options work wherever you live. Tap a type to see them.",
-  "reuse.note": "What is accepted, and any fees, differ by shop or group.",
+  "reuse.note": "What is accepted, and any fees, differ by municipality, shop or group. Check their guidance first.",
+  "reuse.panelHeading": "Options for {category}",
   "reuse.type.give": "Give away",
   "reuse.type.resale": "Sell",
   "reuse.type.donation": "Donate",
   "reuse.type.official": "Collection points",
-  "select.reuseHint": "For things that still work, you will see options like these too."
+  "select.reuseHint": "Options like these too, for things that still work or can be recycled."
 }

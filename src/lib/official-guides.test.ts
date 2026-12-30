@@ -287,10 +287,10 @@ describe("画面の文言", () => {
   it("導線・電池・手放すの文言が日英そろっている", () => {
     const ja = ui("ja")
     const en = ui("en")
-    const keys = Object.keys(ja).filter((k) => /^(guides|battery)\.|^unsupported\.reuse/.test(k))
+    const keys = Object.keys(ja).filter((k) => /^(guides|battery)\.|^reuse\./.test(k))
     expect(keys.length).toBeGreaterThan(20)
     for (const k of keys) expect(k in en, k).toBe(true)
-    for (const k of Object.keys(en).filter((k) => /^(guides|battery)\./.test(k))) expect(k in ja, k).toBe(true)
+    for (const k of Object.keys(en).filter((k) => /^(guides|battery|reuse)\./.test(k))) expect(k in ja, k).toBe(true)
     for (const kind of GUIDE_KINDS) expect(ja[`guides.kind.${kind}`]).toBeTruthy()
     for (const doc of GUIDE_DOCUMENTS) expect(ja[`guides.doc.${doc}`]).toBeTruthy()
     expect(ja["guides.doc.top"]).toBeTruthy()
