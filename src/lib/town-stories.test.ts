@@ -1,6 +1,12 @@
 import { readFileSync } from "node:fs"
 import { describe, expect, it } from "vitest"
-import { getCategories, getRegistry, getTownCard, getTownStories } from "./data"
+import {
+  getCategories,
+  getRegistry,
+  getSupportedEntries,
+  getTownCard,
+  getTownStories,
+} from "./data"
 import {
   TownFeaturesFileSchema,
   TownStoriesFileSchema,
@@ -21,8 +27,28 @@ describe("まちの特徴と事例のデータ", () => {
   })
 
   it("根拠の区分がなくなったら止まる", () => {
-    const f = { ...features["osaka-city"], category_ids: ["nakunatta"] }
+    const f = { ...features["osaka-city"], categories: { nakunatta: "なくなった区分" } }
     expect(() => check(stories, { "osaka-city": f })).toThrow("nakunatta")
+  })
+
+  it("根拠の区分の名前が変わったら止まる", () => {
+    const f = { ...features["osaka-city"], categories: { kyoten: "別の名前" } }
+    expect(() => check(stories, { "osaka-city": f })).toThrow("別の名前")
+  })
+
+  it("対応済みの自治体には、特徴の文がある(書かないと決めた自治体だけ、ここに並べる)", () => {
+    const withoutFeature: string[] = []
+    const missing = getSupportedEntries()
+      .map((e) => e.slug)
+      .filter((slug) => !features[slug])
+    expect(missing).toEqual(withoutFeature)
+  })
+
+  it("未来の確認日と、英語の欄の日本語を拒否する", () => {
+    const parse = (s: unknown) => TownStoriesFileSchema.safeParse([s]).success
+    expect(parse(stories[0])).toBe(true)
+    expect(parse({ ...stories[0], checked_at: "2099-12-31" })).toBe(false)
+    expect(parse({ ...stories[0], en: stories[0].ja })).toBe(false)
   })
 
   it("未対応の自治体の特徴・知らない事例・知らない街を拒否する", () => {

@@ -11,12 +11,24 @@ import type { PublicTownStory } from "@/lib/town-stories"
 import { LangToggle } from "./LangToggle"
 
 /** ほかの街の事例(screens.md §14)。取り組みの紹介で、分別の答えではないことを最初に伝える */
-export function StoriesShell({ stories }: { stories: PublicTownStory[] }) {
+export function StoriesShell({
+  stories,
+  supportedSlugs,
+}: {
+  stories: PublicTownStory[]
+  /** 検索のある(対応済みの)自治体。戻り先の言葉を選ぶのに使う */
+  supportedSlugs: string[]
+}) {
   const { lang } = useLang()
   const t = useT()
-  // 選んだ自治体があれば、その検索へ戻る(無ければ自治体の選択へ)。保存値は端末にしか無いので表示後に読む
+  // 選んだ自治体があれば、そのページへ戻る(無ければ自治体の選択へ)。保存値は端末にしか無いので表示後に読む
   const [slug, setSlug] = useState<string | null>(null)
   useEffect(() => setSlug(readMunicipality()), [])
+  const backKey = !slug
+    ? "stories.backSelect"
+    : supportedSlugs.includes(slug)
+      ? "stories.back"
+      : "stories.backTown"
   return (
     <div className="mx-auto flex min-h-screen max-w-[640px] flex-col px-5 py-6">
       <nav className="mb-4 flex items-center justify-between">
@@ -25,7 +37,7 @@ export function StoriesShell({ stories }: { stories: PublicTownStory[] }) {
           className="inline-flex items-center gap-0.5 py-2 pr-3 text-sm text-accent-strong"
         >
           <ChevronLeft className="size-4" aria-hidden />
-          {t(slug ? "stories.back" : "stories.backSelect")}
+          {t(backKey)}
         </Link>
         <LangToggle />
       </nav>
@@ -77,7 +89,8 @@ export function StoriesShell({ stories }: { stories: PublicTownStory[] }) {
               <p className="mt-1 text-xs text-muted">
                 {t("stories.checked", {
                   date: formatCheckedAt(s.checked_at, lang),
-                })}
+                })}{" "}
+                {t("stories.itemNote")}
               </p>
             </article>
           ))}

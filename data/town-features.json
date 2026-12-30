@@ -1,481 +1,475 @@
 {
   "osaka-city": {
-    "category_ids": [
-      "kyoten",
-      "kogata-kaden-takuhai"
-    ],
+    "categories": {
+      "kyoten": "拠点回収",
+      "kogata-kaden-takuhai": "小型家電リサイクル回収(宅配便)"
+    },
     "story": "kamikatsu",
-    "ja": "まだ使えるマタニティウェアやベビー服・子ども服は、市が回収して、ほしい人に渡せるように展示しています。小型家電には、宅配便(有料)で出す方法もあります。",
-    "en": "The city takes back maternity, baby and children's clothes that can still be used and displays them for others to take. Small appliances can also be sent by courier (for a fee)."
+    "ja": "まだ使えるマタニティウェアやベビー服・子ども服は、市が回収して、ほしい人に渡せるように展示しています。電気ポットやトースターなど、宅配便(有料)で回収してもらえる小型家電もあります。",
+    "en": "The city takes back maternity, baby and children's clothes that can still be used and displays them for others to take. Some small appliances, such as electric kettles and toasters, can be sent by courier (for a fee)."
   },
   "yokohama-city": {
-    "category_ids": [
-      "kinzoku",
-      "plastic"
-    ],
+    "categories": {
+      "kinzoku": "小さな金属類"
+    },
     "story": "osaki",
-    "ja": "フライパンや安全ピンのような金属は「小さな金属類」として、プラスチックは「プラスチック資源」として、それぞれ分けて集めています。",
-    "en": "Small metal things, such as pans and safety pins, have a category of their own, and so do plastics."
+    "ja": "「小さな金属類」という区分があります。安全ピンや、取っ手を除いて30cm未満のフライパンなどを、ほかのごみと分けて集めています。",
+    "en": "There is a category for small metal items, such as safety pins and frying pans under 30 cm (not counting the handle)."
   },
   "higashiosaka-city": {
-    "category_ids": [
-      "kyoryokuten"
-    ],
+    "categories": {
+      "kyoryokuten": "回収協力店・回収ボックス"
+    },
     "story": "kamikatsu",
     "ja": "使い終わった食用油には、協力店などの「回収スポット」に持っていくという出し方があります。",
     "en": "Used cooking oil can be taken to collection spots, such as cooperating shops."
   },
   "hirakata-city": {
-    "category_ids": [
-      "kan-bin",
-      "kami"
-    ],
+    "categories": {
+      "kan-bin": "空き缶・びん・ガラス類"
+    },
     "story": "osaki",
-    "ja": "空き缶やびんは板ガラスなどのガラス類と一緒に、紙は紙類として集めています。同じ「ガラス」でも、街によって行き先が違います。",
-    "en": "Cans and bottles are collected together with other glass, and paper has its own category. Where glass goes differs from town to town."
+    "ja": "飲み物の空き缶やびんは、「空き缶・びん・ガラス類」というひとつの区分です。街によっては別々に集めるものが、ここでは一緒です。",
+    "en": "Drink cans and bottles share one category here. Some other towns collect them separately."
   },
   "kawachinagano-city": {
-    "category_ids": [
-      "haiyu",
-      "kinzoku"
-    ],
+    "categories": {
+      "haiyu": "廃油回収",
+      "kinzoku": "資源ごみ(小型金属)"
+    },
     "story": "kamikatsu",
-    "ja": "天ぷら油などの食用油に「廃油回収」という出し方があります。小さな金属も「資源ごみ(小型金属)」として分けています。",
-    "en": "Cooking oil has its own collection, and small metal items are sorted as recyclables."
+    "ja": "食用油に「廃油回収」という出し方があります。フライパンややかんなどは「資源ごみ(小型金属)」として分けています。",
+    "en": "Cooking oil has its own collection. Frying pans, kettles and similar items are sorted as small-metal recyclables."
   },
   "hiratsuka-city": {
-    "category_ids": [
-      "haiyu",
-      "sentei"
-    ],
+    "categories": {
+      "haiyu": "廃食用油(資源再生物)",
+      "sentei": "剪定枝(無料の各戸収集)"
+    },
     "story": "kamikatsu",
     "ja": "天ぷら油は、ペットボトルに入れて資源として出せます。庭の枝は、電話で申し込むと無料で取りに来てくれます。",
-    "en": "Cooking oil can go out as a recyclable, in a plastic bottle. Garden branches are picked up free if you phone ahead."
+    "en": "Cooking oil can go out as a recyclable, in a PET bottle. Garden branches are picked up free if you phone ahead."
   },
   "kagoshima-city": {
-    "category_ids": [
-      "kinzoku",
-      "irui"
-    ],
+    "categories": {
+      "kinzoku": "金属類",
+      "irui": "衣類"
+    },
     "story": "osaki",
-    "ja": "「金属類」という区分があって、アイロンやアイスピックなども、ほかのごみと分けて集めています。衣類にも、専用の区分があります。",
-    "en": "There is a category just for metals, including irons and ice picks, and another for clothes."
+    "ja": "「金属類」と「衣類」に、それぞれ専用の区分があります。",
+    "en": "Metals and clothes each have a category of their own."
   },
   "okinawa-city": {
-    "category_ids": [
-      "kusaki"
-    ],
+    "categories": {
+      "kusaki": "資源ごみ(草木)"
+    },
     "story": "kyoto",
-    "ja": "庭の枝や落ち葉は「資源ごみ(草木)」。燃やすごみではなく、資源の仲間です。",
-    "en": "Branches and fallen leaves count as recyclables here, not as burnable waste."
+    "ja": "庭の枝や落ち葉は「資源ごみ(草木)」。燃やすごみではなく、資源の仲間です。一度に出せる量には決まりがあります。",
+    "en": "Branches and fallen leaves count as recyclables here, not as burnable waste. There is a limit on how much can go out at once."
   },
   "sukagawa-city": {
-    "category_ids": [
-      "shigen1",
-      "shigen2"
-    ],
+    "categories": {
+      "shigen1": "資源物①(びん・金属類)",
+      "shigen2": "資源物②(ペットボトル・プラスチック・古紙)"
+    },
     "story": "osaki",
-    "ja": "資源物は大きく2つ。びん・金属類の「①」と、ペットボトル・プラスチック・古紙の「②」に分けています。",
-    "en": "Recyclables come in two groups: bottles and metals, then PET bottles, plastics and paper."
+    "ja": "資源物の区分が2つあります。びん・金属類の「①」と、ペットボトル・プラスチック・古紙の「②」です。",
+    "en": "There are two recyclable categories: one for bottles and metals, and one for PET bottles, plastics and paper."
   },
   "nagahama-city": {
-    "category_ids": [
-      "happo"
-    ],
+    "categories": {
+      "happo": "資源ごみ(発泡スチロール)"
+    },
     "story": "kameoka",
-    "ja": "発泡スチロールに、専用の区分があります。白いものだけでなく、色や柄のついた発泡スチロールも出せます(有色の食品トレーは別の区分です)。",
-    "en": "Styrofoam has its own category, and coloured or patterned pieces are fine too (coloured food trays go elsewhere)."
+    "ja": "発泡スチロールに、専用の区分があります。汚れのないものなら、色や柄のついた発泡スチロールも出せます(有色の食品トレーは別の区分です)。",
+    "en": "Styrofoam has its own category. Clean pieces are fine even when coloured or patterned (coloured food trays go elsewhere)."
   },
   "fukuoka-city": {
-    "category_ids": [
-      "koshi"
-    ],
+    "categories": {
+      "koshi": "古紙"
+    },
     "story": "osaki",
     "ja": "古紙は「段ボール」「新聞紙」「雑がみ」に分けて、地域の集団回収や回収拠点に出します。",
     "en": "Paper is split into cardboard, newspaper and mixed paper, then taken to community collections or drop-off points."
   },
   "maizuru-city": {
-    "category_ids": [
-      "bin"
-    ],
+    "categories": {
+      "bin": "食用びん類"
+    },
     "story": "osaki",
-    "ja": "食用びんは、透明・茶色・その他の3つの色に分けて、専用のコンテナに入れます。",
-    "en": "Food and drink bottles are sorted into three colours: clear, brown and other."
+    "ja": "食用びんは、乳白色のものを除いて、透明・茶色・その他の3つの色に分けています。",
+    "en": "Food and drink bottles, except milky-white ones, are sorted into three colours: clear, brown and other."
   },
   "kanazawa-city": {
-    "category_ids": [
-      "furon",
-      "kinzoku"
-    ],
+    "categories": {
+      "furon": "資源(フロン回収製品)"
+    },
     "story": "osaki",
-    "ja": "除湿機やウォーターサーバーなど、フロンを使った製品に専用の区分があります。金属や小型家電も、埋立ごみとは分けています。",
-    "en": "Products that contain fluorocarbons, such as dehumidifiers, have their own category. Metals and small appliances are kept apart from landfill waste."
+    "ja": "フロンを使った除湿機など、対象の製品に専用の資源回収があります。出すときは、そのことが分かるように表示します。",
+    "en": "Certain products that contain fluorocarbons, such as some dehumidifiers, have their own recycling collection. They must be labelled when put out."
   },
   "yamaga-city": {
-    "category_ids": [
-      "ikibin"
-    ],
+    "categories": {
+      "ikibin": "生きびん"
+    },
     "story": "kamikatsu",
-    "ja": "ビールびんや一升びんは「生きびん」。くり返し使われるびんとして、ほかのびんと分けています。",
-    "en": "Beer and large sake bottles are called \"living bottles\": they get used again, so they are kept apart from other glass."
+    "ja": "ビールびんや、茶色・緑色の一升びんは「生きびん」。くり返し使われるびんとして、ほかのびんと分けています。",
+    "en": "Beer bottles and large brown or green sake bottles are called \"living bottles\": they get used again, so they are kept apart from other glass."
   },
   "setagaya-ku": {
-    "category_ids": [
-      "kyoten"
-    ],
+    "categories": {
+      "kyoten": "拠点回収"
+    },
     "story": "kamikatsu",
-    "ja": "食用油や衣類などに「拠点回収」という出し方があります。区の施設などに持っていきます。",
-    "en": "Cooking oil, clothes and other things can be taken to drop-off points, such as ward facilities."
+    "ja": "食用油や衣類などに「拠点回収」という出し方があります。場所と日にちは、品目ごとに決まっています。",
+    "en": "Cooking oil, clothes and some other things can be taken to collection points. The place and day depend on the item."
   },
   "hofu-city": {
-    "category_ids": [
-      "kami-yoki",
-      "kami-pack",
-      "zatsugami"
-    ],
+    "categories": {
+      "kami-yoki": "紙製容器包装",
+      "kami-pack": "紙パック",
+      "zatsugami": "古紙類(雑がみ)"
+    },
     "story": "osaki",
-    "ja": "お菓子の箱などの「紙製容器包装」を、紙パックや雑がみと分けて集めています。紙の分け方が細かい街です。",
-    "en": "Paper packaging, such as snack boxes, is kept apart from cartons and mixed paper."
+    "ja": "お菓子の箱などの「紙製容器包装」に専用の区分があり、内側が白い紙パックや、雑がみとは分けています。紙の分け方が細かい街です。",
+    "en": "Paper packaging, such as snack boxes, has its own category, apart from white-lined drink cartons and mixed paper."
   },
   "shunan-city": {
-    "category_ids": [
-      "sonota-pla",
-      "yoki-pla"
-    ],
+    "categories": {
+      "sonota-pla": "その他プラスチック",
+      "yoki-pla": "容器包装プラスチック"
+    },
     "story": "kameoka",
-    "ja": "プラスチックは2つに分けています。袋や容器などの「容器包装」と、植木鉢のような「その他」です。",
-    "en": "Plastics come in two groups: packaging, and other items such as plant pots."
+    "ja": "プラスチック製の「容器包装」と、植木鉢などのプラスチック製品に、別々の区分があります。電池の入った製品は、また別です。",
+    "en": "Plastic packaging and plastic products, such as plant pots, have separate categories. Products with batteries go elsewhere."
   },
   "oshu-city": {
-    "category_ids": [
-      "recycle"
-    ],
+    "categories": {
+      "recycle": "リサイクル(資源)"
+    },
     "story": "osaki",
-    "ja": "資源は、持ってきた袋から出して、種類ごとのコンテナやネットに直接入れます。缶もアルミとスチールに分けます。",
-    "en": "Recyclables come out of the bag and go straight into a container or net for each type. Even cans are split into aluminium and steel."
+    "ja": "資源は、持ってきた袋から出して、種類ごとのコンテナやネットに直接入れます。洗った飲み物の缶も、アルミとスチールに分けます。",
+    "en": "Recyclables come out of the bag and go straight into a container or net for each type. Even rinsed drink cans are split into aluminium and steel."
   },
   "koganei-city": {
-    "category_ids": [
-      "edaki",
-      "kinzoku"
-    ],
+    "categories": {
+      "edaki": "枝木・雑草類・落ち葉"
+    },
     "story": "kyoto",
-    "ja": "庭の枝や雑草、落ち葉に専用の区分があり、無料で出せます。金属も、燃やさないごみと分けています。",
-    "en": "Branches, weeds and fallen leaves have their own free category. Metals are kept apart from non-burnable waste."
+    "ja": "庭の枝木や雑草、落ち葉に、専用の区分があります。大きさや袋の決まりを守ると、燃やすごみとは別に集めてもらえます。",
+    "en": "Garden branches, weeds and fallen leaves have their own category, apart from burnable waste, with rules on size and bags."
   },
   "niigata-city": {
-    "category_ids": [
-      "edaha",
-      "bin"
-    ],
+    "categories": {
+      "edaha": "枝葉・草",
+      "bin": "飲食用・化粧品びん"
+    },
     "story": "kyoto",
-    "ja": "庭の「枝葉・草」に専用の区分があります(冬の1月・2月はお休み)。食べ物や飲み物のびんと一緒に、化粧品のびんも集めています。",
-    "en": "Garden branches, leaves and grass have their own category (it rests in January and February). Cosmetics bottles are collected along with food and drink bottles."
+    "ja": "庭の「枝葉・草」に専用の区分があります(冬の1月・2月はお休み)。化粧品のガラスびんも、割れていなければ、飲み物や食べ物のびんと一緒に集めています。",
+    "en": "Garden branches, leaves and grass have their own category (it rests in January and February). Unbroken glass cosmetics bottles are collected along with food and drink bottles."
   },
   "hachioji-city": {
-    "category_ids": [
-      "furugi",
-      "zasshi"
-    ],
+    "categories": {
+      "furugi": "古着・古布",
+      "shinbun": "新聞・チラシ",
+      "zasshi": "雑誌・雑紙",
+      "danboru": "ダンボール",
+      "kamipack": "紙パック"
+    },
     "story": "kamikatsu",
     "ja": "古着・古布は、ボタンやファスナーを付けたまま出せます。紙は、新聞、雑誌・雑紙、ダンボール、紙パックに分けています。",
     "en": "Old clothes can go out with buttons and zips still on. Paper is split into newspaper, magazines and mixed paper, cardboard, and cartons."
   },
   "tottori-city": {
-    "category_ids": [
-      "pla"
-    ],
+    "categories": {
+      "pla": "プラスチックごみ"
+    },
     "story": "kameoka",
-    "ja": "プラスチックは、容器も、植木鉢やおもちゃのような製品も、まとめて「プラスチックごみ」です(金属が付いたものは別)。",
-    "en": "Plastic containers and plastic products, such as plant pots and toys, go together (unless metal is attached)."
+    "ja": "プラスチック製の容器と、植木鉢などのプラスチックだけでできた製品を、同じ「プラスチックごみ」で集めています。電池や金属の付いたものは別です。",
+    "en": "Plastic containers and products made only of plastic, such as plant pots, share one category. Anything with batteries or metal goes elsewhere."
   },
   "ichinomiya-city": {
-    "category_ids": [
-      "chonai"
-    ],
+    "categories": {
+      "chonai": "町内回収資源"
+    },
     "story": "kamikatsu",
-    "ja": "紙や布、びんは「町内回収資源」。地区ごとに月1回、町内会やPTAなどが回収場所を開いています。",
-    "en": "Paper, cloth and bottles are gathered once a month at spots run by neighbourhood groups and school PTAs."
+    "ja": "紙や布、対象のガラスびんなどは「町内回収資源」。地区ごとに月1回、町内会やPTAなどが回収場所を開いています。",
+    "en": "Paper, cloth and certain glass bottles are gathered once a month at spots run by neighbourhood groups and school PTAs."
   },
   "hiroshima-city": {
-    "category_ids": [
-      "sonota-pla",
-      "recycle-pla"
-    ],
+    "categories": {
+      "sonota-pla": "その他プラ",
+      "recycle-pla": "リサイクルプラ(容器包装プラスチック)"
+    },
     "story": "kameoka",
-    "ja": "プラスチックは2つに分けています。容器や包装の「リサイクルプラ」と、それ以外の「その他プラ」です。",
-    "en": "Plastics come in two groups: packaging for recycling, and other plastics."
+    "ja": "容器や包装の「リサイクルプラ」のほかに、印鑑などのための「その他プラ」という区分があります。機械の部品が入ったおもちゃなどは別です。",
+    "en": "Besides plastic packaging for recycling, there is a category for other plastics, such as name stamps. Toys with mechanical parts go elsewhere."
   },
   "nakano-ku": {
-    "category_ids": [
-      "oil",
-      "furugi"
-    ],
+    "categories": {
+      "oil": "食用油(拠点回収)"
+    },
     "story": "kamikatsu",
-    "ja": "天ぷら油やサラダ油は、期限切れの未使用品も、区の窓口などで回収しています。古着や古布は、地域の集団回収へ。",
-    "en": "Vegetable cooking oil, even unopened and out of date, is accepted at ward counters and other points. Old clothes go to community collections."
+    "ja": "植物性の食用油は、使ったあとのものも、期限切れの未使用品も、区役所などの決まった窓口で回収しています(びんのままでは出せません)。",
+    "en": "Vegetable cooking oil, used or out of date, is accepted at certain ward counters and other points (not in glass bottles)."
   },
   "iwaki-city": {
-    "category_ids": [
-      "seihin-pura",
-      "yoki-pura"
-    ],
+    "categories": {
+      "seihin-pura": "製品プラスチック",
+      "yoki-pura": "容器包装プラスチック"
+    },
     "story": "kameoka",
-    "ja": "プラスチックは2つに分けています。容器や包装と、アクリル板などの「製品プラスチック」です。",
-    "en": "Plastics come in two groups: packaging, and products such as acrylic sheets."
+    "ja": "プラスチック製の容器や包装のほかに、「製品プラスチック」という区分があります。プラスチックだけでできた硬い製品が対象で、電池の入った製品は別です。",
+    "en": "Besides plastic packaging, there is a category for hard products made only of plastic. Products with batteries go elsewhere."
   },
   "fukui-city": {
-    "category_ids": [
-      "kami"
-    ],
+    "categories": {
+      "kami": "ダンボール・紙製容器・紙パック"
+    },
     "story": "osaki",
-    "ja": "福井・美山地域では、段ボール・紙製容器と紙パックを、それぞれ分けてしばって出します。",
-    "en": "In the Fukui and Miyama areas, cardboard and paper packaging are tied up separately from cartons."
+    "ja": "福井・美山地域では、段ボール・紙製容器と、紙パックを、別々に紙ひもでしばって出します。",
+    "en": "In the Fukui and Miyama areas, cardboard and paper packaging are tied with paper string, separately from cartons."
   },
   "ube-city": {
-    "category_ids": [
-      "kami",
-      "koshi"
-    ],
+    "categories": {
+      "kami": "紙製容器包装",
+      "koshi": "古紙(新聞・雑誌・段ボール)"
+    },
     "story": "osaki",
-    "ja": "お菓子の箱や紙袋などの「紙製容器包装」を、新聞や雑誌などの古紙と分けて集めています。",
-    "en": "Paper packaging, such as snack boxes and bags, is kept apart from newspapers and magazines."
+    "ja": "お菓子の箱などの「紙製容器包装」に専用の区分があり、新聞や雑誌などの古紙とは分けています。",
+    "en": "Paper packaging, such as snack boxes, has its own category, apart from newspapers and magazines."
   },
   "inazawa-city": {
-    "category_ids": [
-      "umou",
-      "abura"
-    ],
+    "categories": {
+      "umou": "羽毛ふとん(環境センターで回収)",
+      "abura": "油(食用)(拠点回収)"
+    },
     "story": "kamikatsu",
-    "ja": "羽毛ふとんは、環境センターで回収しています。食用油には「拠点回収」という出し方もあります。",
-    "en": "Down futons are taken back at the environment centre, and cooking oil can go to drop-off points."
+    "ja": "羽毛ふとんは、環境センターで回収しています。植物性の食用油にも「拠点回収」という出し方があります。",
+    "en": "Down futons are taken back at the environment centre, and vegetable cooking oil can go to drop-off points."
   },
   "zama-city": {
-    "category_ids": [
-      "abura",
-      "kusaki"
-    ],
+    "categories": {
+      "abura": "廃食用油",
+      "kusaki": "草木類"
+    },
     "story": "kyoto",
-    "ja": "食用油は、キャップ付きのペットボトルに入れて資源の日に。落ち葉や枝は、燃やすごみと同じ日に、別のトラックで集めています。",
-    "en": "Cooking oil goes out on a recycling day in a screw-cap plastic bottle. Leaves and branches go out on burnable day, but a separate truck collects them."
+    "ja": "植物性の食用油は、スクリューキャップ式のペットボトルに入れて、缶やビン、紙と同じ日に出せます。落ち葉や枝は、燃やすごみと同じ日に、別のトラックで集めています。",
+    "en": "Vegetable cooking oil goes out in a screw-cap PET bottle on the same day as cans, bottles and paper. Leaves and branches go out on burnable day, but a separate truck collects them."
   },
   "takamatsu-city": {
-    "category_ids": [
-      "kami"
-    ],
+    "categories": {
+      "kami": "紙・布"
+    },
     "story": "osaki",
     "ja": "紙と布は、同じ日に、分けて出します。新聞・雑誌・段ボールも、種類ごとにしばります。",
     "en": "Paper and cloth go out on the same day but separately, with newspapers, magazines and cardboard tied by type."
   },
   "sabae-city": {
-    "category_ids": [
-      "shiro-tray",
-      "oil"
-    ],
+    "categories": {
+      "shiro-tray": "白トレー",
+      "oil": "廃食用油(天ぷら油)"
+    },
     "story": "kameoka",
-    "ja": "白い食品トレーに専用の区分があり、色付きのトレーとは分けています。天ぷら油も、地区ごとの回収日に出せます。",
-    "en": "White food trays have their own category, apart from coloured ones. Cooking oil is collected on set days in each district."
+    "ja": "きれいな白い発泡スチロールの食品トレーに専用の区分があり、色付きのトレーとは分けています。天ぷら油も、地区ごとの回収日に出せます。",
+    "en": "Clean white styrofoam food trays have their own category, apart from coloured ones. Cooking oil is collected on set days in each district."
   },
   "echizen-city": {
-    "category_ids": [
-      "stockyard"
-    ],
+    "categories": {
+      "stockyard": "ストックヤード(持込み)"
+    },
     "story": "kamikatsu",
-    "ja": "金属や電気製品、自転車、古紙などを無料で持ち込める「ストックヤード」があります。",
-    "en": "There is a \"stockyard\" where people can bring metals, appliances, bicycles and paper free of charge."
+    "ja": "古紙や、対象の金属製品などを無料で持ち込める「ストックヤード」があります。電気製品や自転車には、受け入れの条件があります。",
+    "en": "There is a \"stockyard\" where people can bring paper and certain metal items free of charge. Conditions apply to appliances and bicycles."
   },
   "fukui-ikeda-town": {
-    "category_ids": [
-      "nama"
-    ],
+    "categories": {
+      "nama": "生ごみ(食Uターン)"
+    },
     "story": "kamikatsu",
-    "ja": "生ごみを「食Uターン」という町の事業で集めています。水を切って新聞紙に包み、指定の紙袋に入れて出します。",
-    "en": "Food scraps are collected through a town project called \"Shoku U-turn\" (food U-turn), in designated paper bags."
+    "ja": "生ごみを「食Uターン」という町の事業で、ほかのごみと分けて集めています。水を切って、指定の紙袋で出します。",
+    "en": "Food scraps are collected separately through a town project called \"Shoku U-turn\" (food U-turn), drained and in designated paper bags."
   },
   "natori-city": {
-    "category_ids": [
-      "setomono",
-      "garasu"
-    ],
+    "categories": {
+      "setomono": "せともの類",
+      "garasu": "ガラスくず類"
+    },
     "story": "osaki",
-    "ja": "お皿や急須などの「せともの類」に、専用のコンテナがあります。ガラスくずとも分けています。",
-    "en": "Plates, teapots and other pottery have their own container, apart from broken glass."
+    "ja": "陶器のお皿や急須などの「せともの類」に、専用のコンテナがあります。ガラスくずとも分けています。",
+    "en": "Ceramic plates, teapots and other pottery have their own container, apart from glass."
   },
   "hakusan-city": {
-    "category_ids": [
-      "furugi",
-      "zasshi"
-    ],
+    "categories": {
+      "furugi": "古着・布類"
+    },
     "story": "kamikatsu",
-    "ja": "古着・布類に専用の区分があり、地区の資源ごみの日か、拠点回収の場所に出せます。",
-    "en": "Old clothes and cloth have their own category, for the local recycling day or a drop-off point."
+    "ja": "まだ使える古着・布類に専用の区分があり、地区の資源ごみの日のほか、拠点回収の場所でも集めています。",
+    "en": "Reusable old clothes and cloth have their own category, collected on local recycling days and at drop-off points."
   },
   "higashiyamato-city": {
-    "category_ids": [
-      "nuno"
-    ],
+    "categories": {
+      "nuno": "布類"
+    },
     "story": "kamikatsu",
     "ja": "布類は、雨にぬれるとリユースできなくなるので、雨の日はお休みして次の収集日に出します。",
     "en": "Cloth cannot be reused once it gets wet, so on rainy days people wait for the next collection."
   },
   "iruma-city": {
-    "category_ids": [
-      "pla"
-    ],
+    "categories": {
+      "pla": "資源ごみ(プラスチック・ビニール類)"
+    },
     "story": "kameoka",
-    "ja": "プラスチックだけでできた一辺50cm未満のものは、容器も製品も、資源ごみとして集めています。",
-    "en": "Items under 50 cm made only of plastic are collected as recyclables, packaging and products alike."
+    "ja": "プラスチックだけでできた一辺50cm未満のものは、容器も製品も、原則として資源ごみです。電池の入ったものや、汚れの落ちないものなどは別です。",
+    "en": "As a rule, items under 50 cm made only of plastic are recyclables, packaging and products alike. Items with batteries or dirt that won't come off are among the exceptions."
   },
   "tottori-nanbu-town": {
-    "category_ids": [
-      "saibin",
-      "pla"
-    ],
+    "categories": {
+      "saibin": "再利用ビン",
+      "pla": "軟プラ類"
+    },
     "story": "kamikatsu",
-    "ja": "大手メーカーのビールびんは「再利用ビン」として、ほかのびんと分けています。はさみで切れる軟らかいプラスチックにも「軟プラ類」という区分があります。",
-    "en": "Beer bottles from the major Japanese brewers are kept apart for reuse. Soft plastic that scissors can cut has its own category too."
+    "ja": "国内大手4社のビールびんは「再利用ビン」として、ほかのびんと分けています。はさみで切れる軟らかいプラスチックにも「軟プラ類」という区分があります。",
+    "en": "Beer bottles from the four major Japanese brewers are kept apart for reuse. Soft plastic that scissors can cut has its own category too."
   },
   "gosen-city": {
-    "category_ids": [
-      "ireba",
-      "furugi"
-    ],
+    "categories": {
+      "ireba": "入れ歯リサイクル",
+      "furugi": "古着"
+    },
     "story": "kamikatsu",
     "ja": "役所や支所に「入れ歯回収ボックス」があります。古着にも、専用の収集日があります。",
     "en": "City offices have a collection box for old dentures. Old clothes have their own collection day."
   },
   "kanie-town": {
-    "category_ids": [
-      "shigen"
-    ],
+    "categories": {
+      "shigen": "資源ごみ"
+    },
     "story": "osaki",
-    "ja": "資源ごみの置き場には色分けがあって、びんは黄色のかご、かん・金属類は青色のかごに入れます。",
-    "en": "Recycling spots are colour-coded: bottles in the yellow basket, cans and metals in the blue one."
+    "ja": "資源ごみの置き場は色分けされています。洗ったびんは黄色のかご、洗った飲み物の缶は青色のかご。スプレー缶などは、また別の場所です。",
+    "en": "Recycling spots are colour-coded: rinsed bottles in the yellow basket, rinsed drink cans in the blue one. Spray cans and gas canisters go in a separate net."
   },
   "komatsushima-city": {
-    "category_ids": [
-      "zatsugami"
-    ],
+    "categories": {
+      "zatsugami": "雑誌類(雑がみ)"
+    },
     "story": "osaki",
-    "ja": "お菓子の箱や紙袋、内側が白い紙パックは「雑がみ」として、雑誌と一緒に束ねて出します。",
-    "en": "Snack boxes, paper bags and white-lined cartons are tied up together with magazines."
+    "ja": "お菓子の箱や紙袋、内側が白い飲料用の紙パックは「雑がみ」として、雑誌と一緒に束ねて出します。",
+    "en": "Snack boxes, paper bags and white-lined drink cartons are tied up together with magazines."
   },
   "takahama-town": {
-    "category_ids": [
-      "bin",
-      "zasshi",
-      "shinbun"
-    ],
+    "categories": {
+      "bin": "ビン類(茶色の袋)",
+      "zasshi": "雑誌(黄緑の袋)",
+      "shinbun": "新聞・古紙チラシ(水色の袋)"
+    },
     "story": "osaki",
-    "ja": "雑誌は黄緑、新聞は水色、ビンは茶色と、種類ごとに袋の色が決まっています。ビンはさらに、中身の色で3つに分けます。",
-    "en": "Each type has its own bag colour: yellow-green for magazines, light blue for newspapers, brown for bottles. Bottles are then split into three colours of glass."
+    "ja": "雑誌は黄緑、新聞は水色のように、種類ごとに町指定の袋の色が決まっています。ビンはさらに、ガラスの色で3つに分けます。",
+    "en": "Each type has its own town-designated bag: yellow-green for magazines, light blue for newspapers, and so on. Bottles are then split into three colours of glass."
   },
   "furano-city": {
-    "category_ids": [
-      "kokei",
-      "nama",
-      "hai"
-    ],
+    "categories": {
+      "kokei": "固形燃料ごみ",
+      "nama": "生ごみ",
+      "eda": "枝草類"
+    },
     "story": "osaki",
-    "ja": "「生ごみ」「枝草類」「灰」「固形燃料ごみ」など、行き先ごとの区分が並びます。生ごみには専用の袋があります。",
-    "en": "Categories include food scraps, branches and grass, ash, and waste for solid fuel. Food scraps have their own bag."
+    "ja": "「生ごみ」「枝草類」「固形燃料ごみ」など、行き先ごとの区分が並びます。生ごみには専用の袋があります。",
+    "en": "Categories include food scraps, branches and grass, and waste for solid fuel. Food scraps have their own bag."
   },
   "tsubata-town": {
-    "category_ids": [
-      "shudan"
-    ],
+    "categories": {
+      "shudan": "集団回収"
+    },
     "story": "kamikatsu",
     "ja": "雑誌や紙袋などの紙は、小学校や保育園、町内会などが年に数回開く「集団回収」にも出せます。",
     "en": "Magazines, paper bags and other paper can also go to collections run a few times a year by schools, nurseries and neighbourhood groups."
   },
   "kunitachi-city": {
-    "category_ids": [
-      "zatsugami",
-      "sentei"
-    ],
+    "categories": {
+      "zatsugami": "雑がみ",
+      "sentei": "せん定枝等(事前申し込み制)"
+    },
     "story": "osaki",
-    "ja": "お菓子の箱や包装紙などの「雑がみ」は、紙袋に入れてしばり、2週に1回出せます。庭の枝や草は、申し込むと無料で集めてくれます。",
-    "en": "Mixed paper, such as snack boxes and wrapping, goes out every two weeks tied up in a paper bag. Garden branches and grass are collected free if you book."
+    "ja": "お菓子の箱や包装紙などの「雑がみ」に専用の区分があります。庭の枝や草は、量や大きさの条件に合えば、申し込むと無料で集めてくれます。",
+    "en": "Mixed paper, such as snack boxes and wrapping, has its own category. Garden branches and grass are collected free if you book, within limits on size and amount."
   },
   "eniwa-city": {
-    "category_ids": [
-      "nama"
-    ],
+    "categories": {
+      "nama": "生ごみ"
+    },
     "story": "kamikatsu",
-    "ja": "生ごみに、黄色の専用袋があります。水を切って、燃やせるごみとは分けて出します。",
-    "en": "Food scraps have their own yellow bag and go out apart from burnable waste."
+    "ja": "生ごみに、黄色の専用袋があります。燃やせるごみとは分けて集めています(卵の殻や貝殻などは、燃やせるごみです)。",
+    "en": "Food scraps have their own yellow bag and are collected apart from burnable waste (eggshells and seashells count as burnable)."
   },
   "kudamatsu-city": {
-    "category_ids": [
-      "umou",
-      "kanen-shigen"
-    ],
+    "categories": {
+      "umou": "羽毛製品の回収"
+    },
     "story": "kamikatsu",
-    "ja": "羽毛50%以上のふとんやダウンジャケットを、山口県共同募金会の事業として回収しています。衣類や紙は「可燃系資源」です。",
-    "en": "Futons and jackets with at least 50% down are collected through a project of the Yamaguchi community chest. Clothes and paper count as \"burnable-type recyclables\"."
+    "ja": "羽毛50%以上のふとんやダウンジャケットを、山口県共同募金会の事業として回収しています。",
+    "en": "Futons and jackets with at least 50% down are collected through a project of the Yamaguchi community chest."
   },
   "toyama-city": {
-    "category_ids": [
-      "kan",
-      "bin",
-      "danboru",
-      "shinbun",
-      "zasshi"
-    ],
+    "categories": {
+      "kan": "缶",
+      "bin": "びん",
+      "shinbun": "新聞"
+    },
     "story": "kamikatsu",
-    "ja": "缶やびん、新聞、段ボールなどは、収集のほかに、常設の「資源物ステーション」にも持っていけます。",
-    "en": "Cans, bottles, newspapers and cardboard can also be taken to the city's permanent recycling stations."
+    "ja": "飲み物や食べ物の缶やびん、新聞などは、収集のほかに、常設の「資源物ステーション」にも持っていけます。",
+    "en": "Food and drink cans and bottles, newspapers and more can also be taken to the city's permanent recycling stations."
   },
   "akita-city": {
-    "category_ids": [
-      "kinzoku",
-      "kan"
-    ],
+    "categories": {
+      "kinzoku": "金属類",
+      "kan": "空き缶"
+    },
     "story": "osaki",
-    "ja": "アイロンやアイスピックなどの「金属類」を、資源として集めています。食べ物や飲み物の空き缶とは、別の区分です。",
-    "en": "Metal items, such as irons and ice picks, are collected as recyclables, in a category apart from food and drink cans."
+    "ja": "フライパンなどの「金属類」を、資源として集めています。食べ物や飲み物の空き缶とは、別の区分です。",
+    "en": "Metal items, such as frying pans, are collected as recyclables, in a category apart from food and drink cans."
   },
   "takarazuka-city": {
-    "category_ids": [
-      "ueki"
-    ],
+    "categories": {
+      "ueki": "植木ごみ"
+    },
     "story": "kyoto",
-    "ja": "庭木の枝などに「植木ごみ」という区分があります。予約して出すか、「緑のリサイクルセンター」へ持ち込みます。",
-    "en": "Garden cuttings have their own category. People book a pick-up or take them to the Green Recycling Center."
+    "ja": "庭木の枝などに「植木ごみ」という区分があります。予約して集めてもらうか、「緑のリサイクルセンター」へ持ち込みます(大きさと量の条件があります)。",
+    "en": "Garden cuttings have their own category. People book a pick-up or take them to the Green Recycling Center (limits on size and amount apply)."
   },
   "hitachinaka-city": {
-    "category_ids": [
-      "returnable",
-      "oil"
-    ],
+    "categories": {
+      "returnable": "資源物(リターナブルびん)",
+      "oil": "資源物(廃食用油)"
+    },
     "story": "kamikatsu",
-    "ja": "ビールびんや一升びんは「リターナブルびん」。洗って何度も使われるので、ほかのびんと分けています。植物性の食用油も、回収拠点に持ち込めます。",
-    "en": "Beer and large sake bottles are washed and used again, so they are kept apart from other glass. Vegetable cooking oil can be taken to collection points."
+    "ja": "ビールびんや一升びんは「リターナブルびん」。ひびや欠けのないものは、洗って何度も使われるので、ほかのびんと分けています。植物性の食用油も、回収拠点に持ち込めます。",
+    "en": "Beer and large sake bottles without cracks or chips are washed and used again, so they are kept apart from other glass. Vegetable cooking oil can be taken to collection points."
   },
   "osaka-taishi-town": {
-    "category_ids": [
-      "kinzoku"
-    ],
+    "categories": {
+      "kinzoku": "金属ごみ"
+    },
     "story": "osaki",
     "ja": "「金属ごみ」という区分があって、金属類のごみステーションも、もえるごみとは別の場所にあります。",
     "en": "Metal waste has its own category, and even its own collection spot, separate from burnable waste."
   },
   "fujimino-city": {
-    "category_ids": [
-      "youki-pla",
-      "sonota-pla"
-    ],
+    "categories": {
+      "youki-pla": "容器包装プラスチック類",
+      "sonota-pla": "容器包装以外のプラスチック類"
+    },
     "story": "kameoka",
-    "ja": "プラスチックは2つに分けています。「容器包装」と、アクリル板や浮き輪のような「容器包装以外」です。",
-    "en": "Plastics come in two groups: packaging, and other items such as acrylic sheets and swim rings."
+    "ja": "プラスチック製の「容器包装」と、家庭で使った浮き輪などの「容器包装以外」に、別々の区分があります。電池の入った製品は、また別です。",
+    "en": "Plastic packaging and other household plastics, such as swim rings, have separate categories. Products with batteries go elsewhere."
   },
   "suooshima-town": {
-    "category_ids": [
-      "youki-pla",
-      "sonota-pla"
-    ],
+    "categories": {
+      "youki-pla": "容器包装プラスチック",
+      "sonota-pla": "その他プラスチック"
+    },
     "story": "kameoka",
-    "ja": "プラスチックは2つに分けています。「容器包装」と、浮き輪やいすのような「その他」です。",
-    "en": "Plastics come in two groups: packaging, and other items such as swim rings and plastic chairs."
+    "ja": "プラスチック製の「容器包装」と、浮き輪などの「その他プラスチック」に、別々の区分があります。電池の入った製品は、また別です。",
+    "en": "Plastic packaging and other plastics, such as swim rings, have separate categories. Products with batteries go elsewhere."
   }
 }

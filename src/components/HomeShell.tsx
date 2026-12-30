@@ -46,8 +46,9 @@ export function HomeShell({
       </header>
 
       <main className="flex-1">
-        <SearchSection categories={categories} municipality={municipality} />
-        {townCard && <TownCard card={townCard} municipalityName={name} />}
+        <SearchSection categories={categories} municipality={municipality}>
+          {townCard && <TownCard card={townCard} municipalityName={name} />}
+        </SearchSection>
       </main>
 
       <footer className="mt-10 border-t border-border pt-4">

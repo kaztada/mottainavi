@@ -146,7 +146,7 @@
   "item.tel": "Apply by phone",
   "item.telSingleNote": "{tel} (Reception Center)",
   "town.heading": "How {municipality} sorts",
-  "town.featureNote": "Search for an item to see the exact rules.",
+  "town.featureNote": "Search for an item to check the exact rules (detailed notes are in Japanese).",
   "town.otherHeading": "In other towns",
   "town.readMore": "Read about other towns",
   "stories.title": "How other towns sort and cut waste",
@@ -154,6 +154,8 @@
   "stories.note": "These are stories about what other towns do, not disposal rules for where you live. Please check your own town's page before you throw something out.",
   "stories.sources": "Sources (in Japanese)",
   "stories.checked": "Checked on {date}.",
+  "stories.itemNote": "Rules where you live are different.",
+  "stories.backTown": "Back to your town",
   "stories.back": "Back to search",
   "stories.backSelect": "Choose your town"
 }

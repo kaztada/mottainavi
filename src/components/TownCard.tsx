@@ -21,7 +21,7 @@ export function TownCard({
   const { lang } = useLang()
   const t = useT()
   return (
-    <section className="mt-8 rounded-2xl border border-border bg-accent-soft p-5 text-sm leading-relaxed">
+    <section className="rounded-2xl border border-border bg-accent-soft p-5 text-sm leading-relaxed">
       {card.feature && (
         <div className="mb-4 border-b border-border pb-4">
           <h2 className="text-base font-bold">

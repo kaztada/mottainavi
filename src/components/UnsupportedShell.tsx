@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import { prefNameEn } from "@/lib/japan-tiles"
 import {
   BatteryWarning,
   ChevronDown,
@@ -97,7 +98,9 @@ export function UnsupportedShell({
 
       <main className="flex flex-1 flex-col gap-6">
         <div>
-          <p className="text-sm text-muted">{entry.pref}</p>
+          <p className="text-sm text-muted">
+            {lang === "en" ? prefNameEn(entry.pref) : entry.pref}
+          </p>
           <h1 className="text-xl font-bold leading-snug">{name}</h1>
         </div>
 

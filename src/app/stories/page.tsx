@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { StoriesShell } from "@/components/StoriesShell"
-import { getTownStories } from "@/lib/data"
+import { getSupportedEntries, getTownStories } from "@/lib/data"
 
 export const metadata: Metadata = {
   title: "ほかの街の、分け方・減らし方 | もったいナビ",
@@ -11,5 +11,10 @@ export const metadata: Metadata = {
 
 /** ほかの街の事例(screens.md §14) */
 export default function StoriesPage() {
-  return <StoriesShell stories={getTownStories()} />
+  return (
+    <StoriesShell
+      stories={getTownStories()}
+      supportedSlugs={getSupportedEntries().map((e) => e.slug)}
+    />
+  )
 }
