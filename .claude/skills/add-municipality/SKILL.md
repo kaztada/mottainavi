@@ -77,6 +77,8 @@ CLAUDE.md の「プラン → 承認 → 実装」に従い、プランモード
 
 slug はレジストリ(`data/municipalities.json`)にあるものを使い、変えない。`item_id_prefix` は既存と重ならない英小文字3字。`data_version` は作業日(yyyymmdd)。
 
+- `data/town-features.json` に、その街の分別の特徴の短い文(日英)を足す(書き方は screens.md §14・data-model.md §42)。書かないときは `src/lib/town-stories.test.ts` の `withoutFeature` に slug を足す。どちらも無いとテストが止まる
+
 ### それ以外の形式
 
 Excel(xlsx)で、列が国の標準形式のとき(福岡市)も同じ。`scripts/adapters/fukuoka-city/convert.ts` のように Excel を標準形式の CSV テキストにする変換を手前に置き、`fetchSource` を差し替える(原本の xlsx は `data/cache/` に1回だけ取得して置く)。注意点に HTML(`<br />`・`<a href>`・`&nbsp;`)が混ざる市は、変換で読める文にする(リンクは「文言(URL)」にすると、アプリが自動でリンクにする)。更新の見張りは `watch: { kind: "ckan", …, format: "XLSX" }`。

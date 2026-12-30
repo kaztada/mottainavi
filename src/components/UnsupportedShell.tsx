@@ -1,6 +1,7 @@
 "use client"
 
 import Link from "next/link"
+import { prefNameEn } from "@/lib/japan-tiles"
 import {
   BatteryWarning,
   ChevronDown,
@@ -32,6 +33,7 @@ import type { ReuseCategory } from "@/lib/schemas"
 import { LangToggle } from "./LangToggle"
 import { RememberMunicipality } from "./RememberMunicipality"
 import { ReuseOptionCard } from "./ReuseOptionCard"
+import { StoriesLink } from "./TownCard"
 
 type Link_ = { slug: string; name_ja: string; name_en: string }
 
@@ -96,7 +98,9 @@ export function UnsupportedShell({
 
       <main className="flex flex-1 flex-col gap-6">
         <div>
-          <p className="text-sm text-muted">{entry.pref}</p>
+          <p className="text-sm text-muted">
+            {lang === "en" ? prefNameEn(entry.pref) : entry.pref}
+          </p>
           <h1 className="text-xl font-bold leading-snug">{name}</h1>
         </div>
 
@@ -202,6 +206,8 @@ export function UnsupportedShell({
             </div>
           </details>
         )}
+
+        <StoriesLink />
 
         <section>
           <h2 className="mb-2.5 text-sm text-muted">

@@ -74,6 +74,7 @@ export const RESERVED_SLUGS = [
   "api",
   "_next",
   "static",
+  "stories",
   "public",
   "favicon.ico",
   "icon.svg",

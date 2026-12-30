@@ -1,0 +1,152 @@
+[
+  {
+    "id": "kamikatsu",
+    "slug": "kamikatsu-town",
+    "ja": {
+      "teaser": "徳島県の上勝町には、ごみの収集車が走っていません。町の人がまだ使えるものを「くるくるショップ」に置いて、ほしい人が持ち帰る。そんな街もあります。",
+      "title": "ごみの収集車が走っていない町",
+      "body": [
+        "町に1つのごみステーションに、町の人が持ち込んで分けます。2026年からは14種類44分別。生ごみは、家で堆肥にしています。自分で運べない人には、運ぶのを手伝うしくみもあります。",
+        "同じセンターには「くるくるショップ」があります。町の人がまだ使えるものを置いていくと、ほしい人が無料で持ち帰れます。町の外の人も、持ち帰りだけならできます。捨てる前に、もう一度だれかの手に。そんな場所が、暮らしの中にある町です。"
+      ],
+      "figure": "リサイクル率は76.1%(2024年度、環境省の調査)。"
+    },
+    "en": {
+      "teaser": "Kamikatsu, in Tokushima, has no garbage trucks. Residents leave things that still work at the Kuru-kuru Shop, and anyone who wants them can take them home.",
+      "title": "A town with no garbage trucks",
+      "body": [
+        "Residents bring their waste to the town's one station and sort it: 14 types and 44 categories since 2026. Food scraps are composted at home, and there is help for people who can't carry things themselves.",
+        "The same centre has the Kuru-kuru Shop. Residents leave things that still work, and anyone who wants them can take them home for free. Visitors from outside the town can take things, but not leave them. One more pair of hands before anything is thrown away."
+      ],
+      "figure": "Recycling rate: 76.1% (fiscal 2024, Ministry of the Environment)."
+    },
+    "sources": [
+      {
+        "label_ja": "上勝町のごみ分別(ゼロ・ウェイストタウン上勝)",
+        "label_en": "Waste sorting in Kamikatsu",
+        "url": "https://zwtk.jp/separate/"
+      },
+      {
+        "label_ja": "ゼロ・ウェイストセンター",
+        "label_en": "Zero Waste Center",
+        "url": "https://zwtk.jp/zwcenter/"
+      },
+      {
+        "label_ja": "環境省 一般廃棄物処理の実態(令和6年度、PDF)",
+        "label_en": "Ministry of the Environment survey, fiscal 2024 (PDF)",
+        "url": "https://www.env.go.jp/recycle/waste_tech/ippan/r6/data/disposal.pdf"
+      }
+    ],
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": "kameoka",
+    "slug": "kameoka-city",
+    "ja": {
+      "teaser": "京都府の亀岡市には、お店でプラスチックのレジ袋を渡さない、という決まりがあります。有料でも、です。そんな街もあります。",
+      "title": "レジ袋を渡さない、と決めた街",
+      "body": [
+        "2021年1月から、市内のお店では、プラスチック製のレジ袋を渡すことが、有料でも無料でも禁止されています。紙袋や生分解性の袋も、無料では渡せません。市は、全国で初めての決まりだとしています。",
+        "お買い物には、いつものかばんをひとつ。ごみになる前のところで、ちょっと減らしている街です。"
+      ],
+      "figure": "エコバッグを持ってくる人は98.2%(2024年、市と協定を結んだお店の調査)。"
+    },
+    "en": {
+      "teaser": "Kameoka, Kyoto, has a rule: shops may not hand out plastic shopping bags, not even for a fee.",
+      "title": "A city that said no to plastic shopping bags",
+      "body": [
+        "Since January 2021, shops in the city have been banned from providing plastic shopping bags, paid or free. Paper and biodegradable bags can't be given away for free either. The city says it was the first rule of its kind in Japan.",
+        "People just bring a bag from home. A little less waste, before it becomes waste."
+      ],
+      "figure": "98.2% of shoppers bring their own bag (2024, survey of shops that have an agreement with the city)."
+    },
+    "sources": [
+      {
+        "label_ja": "レジ袋の提供禁止に関する条例(亀岡市)",
+        "label_en": "Plastic bag ordinance (Kameoka City)",
+        "url": "https://www.city.kameoka.kyoto.jp/site/kankyou/2762.html"
+      },
+      {
+        "label_ja": "亀岡市 第3期SDGs未来都市計画(PDF)",
+        "label_en": "Kameoka City SDGs plan (PDF)",
+        "url": "https://www.city.kameoka.kyoto.jp/uploaded/attachment/45780.pdf"
+      }
+    ],
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": "osaki",
+    "slug": "osaki-town",
+    "ja": {
+      "teaser": "鹿児島県の大崎町では、いまある埋立処分場を長く使えるように、ごみを細かく分けてきました。そんな街もあります。",
+      "title": "埋立処分場を、長く大事に使う町",
+      "body": [
+        "大崎町が選んだのは、焼却炉を新しく建てることではなく、いまある埋立処分場を長くもたせることでした。そのための分別です。",
+        "2024年4月には紙おむつも加わって、28品目に。2026年度からは、雑誌や紙箱などの紙類をまとめて出せるようになりました。増やすだけでなく、出しやすくもしている町です。"
+      ],
+      "figure": "リサイクル率は82.7%(2024年度、環境省の調査)。"
+    },
+    "en": {
+      "teaser": "Osaki, in Kagoshima, has been sorting its waste finely so that its landfill can last longer.",
+      "title": "A town that makes its landfill last",
+      "body": [
+        "Rather than build an incinerator, Osaki chose to make its existing landfill last. That is what its sorting is for.",
+        "Disposable diapers joined in April 2024, bringing the list to 28 items. From fiscal 2026, magazines, paper boxes and other paper can go out together. The town keeps adding to the list, and keeps making it easier too."
+      ],
+      "figure": "Recycling rate: 82.7% (fiscal 2024, Ministry of the Environment)."
+    },
+    "sources": [
+      {
+        "label_ja": "大崎町のごみの資料(令和8年度、PDF)",
+        "label_en": "Osaki Town waste handout, fiscal 2026 (PDF)",
+        "url": "https://www.town.kagoshima-osaki.lg.jp/kn_eisei/kurashi/gomi/sisatsukensyu/documents/r8gomirecyclesiryou.pdf"
+      },
+      {
+        "label_ja": "大崎町のリサイクルの取り組み",
+        "label_en": "Recycling in Osaki Town",
+        "url": "https://www.town.kagoshima-osaki.lg.jp/kn_eisei/kurashi/gomi/recycling/ecoproject.html"
+      },
+      {
+        "label_ja": "環境省 一般廃棄物処理の実態(令和6年度、PDF)",
+        "label_en": "Ministry of the Environment survey, fiscal 2024 (PDF)",
+        "url": "https://www.env.go.jp/recycle/waste_tech/ippan/r6/data/disposal.pdf"
+      }
+    ],
+    "checked_at": "2026-12-30"
+  },
+  {
+    "id": "kyoto",
+    "slug": "kyoto-city",
+    "ja": {
+      "teaser": "京都市では、市が受け入れるごみの量が、いちばん多かった頃の半分より少なくなりました。そんな街もあります。",
+      "title": "ごみの量が、半分より少なくなった街",
+      "body": [
+        "2000年度に82万トンあった、市が受け入れるごみ。2025年度は36.1万トンになりました。",
+        "2015年にはじまった「しまつのこころ条例」は、分けることと、ごみを出さない・くり返し使うことの2本立てです。分ける手前にも、できることがある。そんな決まりを持つ街です。"
+      ],
+      "figure": "ピークの2000年度から56%減(2025年度)。"
+    },
+    "en": {
+      "teaser": "In Kyoto City, the waste the city takes in is now less than half of what it was at its peak.",
+      "title": "A city with less than half the waste",
+      "body": [
+        "The city took in 820,000 tonnes in fiscal 2000. In fiscal 2025 it was 361,000 tonnes.",
+        "The \"Shimatsu no Kokoro\" ordinance, which began in 2015, has two sides: sorting, and cutting and reusing. Some of it happens before anyone sorts anything."
+      ],
+      "figure": "Down 56% from the peak in fiscal 2000 (fiscal 2025)."
+    },
+    "sources": [
+      {
+        "label_ja": "令和7年度のごみ量(京都市、PDF)",
+        "label_en": "Waste figures for fiscal 2025 (Kyoto City, PDF)",
+        "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000354/354989/R7gomiryo.pdf"
+      },
+      {
+        "label_ja": "しまつのこころ条例の説明(京都市、PDF)",
+        "label_en": "About the ordinance (Kyoto City, PDF)",
+        "url": "https://www.city.kyoto.lg.jp/kankyo/cmsfiles/contents/0000188/188713/joureisetumeisiryou.pdf"
+      }
+    ],
+    "checked_at": "2026-12-30"
+  }
+]

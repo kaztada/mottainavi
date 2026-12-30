@@ -2,20 +2,24 @@
 
 import Link from "next/link"
 import type { Category, Municipality } from "@/lib/schemas"
+import type { TownCardData } from "@/lib/town-stories"
 import { useLang, useT } from "@/lib/i18n"
 import { LangToggle } from "./LangToggle"
 import { MunicipalitySwitch } from "./MunicipalitySwitch"
 import { RememberMunicipality } from "./RememberMunicipality"
 import { SearchSection } from "./SearchSection"
 import { SourceNote } from "./SourceNote"
+import { TownCard } from "./TownCard"
 
 /** S1/S2画面全体(client)。言語切替に追随する */
 export function HomeShell({
   categories,
   municipality,
+  townCard,
 }: {
   categories: Category[]
   municipality: Municipality
+  townCard: TownCardData | null
 }) {
   const { lang } = useLang()
   const t = useT()
@@ -42,7 +46,9 @@ export function HomeShell({
       </header>
 
       <main className="flex-1">
-        <SearchSection categories={categories} municipality={municipality} />
+        <SearchSection categories={categories} municipality={municipality}>
+          {townCard && <TownCard card={townCard} municipalityName={name} />}
+        </SearchSection>
       </main>
 
       <footer className="mt-10 border-t border-border pt-4">

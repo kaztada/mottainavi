@@ -34,6 +34,15 @@ import {
   type GuideFiles,
   type PublicGuides,
 } from "./official-guides"
+import {
+  TownFeaturesFileSchema,
+  TownStoriesFileSchema,
+  assertTownStories,
+  pickTownCard,
+  type PublicTownStory,
+  type TownCardData,
+  type TownFeature,
+} from "./town-stories"
 
 const DATA_DIR = join(process.cwd(), "data")
 
@@ -45,6 +54,10 @@ let registryCache: RegistryEntry[] | null = null
 let reuseCache: ReuseCategory[] | null = null
 let coverageCache: CoverageFile | null = null
 let guideFilesCache: GuideFiles | null = null
+let townCache: {
+  stories: PublicTownStory[]
+  features: Record<string, TownFeature>
+} | null = null
 const municipalityCache = new Map<string, Municipality>()
 const categoriesCache = new Map<string, Category[]>()
 
@@ -180,6 +193,39 @@ function filterReuse(
   return reuseCache
     .map((rc) => ({ ...rc, options: rc.options.filter(keep) }))
     .filter((rc) => rc.options.length > 0)
+}
+
+/**
+ * ほかの街の事例と、対応自治体の分別の特徴(data-model.md §42)。
+ * レジストリ・区分と食い違っていたら止める(開発サーバーでも、ビルドでも)
+ */
+function getTownData() {
+  if (!townCache) {
+    const stories = TownStoriesFileSchema.parse(readJson("town-stories.json"))
+    const features = TownFeaturesFileSchema.parse(
+      readJson("town-features.json")
+    )
+    assertTownStories(stories, features, getRegistry(), getCategories)
+    townCache = {
+      features,
+      stories: stories.map((s) => {
+        const { pref, name_ja, name_en } = getRegistryEntry(s.slug)!
+        return { ...s, pref, name_ja, name_en }
+      }),
+    }
+  }
+  return townCache
+}
+
+/** 事例のページ(/stories)に出す全件 */
+export function getTownStories(): PublicTownStory[] {
+  return getTownData().stories
+}
+
+/** 検索トップの「まちの特徴」のカード */
+export function getTownCard(slug: string): TownCardData | null {
+  const { stories, features } = getTownData()
+  return pickTownCard(slug, stories, features)
 }
 
 /** 配信用レジストリのキャッシュバスター(内容のハッシュ。status を変えれば値も変わる) */

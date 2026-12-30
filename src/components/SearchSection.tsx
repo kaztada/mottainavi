@@ -48,9 +48,12 @@ const PAGE_SIZE = 20
 export function SearchSection({
   categories,
   municipality,
+  children,
 }: {
   categories: Category[]
   municipality: Municipality
+  /** 区分の一覧の下に出すもの。検索・絞り込みの結果と混同しないよう、何も調べていないときだけ出す */
+  children?: React.ReactNode
 }) {
   const officialListUrl = municipality.source_url
   const [rawQuery, setRawQuery] = useState("")
@@ -255,6 +258,8 @@ export function SearchSection({
               ))}
             </div>
           </section>
+
+          {children}
         </>
       )}
     </div>

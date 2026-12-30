@@ -12,6 +12,7 @@ import {
   getRegistryEntry,
   getSupportedEntries,
   getTopUrl,
+  getTownCard,
 } from "@/lib/data"
 
 type Params = { params: Promise<{ municipality: string }> }
@@ -73,6 +74,7 @@ export default async function MunicipalityHome({ params }: Params) {
     <HomeShell
       categories={getCategories(entry.slug)}
       municipality={getMunicipality(entry.slug)}
+      townCard={getTownCard(entry.slug)}
     />
   )
 }
