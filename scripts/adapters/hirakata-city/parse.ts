@@ -2,6 +2,8 @@ import type { RawDispositionRow, RawItem } from "../../core/types"
 import {
   CATEGORY_GUIDE,
   COMPOUND_LABELS,
+  EXCEPTION_FIRST,
+  EXCEPTION_FIRST_PREFIX,
   GUIDE_ALREADY_SAID,
   OFFICIAL_LINK,
   SAME_AS_CATEGORY,
@@ -82,6 +84,7 @@ export function splitLabels(raw: string): LabelPart[] {
  * 捨て方カード1枚ぶんの注意文言を作る(市の文言は変えない)。
  * 先頭に、金額付き区分の手数料・組み合わせ表記の原文・区分の説明・区分名と違う市の表記を置く。
  * 区分の説明は、市の注意点に同じ内容があれば重ねない。
+ * 市の注意点に一般ごみに出せる条件があるサイズ判断品目は、市の注意点を先に、区分の説明を後に置く。
  */
 export function buildNote(
   label: string,
@@ -98,11 +101,17 @@ export function buildNote(
   const alreadySaid = categoryId
     ? (GUIDE_ALREADY_SAID[categoryId]?.test(text) ?? false)
     : false
-  if (guide && !alreadySaid) parts.push(guide)
+  // ㍑ と全角の数字・ℓ の表記ゆれを NFKC でそろえてから見る(㍑ → リットル、ℓ → l)
+  const exceptionFirst =
+    categoryId !== null &&
+    (EXCEPTION_FIRST[categoryId]?.test(text.normalize("NFKC")) ?? false)
+  if (guide && !alreadySaid && !exceptionFirst) parts.push(guide)
   const norm = normalizeLabel(label).replace(/\d{3,5}円$/, "")
   if (categoryId && !SAME_AS_CATEGORY.has(norm))
     parts.push(`出し方: ${label}。`)
   if (text) parts.push(text)
+  if (guide && !alreadySaid && exceptionFirst)
+    parts.push(guide.replace(/^サイズ判断品目: /, EXCEPTION_FIRST_PREFIX))
   return parts.length ? parts.join("\n") : null
 }
 

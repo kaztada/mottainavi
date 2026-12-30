@@ -196,6 +196,7 @@ export function buildNote(
  * 同じ品目名の行を1品目にまとめる(品目IDは品目名から振るので、同名が複数あると一意に振れない)。
  * - 区分も注意文言も同じカードは1枚にする
  * - 同じ区分で注意文言が「なし」と「あり」に分かれる場合は、「あり」だけ残す
+ *   (区分の説明が両方に付くと「なし」も空でなくなるので、全部の行がもう一方に入っているカードも「なし」とみなす)
  * - 区分が違う、または注意文言が違う場合は、それぞれのカードを残す
  * 並びは最初に出てきた順。
  */
@@ -214,12 +215,19 @@ export function mergeSameName(
   for (const item of byName.values()) {
     if (item.rows.length < 2) continue
     const seen = new Set<string>()
-    const withNote = new Set(
-      item.rows.filter((r) => r.note).map((r) => categoryKey(r.category_label))
-    )
-    item.rows = item.rows.filter((r) => {
-      const cat = categoryKey(r.category_label)
-      if (!r.note && withNote.has(cat)) return false
+    const cards = item.rows.map((r) => ({
+      cat: categoryKey(r.category_label),
+      lines: new Set((r.note ?? "").split("\n").filter(Boolean)),
+    }))
+    item.rows = item.rows.filter((r, i) => {
+      const { cat, lines } = cards[i]
+      const coveredByOther = cards.some(
+        (c) =>
+          c.cat === cat &&
+          c.lines.size > lines.size &&
+          [...lines].every((l) => c.lines.has(l))
+      )
+      if (coveredByOther) return false
       const key = `${cat}\u0000${r.note ?? ""}`
       if (seen.has(key)) return false
       seen.add(key)

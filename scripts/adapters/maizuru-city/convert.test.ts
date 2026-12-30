@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest"
 import { parseCsv } from "../../core/csv"
 import { toStandardCsv } from "./convert"
+import { dropHiddenRows } from "./index"
 
 const HEAD =
   "レコード番号,ID,ごみの品目,分別区分,注意点,料金種別,料金,料金備考,備考\r\n"
@@ -71,5 +72,32 @@ describe("toStandardCsv(舞鶴市の CSV → 標準形式の見出し)", () => {
     expect(() =>
       toStandardCsv(HEAD + "1,B000000001,なべ,金属類,,,,,集積所へ\r\n")
     ).toThrow(/料金・備考の列に値があります/)
+  })
+})
+
+describe("dropHiddenRows(市の案内に反する出し先を見せない)", () => {
+  const NAME = "ハードディスク付属品（電池が取り外せないもの）"
+  const row = (category_label: string) => ({
+    category_label,
+    note: null,
+    official_link: null,
+  })
+
+  it("電池を外せないハードディスク付属品は、埋立ごみを除いて有害ごみだけにする", () => {
+    const [target, other] = dropHiddenRows([
+      { name_ja: NAME, rows: [row("埋立ごみ"), row("有害ごみ")] },
+      { name_ja: "掃除機", rows: [row("埋立ごみ")] },
+    ])
+    expect(target.rows.map((r) => r.category_label)).toEqual(["有害ごみ"])
+    expect(other.rows.map((r) => r.category_label)).toEqual(["埋立ごみ"])
+  })
+
+  it("市がデータを直して行が変わったら止める", () => {
+    expect(() =>
+      dropHiddenRows([{ name_ja: NAME, rows: [row("有害ごみ")] }])
+    ).toThrow(/想定どおりにありません/)
+    expect(() =>
+      dropHiddenRows([{ name_ja: NAME, rows: [row("埋立ごみ")] }])
+    ).toThrow(/想定どおりにありません/)
   })
 })

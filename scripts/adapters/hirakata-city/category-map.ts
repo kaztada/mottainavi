@@ -88,6 +88,17 @@ export const CATEGORY_GUIDE: Record<string, string> = {
   kaden: "家電リサイクル法の対象品目で、市では収集しません。",
 }
 
+/**
+ * 「45㍑袋に収まる場合は、一般ごみへ排出」のように、市の注意点に一般ごみに出せる条件がある品目。
+ * サイズ判断の説明(粗大ごみの申込み)を先に置くと、直後の条件と食い違って読めるので、
+ * 市の注意点を先に、サイズ判断の説明(「サイズ判断品目: 」を EXCEPTION_FIRST_PREFIX に替える)を後に置く
+ */
+export const EXCEPTION_FIRST: Record<string, RegExp> = {
+  "aragomi-ogata": /45\s*(?:㍑|リットル|l)[^\n]*一般ごみ/i,
+}
+export const EXCEPTION_FIRST_PREFIX =
+  "上の条件で一般ごみに出せるもの以外は、サイズで判断します: "
+
 /** 注意点にこの語句があれば、区分の説明は重ねて入れない */
 export const GUIDE_ALREADY_SAID: Record<string, RegExp> = {
   konnan: /販売店・製造元に相談/,
