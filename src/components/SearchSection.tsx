@@ -5,6 +5,7 @@ import type {
   Category,
   CategoryId,
   Municipality,
+  ReuseCategory,
   SearchIndexItem,
 } from "@/lib/schemas"
 import { searchIndexUrl } from "@/lib/public-data"
@@ -13,6 +14,7 @@ import { useLang, useT } from "@/lib/i18n"
 import { SearchBox } from "./SearchBox"
 import { ItemCard } from "./ItemCard"
 import { CategoryBadge } from "./CategoryBadge"
+import { ReuseExplorer } from "./ReuseExplorer"
 
 /** よく調べられるもの(静的チップ)。EN時は英語で検索させる(aliasでヒット) */
 const POPULAR: Record<"ja" | "en", string[]> = {
@@ -48,9 +50,11 @@ const PAGE_SIZE = 20
 export function SearchSection({
   categories,
   municipality,
+  reuseCategories,
 }: {
   categories: Category[]
   municipality: Municipality
+  reuseCategories: ReuseCategory[]
 }) {
   const officialListUrl = municipality.source_url
   const [rawQuery, setRawQuery] = useState("")
@@ -216,6 +220,17 @@ export function SearchSection({
       {/* S1: チップと区分一覧(未入力・未フィルタ時のみ) */}
       {list === null && !loadingSearch && (
         <>
+          {/* 打ち始めたらすぐ隠す(検索はデバウンスを待つので、rawQuery で見る) */}
+          {!rawQuery.trim() && (
+            <ReuseExplorer
+              categories={reuseCategories}
+              intro={t("reuse.introCity", {
+                municipality:
+                  lang === "en" ? municipality.name_en : municipality.name_ja,
+              })}
+            />
+          )}
+
           <section>
             <h2 className="mb-2.5 text-sm text-muted">{t("search.popular")}</h2>
             <div className="flex flex-wrap gap-2">

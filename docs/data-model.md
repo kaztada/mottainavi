@@ -119,8 +119,8 @@ data/
 [
   {
     "id": "clothing",
-    "label_ja": "衣類・ファッション",
-    "label_en": "Clothing & Fashion",
+    "label_ja": "衣類",
+    "label_en": "Clothing",
     "options": [
       {
         "type": "official",
@@ -128,7 +128,8 @@ data/
         "title_en": "City collection points (maternity/baby/kids clothing)",
         "desc_ja": "使用可能なものは環境事業センターで回収し、展示提供されています。",
         "url": "https://www.city.osaka.lg.jp/kankyo/page/0000009050.html",
-        "effort": "medium", "money": "free"
+        "effort": "medium", "money": "free",
+        "municipality_id": "osaka-city"
       },
       {
         "type": "resale",
@@ -153,7 +154,7 @@ data/
     "label_ja": "小型家電",
     "label_en": "Small Appliances",
     "options": [
-      { "type": "official", "title_ja": "小型家電リサイクル回収(市の回収ボックス/宅配便)", "title_en": "City small-appliance recycling (drop box / courier)", "desc_ja": "資源として回収されます。", "url": "https://www.city.osaka.lg.jp/kankyo/page/0000523872.html", "effort": "low", "money": "free" },
+      { "type": "official", "title_ja": "小型家電リサイクル回収(市の回収ボックス/宅配便)", "title_en": "City small-appliance recycling (drop box / courier)", "desc_ja": "資源として回収されます。", "url": "https://www.city.osaka.lg.jp/kankyo/page/0000523872.html", "effort": "low", "money": "free", "municipality_id": "osaka-city" },
       { "type": "resale", "title_ja": "動くものは買取・フリマへ", "title_en": "Working items: sell or trade in", "desc_ja": "製造5年以内なら値がつくことも。", "url": null, "effort": "medium", "money": "earn" }
     ]
   },
@@ -172,7 +173,7 @@ data/
   { "id": "instruments", "label_ja": "楽器", "label_en": "Musical Instruments", "options": [
       { "type": "resale", "title_ja": "楽器店の買取・下取り", "title_en": "Instrument shop trade-in", "desc_ja": "楽器は循環市場が成熟。捨てるのは最後の手段に。", "url": null, "effort": "medium", "money": "earn" }
   ]},
-  { "id": "returnable", "label_ja": "リターナブル容器", "label_en": "Returnable Containers", "options": [
+  { "id": "returnable", "label_ja": "返せるびん", "label_en": "Returnable Containers", "options": [
       { "type": "official", "title_ja": "購入店・販売店へ返却", "title_en": "Return to the retailer", "desc_ja": "ビールびん・一升びんは再使用(リユース)されます。", "url": null, "effort": "low", "money": "free" }
   ]}
 ]
@@ -432,8 +433,15 @@ Phase A で見た目は変わらない。
 `reuse-options.json` の選択肢に任意の `municipality_id` を追加する。
 値があればその自治体でのみ表示し、無ければ全国共通として扱う。
 
-現状 `type: "official"` の4件(大阪市の拠点回収URL)に `"osaka-city"` を付与する。
-これを行わないと、2つ目の自治体で大阪市の回収拠点を案内してしまう。
+自治体の公式回収(`type: "official"` で、その自治体だけのもの)には必ず付ける。
+付け忘れると、ほかの自治体でその回収拠点を案内してしまう。
+
+**カードの文はそれだけで読めるようにする**(2026-12-30): 市のホームの入口(`ReuseExplorer`)では、品目を選ばずにカードを読む。
+品目ごとの注意点や `reuse-overrides.json` の `null` は届かないので、次をカードの本文に日英で書く。
+
+- 対象と大きさ(投入口)、対象外の物(モバイルバッテリー・加熱式たばこなど)
+- 電池の扱い: 外せる電池・外せない電池・膨らんだり壊れたりした電池。市のページに書かれていないことは断定せず、「市に確かめてください」とする
+- 料金: 条件によって変わるもの(宅配回収など)は `money: "varies"`(「お金: 条件による」)にして、条件を本文に書く。料金の条件が違う回収は、別のカードに分ける
 
 ## 14. UI文言のプレースホルダ化
 

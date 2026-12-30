@@ -10,6 +10,7 @@ import {
   getPublicGuides,
   getRegistry,
   getRegistryEntry,
+  getReuseCategories,
   getSupportedEntries,
   getTopUrl,
 } from "@/lib/data"
@@ -73,6 +74,7 @@ export default async function MunicipalityHome({ params }: Params) {
     <HomeShell
       categories={getCategories(entry.slug)}
       municipality={getMunicipality(entry.slug)}
+      reuseCategories={getReuseCategories(entry.slug)}
     />
   )
 }

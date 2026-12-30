@@ -89,18 +89,27 @@ export function ItemDetail({
 
         {/* 手放すが先、捨てるが後(screens.md §5)。ただし軽いカードで押しつけない */}
         {reuseCategory && (
-          <section className="mt-6">
-            <h2 className="text-base font-bold">{t("item.reuseHeading")}</h2>
-            <p className="mt-1 text-xs text-muted">{t("item.reuseIntro")}</p>
+          <section className="mt-6 rounded-2xl bg-accent-soft p-4">
+            <h2 className="text-lg font-bold">{t("item.reuseHeading")}</h2>
+            <p className="mt-1 text-sm text-foreground/80">
+              {t("item.reuseIntro")}
+            </p>
             <div className="mt-3 flex flex-col gap-2.5">
               {reuseCategory.options.map((option, idx) => (
                 <ReuseOptionCard key={idx} option={option} />
               ))}
             </div>
+            {/* もう使えない人を足止めしない(捨て方へすぐ行けるように) */}
+            <a
+              href="#disposal"
+              className="mt-1 -mb-2 inline-flex min-h-11 items-center text-sm text-accent-strong underline underline-offset-2"
+            >
+              {t("item.toDisposal")}
+            </a>
           </section>
         )}
 
-        <section className="mt-6">
+        <section id="disposal" className="mt-6 scroll-mt-4">
           <h2 className="mb-3 text-base font-bold">
             {t("item.disposalHeading", { municipality: muniName })}
           </h2>
