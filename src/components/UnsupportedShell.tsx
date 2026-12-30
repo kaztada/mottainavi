@@ -32,6 +32,7 @@ import type { ReuseCategory } from "@/lib/schemas"
 import { LangToggle } from "./LangToggle"
 import { RememberMunicipality } from "./RememberMunicipality"
 import { ReuseOptionCard } from "./ReuseOptionCard"
+import { StoriesLink } from "./TownCard"
 
 type Link_ = { slug: string; name_ja: string; name_en: string }
 
@@ -202,6 +203,8 @@ export function UnsupportedShell({
             </div>
           </details>
         )}
+
+        <StoriesLink />
 
         <section>
           <h2 className="mb-2.5 text-sm text-muted">

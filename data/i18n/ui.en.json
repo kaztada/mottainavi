@@ -143,5 +143,16 @@
   "about.coverageStatus.no-data": "No usable open data found",
   "about.coverageStatus.unsurveyed": "Not yet surveyed",
   "item.tel": "Apply by phone",
-  "item.telSingleNote": "{tel} (Reception Center)"
+  "item.telSingleNote": "{tel} (Reception Center)",
+  "town.heading": "How {municipality} sorts",
+  "town.featureNote": "Search for an item to see the exact rules.",
+  "town.otherHeading": "In other towns",
+  "town.readMore": "Read about other towns",
+  "stories.title": "How other towns sort and cut waste",
+  "stories.intro": "Every town has its own way of living with waste. Have a look around.",
+  "stories.note": "These are stories about what other towns do, not disposal rules for where you live. Please check your own town's page before you throw something out.",
+  "stories.sources": "Sources (in Japanese)",
+  "stories.checked": "Checked on {date}.",
+  "stories.back": "Back to search",
+  "stories.backSelect": "Choose your town"
 }
